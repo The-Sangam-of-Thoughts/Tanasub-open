@@ -1,0 +1,423 @@
+{
+ "list_version": "fixture",
+ "record_count": 15,
+ "records": [
+  {
+   "key": "P02/1.2#M1",
+   "kind": "must",
+   "text": "crime early",
+   "tier": "core",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "any",
+   "detector": {
+    "type": "structure",
+    "spec": {
+     "needs_tag": "crime",
+     "position_unit": "paragraph",
+     "max_index": 2
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false,
+   "question": "Where is the crime first shown?"
+  },
+  {
+   "key": "P02/1.2#M7",
+   "kind": "must",
+   "text": "reveal scene present",
+   "tier": "core",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "by_end",
+   "detector": {
+    "type": "regex",
+    "spec": {
+     "pattern": "\\b(?:it was you|you killed him|the killer was)\\b",
+     "flags": "i",
+     "min_hits": 1
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "sourced",
+    "rows": [
+     "E1"
+    ],
+    "source_line": "test fixture"
+   },
+   "legal": false
+  },
+  {
+   "key": "P02/1.2#M8",
+   "kind": "must",
+   "text": "amateur sleuth",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "any",
+   "detector": {
+    "type": "graph",
+    "spec": {
+     "node_kind": "character",
+     "attr_match": {
+      "role": "amateur_sleuth"
+     },
+     "min_nodes": 1
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false,
+   "question": "Is the person who investigates an amateur, not a police officer?"
+  },
+  {
+   "key": "P02/1.2#M9",
+   "kind": "must",
+   "text": "community",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "any",
+   "detector": {
+    "type": "lexicon",
+    "spec": {
+     "terms": [
+      "village",
+      "neighbours",
+      "everyone in"
+     ],
+     "match": "word",
+     "min_hits": 1
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false
+  },
+  {
+   "key": "P02/1.2#M11",
+   "kind": "must",
+   "text": "low on-page violence",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "any",
+   "detector": {
+    "type": "model_q",
+    "spec": {
+     "family": "genre"
+    }
+   },
+   "owner_gate": "G4",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false
+  },
+  {
+   "key": "P02/1.2#M12",
+   "kind": "must",
+   "text": "an order restored",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "by_end",
+   "detector": {
+    "type": "model_q",
+    "spec": {
+     "family": "plot"
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "sourced",
+    "rows": [
+     "E1"
+    ],
+    "source_line": "test fixture"
+   },
+   "legal": false
+  },
+  {
+   "key": "P02/1.2#M13",
+   "kind": "must",
+   "text": "at least four paragraphs",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "any",
+   "detector": {
+    "type": "count",
+    "spec": {
+     "unit": "paragraph",
+     "op": ">=",
+     "n": 4
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false
+  },
+  {
+   "key": "P02/1.2#M14",
+   "kind": "must",
+   "text": "the body found in the opening",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "opening",
+   "detector": {
+    "type": "regex",
+    "spec": {
+     "pattern": "\\bbody\\b",
+     "flags": "i"
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false
+  },
+  {
+   "key": "P02/1.2#M15",
+   "kind": "must",
+   "text": "an ending that closes the case",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "by_end",
+   "detector": {
+    "type": "model_q",
+    "spec": {
+     "family": "plot"
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false,
+   "axis": {
+    "name": "ending",
+    "value": "closed"
+   }
+  },
+  {
+   "key": "P02/1.2#M16",
+   "kind": "must",
+   "text": "a mentor the sleuth trusts",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "any",
+   "detector": {
+    "type": "model_q",
+    "spec": {
+     "family": "plot"
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false,
+   "concept": "mentor"
+  },
+  {
+   "key": "P02/1.2#C3",
+   "kind": "cliche",
+   "text": "secret passage beyond one",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "any",
+   "detector": {
+    "type": "regex",
+    "spec": {
+     "pattern": "\\bsecret passage\\b",
+     "flags": "i"
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false
+  },
+  {
+   "key": "P02/1.2#C8",
+   "kind": "cliche",
+   "text": "gather-in-the-drawing-room reveal with no new turn",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "by_end",
+   "detector": {
+    "type": "model_q",
+    "spec": {
+     "family": "plot"
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "sourced",
+    "rows": [
+     "E1"
+    ],
+    "source_line": "test fixture"
+   },
+   "legal": false
+  },
+  {
+   "key": "P02/1.2#C9",
+   "kind": "cliche",
+   "text": "little did she know",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.2"
+   ],
+   "scope": "piece",
+   "when": "any",
+   "detector": {
+    "type": "lexicon",
+    "spec": {
+     "terms": [
+      "little did she know"
+     ],
+     "match": "word"
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false
+  },
+  {
+   "key": "P02/1.4#M20",
+   "kind": "must",
+   "text": "a partial ending",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.4"
+   ],
+   "scope": "piece",
+   "when": "by_end",
+   "detector": {
+    "type": "model_q",
+    "spec": {
+     "family": "plot"
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "sourced",
+    "rows": [
+     "E1"
+    ],
+    "source_line": "test fixture"
+   },
+   "legal": false,
+   "axis": {
+    "name": "ending",
+    "value": "partial"
+   }
+  },
+  {
+   "key": "P02/1.4#C2",
+   "kind": "cliche",
+   "text": "the wise old mentor",
+   "tier": "mode",
+   "applies_to": [
+    "P02/1.4"
+   ],
+   "scope": "piece",
+   "when": "any",
+   "detector": {
+    "type": "regex",
+    "spec": {
+     "pattern": "\\bmentor\\b",
+     "flags": "i"
+    }
+   },
+   "owner_gate": "G6",
+   "guidestone": 6,
+   "evidence": {
+    "status": "hypothesis",
+    "rows": [],
+    "source_line": "test fixture"
+   },
+   "legal": false,
+   "concept": "mentor"
+  }
+ ]
+}

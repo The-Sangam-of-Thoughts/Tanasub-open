@@ -1,0 +1,19 @@
+{
+  "run_id": "run_test",
+  "gate": "G5",
+  "draft": {
+    "id": "casual_formal",
+    "text": "Kabir wanted to commence the game before dinner. He would endeavour to win this time, he told his sister. She only shrugged and set out the board.",
+    "version": 1
+  },
+  "brief": {
+    "form": "short story",
+    "audience": {
+      "age_band": "18 to 25",
+      "region": "Lucknow, India",
+      "language": "en",
+      "formality": "low",
+      "awareness": "unaware"
+    }
+  }
+}

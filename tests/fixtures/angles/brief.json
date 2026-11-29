@@ -1,0 +1,77 @@
+{
+  "id": "brf_diwali1",
+  "version": 1,
+  "confirmed": true,
+  "track": "B",
+  "form": "short story",
+  "length": {
+    "target_words": 1000,
+    "unit": "words"
+  },
+  "venue": "magazine",
+  "genre": {
+    "primary": "P01/1.1",
+    "keep": [
+      "P01/1.1#C2"
+    ],
+    "break_on_purpose": []
+  },
+  "effect": {
+    "rasa": "karuna",
+    "reader_feels": "a quiet ache for a home that moved on"
+  },
+  "purpose": {
+    "think_or_do": "call your grandmother",
+    "success_test": "reader texts family"
+  },
+  "audience": {
+    "age_band": "25-40",
+    "background": "urban migrants",
+    "region": "Madhya Pradesh",
+    "language": "hinglish",
+    "formality": "low",
+    "awareness": "problem",
+    "code_mix": "light"
+  },
+  "context": {
+    "facts": [
+      "the colony is in Indore"
+    ],
+    "must_include": [
+      "the colony gate",
+      "a power cut"
+    ],
+    "uploads": []
+  },
+  "pov": null,
+  "tense": "past",
+  "voice_samples": {
+    "love": [],
+    "hate": [
+      "And that night they all learned what family really means."
+    ]
+  },
+  "explain_level": "lean",
+  "ending": "closed",
+  "symbols": {
+    "mode": "layered",
+    "intended": [
+      {
+        "symbol": "the diya",
+        "meaning": "waiting"
+      }
+    ]
+  },
+  "pace": "slow",
+  "user_boundaries": [
+    "dead pet",
+    "हिंसा"
+  ],
+  "angle_seed": null,
+  "permissions": {
+    "invent_personal_detail": false
+  },
+  "answered_by_user": [
+    "pov"
+  ]
+}

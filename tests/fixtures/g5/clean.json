@@ -1,0 +1,19 @@
+{
+  "run_id": "run_test",
+  "gate": "G5",
+  "draft": {
+    "id": "clean",
+    "text": "Asha found the cycle behind the shed. Its chain was rusty, and the front tyre had gone flat. She wheeled it out to the gate and waited for her brother.\n\nRavi came home at six. He looked at the bike, then at her, and laughed. \"Give me ten minutes,\" he said.\n\nThey fixed it together under the porch light. When the chain finally turned, Asha rode twice round the lane before dinner.",
+    "version": 1
+  },
+  "brief": {
+    "form": "short story",
+    "audience": {
+      "age_band": "18 to 25",
+      "region": "Lucknow, India",
+      "language": "en",
+      "formality": "low",
+      "awareness": "unaware"
+    }
+  }
+}

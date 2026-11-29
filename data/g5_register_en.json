@@ -1,0 +1,993 @@
+{
+  "list_version": "v0-2026-11-28",
+  "note": "Stands in for word-frequency values until a real frequency list is allowed. Levels: formal = thesaurus or office word a casual reader would not use; archaic = old or bookish word; informal = chat word that jars in a formal piece. Hints, not verdicts.",
+  "fits_roles": {
+    "source": "hand-built v0, calibrate: pending",
+    "formal": [
+      "judge",
+      "lawyer",
+      "advocate",
+      "professor",
+      "principal",
+      "teacher",
+      "officer",
+      "clerk",
+      "bureaucrat",
+      "official",
+      "doctor",
+      "priest",
+      "pandit",
+      "minister",
+      "manager",
+      "scholar",
+      "anchor",
+      "announcer",
+      "narrator_formal",
+      "elder"
+    ],
+    "archaic": [
+      "priest",
+      "pandit",
+      "scholar",
+      "elder",
+      "king",
+      "queen",
+      "raja",
+      "rani",
+      "poet",
+      "sage"
+    ]
+  },
+  "lists": {
+    "formal": {
+      "source": "hand-built v0, calibrate: pending",
+      "entries": [
+        {
+          "id": "g5reg_0001",
+          "text": "utilise",
+          "swap": [
+            "use"
+          ]
+        },
+        {
+          "id": "g5reg_0002",
+          "text": "utilize",
+          "swap": [
+            "use"
+          ]
+        },
+        {
+          "id": "g5reg_0003",
+          "text": "commence",
+          "swap": [
+            "start",
+            "begin"
+          ]
+        },
+        {
+          "id": "g5reg_0004",
+          "text": "endeavour",
+          "swap": [
+            "try"
+          ]
+        },
+        {
+          "id": "g5reg_0005",
+          "text": "endeavor",
+          "swap": [
+            "try"
+          ]
+        },
+        {
+          "id": "g5reg_0006",
+          "text": "ascertain",
+          "swap": [
+            "find out",
+            "check"
+          ]
+        },
+        {
+          "id": "g5reg_0007",
+          "text": "procure",
+          "swap": [
+            "get",
+            "buy"
+          ]
+        },
+        {
+          "id": "g5reg_0008",
+          "text": "reside",
+          "swap": [
+            "live"
+          ]
+        },
+        {
+          "id": "g5reg_0009",
+          "text": "facilitate",
+          "swap": [
+            "help",
+            "make easier"
+          ]
+        },
+        {
+          "id": "g5reg_0010",
+          "text": "subsequently",
+          "swap": [
+            "later",
+            "then"
+          ]
+        },
+        {
+          "id": "g5reg_0011",
+          "text": "approximately",
+          "swap": [
+            "about"
+          ]
+        },
+        {
+          "id": "g5reg_0012",
+          "text": "sufficient",
+          "swap": [
+            "enough"
+          ]
+        },
+        {
+          "id": "g5reg_0013",
+          "text": "enquire",
+          "swap": [
+            "ask"
+          ]
+        },
+        {
+          "id": "g5reg_0014",
+          "text": "inquire",
+          "swap": [
+            "ask"
+          ]
+        },
+        {
+          "id": "g5reg_0015",
+          "text": "terminate",
+          "swap": [
+            "end",
+            "stop"
+          ]
+        },
+        {
+          "id": "g5reg_0016",
+          "text": "perceive",
+          "swap": [
+            "see",
+            "notice"
+          ]
+        },
+        {
+          "id": "g5reg_0017",
+          "text": "possess",
+          "swap": [
+            "have",
+            "own"
+          ]
+        },
+        {
+          "id": "g5reg_0018",
+          "text": "additionally",
+          "swap": [
+            "also"
+          ]
+        },
+        {
+          "id": "g5reg_0019",
+          "text": "nevertheless",
+          "swap": [
+            "still",
+            "even so"
+          ]
+        },
+        {
+          "id": "g5reg_0020",
+          "text": "consequently",
+          "swap": [
+            "so"
+          ]
+        },
+        {
+          "id": "g5reg_0021",
+          "text": "depart",
+          "swap": [
+            "leave"
+          ]
+        },
+        {
+          "id": "g5reg_0022",
+          "text": "beverage",
+          "swap": [
+            "drink"
+          ]
+        },
+        {
+          "id": "g5reg_0023",
+          "text": "residence",
+          "swap": [
+            "home",
+            "house"
+          ]
+        },
+        {
+          "id": "g5reg_0024",
+          "text": "attire",
+          "swap": [
+            "clothes"
+          ]
+        },
+        {
+          "id": "g5reg_0025",
+          "text": "peruse",
+          "swap": [
+            "read",
+            "look through"
+          ]
+        },
+        {
+          "id": "g5reg_0026",
+          "text": "deem",
+          "swap": [
+            "think",
+            "judge"
+          ]
+        },
+        {
+          "id": "g5reg_0027",
+          "text": "ameliorate",
+          "swap": [
+            "improve"
+          ]
+        },
+        {
+          "id": "g5reg_0028",
+          "text": "myriad",
+          "swap": [
+            "many"
+          ]
+        },
+        {
+          "id": "g5reg_0029",
+          "text": "plethora",
+          "swap": [
+            "lot",
+            "glut"
+          ]
+        },
+        {
+          "id": "g5reg_0030",
+          "text": "elucidate",
+          "swap": [
+            "explain"
+          ]
+        },
+        {
+          "id": "g5reg_0031",
+          "text": "cognizant",
+          "swap": [
+            "aware"
+          ]
+        },
+        {
+          "id": "g5reg_0032",
+          "text": "erroneous",
+          "swap": [
+            "wrong"
+          ]
+        },
+        {
+          "id": "g5reg_0033",
+          "text": "ubiquitous",
+          "swap": [
+            "everywhere",
+            "common"
+          ]
+        },
+        {
+          "id": "g5reg_0034",
+          "text": "transpire",
+          "swap": [
+            "happen"
+          ]
+        },
+        {
+          "id": "g5reg_0035",
+          "text": "ensue",
+          "swap": [
+            "follow"
+          ]
+        },
+        {
+          "id": "g5reg_0036",
+          "text": "notwithstanding",
+          "swap": [
+            "despite"
+          ]
+        },
+        {
+          "id": "g5reg_0037",
+          "text": "whilst",
+          "swap": [
+            "while"
+          ]
+        },
+        {
+          "id": "g5reg_0038",
+          "text": "amongst",
+          "swap": [
+            "among"
+          ]
+        },
+        {
+          "id": "g5reg_0039",
+          "text": "prior to",
+          "swap": [
+            "before"
+          ]
+        },
+        {
+          "id": "g5reg_0040",
+          "text": "in lieu of",
+          "swap": [
+            "instead of"
+          ]
+        },
+        {
+          "id": "g5reg_0041",
+          "text": "with regard to",
+          "swap": [
+            "about"
+          ]
+        },
+        {
+          "id": "g5reg_0042",
+          "text": "masticate",
+          "swap": [
+            "chew"
+          ]
+        },
+        {
+          "id": "g5reg_0043",
+          "text": "abode",
+          "swap": [
+            "home"
+          ]
+        },
+        {
+          "id": "g5reg_0044",
+          "text": "proceed",
+          "swap": [
+            "go",
+            "carry on"
+          ]
+        },
+        {
+          "id": "g5reg_0045",
+          "text": "moreover",
+          "swap": [
+            "also",
+            "and"
+          ]
+        },
+        {
+          "id": "g5reg_0046",
+          "text": "furthermore",
+          "swap": [
+            "also"
+          ]
+        },
+        {
+          "id": "g5reg_0047",
+          "text": "demonstrate",
+          "swap": [
+            "show"
+          ]
+        },
+        {
+          "id": "g5reg_0048",
+          "text": "considerable",
+          "swap": [
+            "big",
+            "a lot of"
+          ]
+        },
+        {
+          "id": "g5reg_0049",
+          "text": "lachrymose",
+          "swap": [
+            "tearful",
+            "weepy"
+          ]
+        },
+        {
+          "id": "g5reg_0050",
+          "text": "loquacious",
+          "swap": [
+            "chatty"
+          ]
+        },
+        {
+          "id": "g5reg_0051",
+          "text": "pulchritude",
+          "swap": [
+            "beauty"
+          ]
+        },
+        {
+          "id": "g5reg_0052",
+          "text": "perspicacious",
+          "swap": [
+            "sharp"
+          ]
+        },
+        {
+          "id": "g5reg_0053",
+          "text": "obfuscate",
+          "swap": [
+            "hide",
+            "blur"
+          ]
+        },
+        {
+          "id": "g5reg_0054",
+          "text": "crepuscular",
+          "swap": [
+            "dusky"
+          ]
+        },
+        {
+          "id": "g5reg_0055",
+          "text": "susurrus",
+          "swap": [
+            "whisper"
+          ]
+        },
+        {
+          "id": "g5reg_0056",
+          "text": "effulgent",
+          "swap": [
+            "bright"
+          ]
+        }
+      ]
+    },
+    "archaic": {
+      "source": "hand-built v0, calibrate: pending",
+      "entries": [
+        {
+          "id": "g5reg_0101",
+          "text": "hitherto",
+          "swap": [
+            "until now",
+            "so far"
+          ]
+        },
+        {
+          "id": "g5reg_0102",
+          "text": "heretofore",
+          "swap": [
+            "until now"
+          ]
+        },
+        {
+          "id": "g5reg_0103",
+          "text": "henceforth",
+          "swap": [
+            "from now on"
+          ]
+        },
+        {
+          "id": "g5reg_0104",
+          "text": "aforementioned",
+          "swap": [
+            "this",
+            "that"
+          ]
+        },
+        {
+          "id": "g5reg_0105",
+          "text": "albeit",
+          "swap": [
+            "though"
+          ]
+        },
+        {
+          "id": "g5reg_0106",
+          "text": "ere",
+          "swap": [
+            "before"
+          ]
+        },
+        {
+          "id": "g5reg_0107",
+          "text": "oft",
+          "swap": [
+            "often"
+          ]
+        },
+        {
+          "id": "g5reg_0108",
+          "text": "perchance",
+          "swap": [
+            "maybe"
+          ]
+        },
+        {
+          "id": "g5reg_0109",
+          "text": "betwixt",
+          "swap": [
+            "between"
+          ]
+        },
+        {
+          "id": "g5reg_0110",
+          "text": "forthwith",
+          "swap": [
+            "at once"
+          ]
+        },
+        {
+          "id": "g5reg_0111",
+          "text": "whence",
+          "swap": [
+            "from where"
+          ]
+        },
+        {
+          "id": "g5reg_0112",
+          "text": "thence",
+          "swap": [
+            "from there"
+          ]
+        },
+        {
+          "id": "g5reg_0113",
+          "text": "whereupon",
+          "swap": [
+            "and then"
+          ]
+        },
+        {
+          "id": "g5reg_0114",
+          "text": "wherein",
+          "swap": [
+            "where",
+            "in which"
+          ]
+        },
+        {
+          "id": "g5reg_0115",
+          "text": "nigh",
+          "swap": [
+            "near",
+            "nearly"
+          ]
+        },
+        {
+          "id": "g5reg_0116",
+          "text": "mayhap",
+          "swap": [
+            "maybe"
+          ]
+        },
+        {
+          "id": "g5reg_0117",
+          "text": "verily",
+          "swap": [
+            "truly"
+          ]
+        },
+        {
+          "id": "g5reg_0118",
+          "text": "wherefore",
+          "swap": [
+            "why"
+          ]
+        },
+        {
+          "id": "g5reg_0119",
+          "text": "thereof",
+          "swap": [
+            "of it"
+          ]
+        },
+        {
+          "id": "g5reg_0120",
+          "text": "anon",
+          "swap": [
+            "soon"
+          ]
+        }
+      ]
+    },
+    "informal": {
+      "source": "hand-built v0, calibrate: pending",
+      "entries": [
+        {
+          "id": "g5reg_0201",
+          "text": "gonna",
+          "swap": [
+            "going to"
+          ]
+        },
+        {
+          "id": "g5reg_0202",
+          "text": "wanna",
+          "swap": [
+            "want to"
+          ]
+        },
+        {
+          "id": "g5reg_0203",
+          "text": "gotta",
+          "swap": [
+            "have to"
+          ]
+        },
+        {
+          "id": "g5reg_0204",
+          "text": "kinda",
+          "swap": [
+            "somewhat"
+          ]
+        },
+        {
+          "id": "g5reg_0205",
+          "text": "sorta",
+          "swap": [
+            "somewhat"
+          ]
+        },
+        {
+          "id": "g5reg_0206",
+          "text": "dunno",
+          "swap": [
+            "do not know"
+          ]
+        },
+        {
+          "id": "g5reg_0207",
+          "text": "ain't",
+          "swap": [
+            "is not"
+          ]
+        },
+        {
+          "id": "g5reg_0208",
+          "text": "lol",
+          "swap": []
+        },
+        {
+          "id": "g5reg_0209",
+          "text": "omg",
+          "swap": []
+        },
+        {
+          "id": "g5reg_0210",
+          "text": "btw",
+          "swap": [
+            "by the way"
+          ]
+        },
+        {
+          "id": "g5reg_0211",
+          "text": "yeah",
+          "swap": [
+            "yes"
+          ]
+        },
+        {
+          "id": "g5reg_0212",
+          "text": "nope",
+          "swap": [
+            "no"
+          ]
+        },
+        {
+          "id": "g5reg_0213",
+          "text": "lemme",
+          "swap": [
+            "let me"
+          ]
+        },
+        {
+          "id": "g5reg_0214",
+          "text": "gimme",
+          "swap": [
+            "give me"
+          ]
+        },
+        {
+          "id": "g5reg_0215",
+          "text": "coz",
+          "swap": [
+            "because"
+          ]
+        },
+        {
+          "id": "g5reg_0216",
+          "text": "cuz",
+          "swap": [
+            "because"
+          ]
+        },
+        {
+          "id": "g5reg_0217",
+          "text": "awesome",
+          "swap": [
+            "excellent"
+          ]
+        },
+        {
+          "id": "g5reg_0218",
+          "text": "chill",
+          "swap": [
+            "calm down"
+          ]
+        },
+        {
+          "id": "g5reg_0219",
+          "text": "dude",
+          "swap": [
+            "friend"
+          ]
+        },
+        {
+          "id": "g5reg_0220",
+          "text": "bro",
+          "swap": [
+            "brother"
+          ]
+        }
+      ]
+    }
+  },
+  "stopwords": {
+    "source": "hand-built v0, calibrate: pending",
+    "words": [
+      "a",
+      "an",
+      "the",
+      "and",
+      "or",
+      "but",
+      "if",
+      "so",
+      "of",
+      "to",
+      "in",
+      "on",
+      "at",
+      "by",
+      "for",
+      "with",
+      "from",
+      "into",
+      "onto",
+      "up",
+      "down",
+      "out",
+      "over",
+      "under",
+      "as",
+      "is",
+      "am",
+      "are",
+      "was",
+      "were",
+      "be",
+      "been",
+      "being",
+      "do",
+      "does",
+      "did",
+      "done",
+      "have",
+      "has",
+      "had",
+      "will",
+      "would",
+      "shall",
+      "should",
+      "can",
+      "could",
+      "may",
+      "might",
+      "must",
+      "not",
+      "no",
+      "yes",
+      "i",
+      "me",
+      "my",
+      "mine",
+      "we",
+      "us",
+      "our",
+      "you",
+      "your",
+      "he",
+      "him",
+      "his",
+      "she",
+      "her",
+      "hers",
+      "it",
+      "its",
+      "they",
+      "them",
+      "their",
+      "this",
+      "that",
+      "these",
+      "those",
+      "there",
+      "here",
+      "what",
+      "which",
+      "who",
+      "whom",
+      "whose",
+      "when",
+      "where",
+      "why",
+      "how",
+      "then",
+      "than",
+      "too",
+      "very",
+      "just",
+      "only",
+      "also",
+      "all",
+      "any",
+      "some",
+      "each",
+      "every",
+      "more",
+      "most",
+      "much",
+      "many",
+      "one",
+      "two",
+      "said",
+      "says",
+      "say",
+      "asked",
+      "asks",
+      "replied",
+      "told",
+      "tell",
+      "about",
+      "after",
+      "before",
+      "again",
+      "still",
+      "even",
+      "back",
+      "off",
+      "now",
+      "like",
+      "get",
+      "got",
+      "go",
+      "went",
+      "come",
+      "came",
+      "know",
+      "knew",
+      "see",
+      "saw",
+      "want",
+      "let",
+      "make",
+      "made",
+      "take",
+      "took",
+      "way",
+      "thing",
+      "things",
+      "own",
+      "such",
+      "other",
+      "another",
+      "both",
+      "while",
+      "because",
+      "through",
+      "until",
+      "against",
+      "between",
+      "without",
+      "within",
+      "upon",
+      "around",
+      "never",
+      "always",
+      "ever",
+      "well",
+      "really",
+      "oh",
+      "okay",
+      "ok",
+      "though",
+      "although",
+      "whether",
+      "once",
+      "less",
+      "quite",
+      "rather",
+      "almost",
+      "already",
+      "yet",
+      "soon",
+      "later",
+      "away",
+      "across",
+      "along",
+      "behind",
+      "beside",
+      "among",
+      "toward",
+      "towards",
+      "either",
+      "neither",
+      "nor",
+      "none",
+      "something",
+      "nothing",
+      "anything",
+      "everything",
+      "someone",
+      "anyone",
+      "everyone",
+      "nobody",
+      "somebody",
+      "myself",
+      "yourself",
+      "himself",
+      "herself",
+      "itself",
+      "ourselves",
+      "themselves",
+      "cannot",
+      "can't",
+      "don't",
+      "didn't",
+      "won't",
+      "it's",
+      "i'm",
+      "that's",
+      "there's",
+      "we're",
+      "they're",
+      "you're",
+      "isn't",
+      "wasn't",
+      "aren't",
+      "weren't",
+      "hasn't",
+      "haven't",
+      "hadn't",
+      "doesn't",
+      "couldn't",
+      "wouldn't",
+      "shouldn't",
+      "i'll",
+      "i'd",
+      "i've",
+      "we'll",
+      "let's",
+      "last",
+      "first",
+      "next",
+      "same",
+      "little",
+      "enough"
+    ]
+  }
+}

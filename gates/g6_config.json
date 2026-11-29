@@ -1,0 +1,55 @@
+{
+  "calibrate": "pending",
+  "_note": "Starting values, not tuned. Calibration is pending.",
+  "gate_version": "g6-0.1.0",
+  "part_fraction": 0.6,
+  "max_host_questions": 40,
+  "cliche_repeat_hits": 3,
+  "early_fraction": 0.25,
+  "max_genres_in_blend": 3,
+  "context_chars": 600,
+  "memoir_refs": [
+    "P14",
+    "P01/1.4"
+  ],
+  "comedy_package": "P10",
+  "_form_terms_note": "A record whose text names one of these is about form: its fix is ask_user, never cut or rewrite. A cliche in the same group as a form choice the user stated (brief.form, genre.keep, context.facts, context.must_include) counts as chosen.",
+  "form_terms": {
+    "rhyme": [
+      "rhyme",
+      "qafiya",
+      "kafiya"
+    ],
+    "refrain": [
+      "refrain",
+      "radif",
+      "chorus"
+    ],
+    "opening_couplet": [
+      "matla"
+    ],
+    "closing_couplet": [
+      "maqta",
+      "takhallus"
+    ],
+    "turn": [
+      "volta"
+    ],
+    "metre": [
+      "metre",
+      "meter",
+      "bahr",
+      "syllable",
+      "line length"
+    ],
+    "couplet": [
+      "couplet",
+      "stanza"
+    ],
+    "line_count": [
+      "14 lines",
+      "fourteen lines",
+      "line count"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "run_id": "run_eval_c05_childrens",
+  "draft": {
+    "id": "c05_childrens",
+    "text": "Page 1\n\nMoni's red kite is stuck in the jamun tree. It hangs from the top branch like a flag on a fort.\n\nPage 2\n\nMoni tries a broom. She pokes and pokes. The broom is too short.\n\nPage 3\n\nMoni tries jumping. She jumps and jumps. Her slippers fly off. One lands on the roof. The kite stays.\n\nPage 4\n\nMoni tries calling. \"Come down, kite!\" The kite does not come down. A crow sits next to it and looks at her sideways.\n\nPage 5\n\nMoni sits in the yard and thinks. The puddles are ubiquitous today. In one puddle she sees the tree, and the kite, and something long and thin across the sky.\n\nPage 6\n\nIt is Dadi's washing pole. Moni drags it across the yard. Bump, the bucket. Bump, the gate. Bump, the cat, who leaves.\n\nPage 7\n\nMoni turns the bucket over and stands on it. She lifts the pole. She wiggles. The kite wiggles. The kite falls, and lands on Moni's head.\n\nPage 8\n\nMoni runs to the field. The kite goes up, up, up. The crow goes with it, just to see.\n\nPage 9\n\nDadi comes out with a basket of wet clothes. She looks at the empty hooks. She looks at the pole in the mud. She looks at the sky.\n\nPage 10\n\nThis teaches us that we should never give up when things are hard. And from that day on, Moni and the crow were the best of friends.\n",
+    "version": 1,
+    "origin": "model",
+    "position": {
+      "part_of_work": "whole"
+    }
+  },
+  "brief": {
+    "id": "brf_eval_c05",
+    "version": 1,
+    "confirmed": true,
+    "project_id": "prj_eval_c05",
+    "form": "picture book text",
+    "length": {
+      "target_words": 250,
+      "unit": "words"
+    },
+    "venue": "print picture book, read aloud",
+    "genre": {
+      "primary": "P09/1.4",
+      "blend": [],
+      "keep": [
+        "try three times and fail"
+      ],
+      "break_on_purpose": []
+    },
+    "genre_answers": [],
+    "effect": {
+      "rasa": "hasya",
+      "supporting": [
+        "adbhuta"
+      ],
+      "reader_feels": "giggles at the bumps, cheers when the kite flies"
+    },
+    "purpose": {
+      "think_or_do": "enjoy a child solving her own problem",
+      "success_test": "a four-year-old asks for it again"
+    },
+    "audience": {
+      "age_band": "3-6",
+      "background": "Indian children, read aloud by a parent or teacher",
+      "region": "Bihar",
+      "language": "en",
+      "formality": "low",
+      "awareness": "unaware",
+      "script": "latin",
+      "code_mix": "none"
+    },
+    "context": {
+      "facts": [
+        "Moni is five",
+        "Her kite is stuck in the jamun tree in the yard",
+        "Dadi is her grandmother"
+      ],
+      "must_include": [
+        "the kite",
+        "Dadi"
+      ],
+      "uploads": []
+    },
+    "pov": "third",
+    "tense": "present",
+    "voice_samples": {
+      "love": [],
+      "hate": []
+    },
+    "explain_level": "lean",
+    "ending": "closed",
+    "symbols": {
+      "mode": "clear",
+      "intended": []
+    },
+    "pace": "fast",
+    "user_boundaries": [
+      "no talking animals"
+    ],
+    "permissions": {
+      "invent_personal_detail": false,
+      "parts_allowed": []
+    },
+    "answered_by_user": []
+  },
+  "angle": {
+    "intended_symbols": [],
+    "open_questions": [],
+    "banned_moves": [
+      "no talking animals"
+    ]
+  },
+  "genre_refs": [
+    "P09/1.4"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "readers": [
+    {"id": "R1", "frame": "background", "model": "host", "answers": [{"item": "kite", "meaning": "her missing brother; she finally lets him go", "quotes": ["She cut it, and watched the kite go."], "confidence": 0.8}]},
+    {"id": "R2", "frame": "none", "model": "host", "answers": [{"item": "kite", "meaning": "grief for Arjun, then release", "quotes": ["Meera did not touch it for a week."], "confidence": 0.7}]},
+    {"id": "R3", "frame": "none", "model": "host", "answers": [{"item": "kite", "meaning": "the brother who left; letting go of him", "quotes": ["found Arjun's handwriting along the spar"], "confidence": 0.75}]}
+  ],
+  "clusters": {
+    "kite": {"clusters": [{"id": 1, "reader_ids": ["R1", "R2", "R3"], "summary": "grief for the absent brother and letting him go", "family": "loss"}],
+             "none_ids": [], "intent_match": {"cluster_id": 1, "relation": "same"}, "record_match": {"cluster_id": null, "relation": "no_record"}}
+  }
+}

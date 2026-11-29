@@ -1,0 +1,7 @@
+{
+  "calibrate": "pending",
+  "top_per_gate": 3,
+  "per_category_cap": 2,
+  "max_loops": 2,
+  "note": "Starting values, not tuned. Calibration is pending."
+}

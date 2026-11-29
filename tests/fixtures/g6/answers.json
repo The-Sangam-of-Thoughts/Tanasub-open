@@ -1,0 +1,13 @@
+{
+  "answers": [
+    {"key": "P02/1.2#M1", "answer": "yes", "quote": "The body of Mr Dutta, the postmaster, was found"},
+    {"key": "P02/1.2#M8", "answer": "yes", "quote": "Meera Kulkarni ran the bakery"},
+    {"key": "P02/1.2#M12", "answer": "no", "looked": "last paragraph"},
+    {"key": "P02/1.2#M15", "answer": "yes", "quote": "Meera closed the case at last"},
+    {"key": "P02/1.2#M16", "answer": "no", "looked": "whole draft"},
+    {"key": "P02/1.2#C8", "answer": "no", "looked": "whole draft"},
+    {"key": "P02/1.2#C3", "turned": "no"},
+    {"key": "P99/9.9#M1", "answer": "yes", "quote": "x"}
+  ],
+  "memoir": []
+}

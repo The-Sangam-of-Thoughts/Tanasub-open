@@ -1,0 +1,89 @@
+{
+  "calibrate": "pending",
+  "_note": "Starting values, not tuned. Calibration is pending.",
+  "weights": {
+    "recur": 3,
+    "echo": 3,
+    "attention": 2
+  },
+  "R_cap": 4,
+  "A_cap": 2.0,
+  "windows": {
+    "opening": 0.15,
+    "ending": 0.15,
+    "turn": [
+      0.333,
+      0.667
+    ]
+  },
+  "repeat_min": 3,
+  "repeat_skip": [
+    "same",
+    "other",
+    "first",
+    "last",
+    "only",
+    "next",
+    "whole",
+    "time",
+    "moment",
+    "thing",
+    "things",
+    "something",
+    "nothing",
+    "everything",
+    "kind",
+    "sort",
+    "while",
+    "day",
+    "days",
+    "night",
+    "morning",
+    "afternoon",
+    "evening",
+    "year",
+    "years",
+    "week"
+  ],
+  "repeat_languages": [
+    "en"
+  ],
+  "k_deep_per_words": 1000,
+  "k_deep_min": 2,
+  "k_deep_max": 5,
+  "short_piece_words": 400,
+  "k_deep_short_cap": 1,
+  "k_light_per_deep": 2,
+  "whole_text_max_words": 6000,
+  "gloss_patterns": [
+    "stood for",
+    "stands for",
+    "symbol of",
+    "symboli[sz]ed",
+    "was meant to show"
+  ],
+  "label_stopwords": [
+    "the",
+    "and",
+    "her",
+    "his",
+    "its",
+    "our",
+    "their",
+    "your",
+    "this",
+    "that",
+    "which",
+    "who",
+    "with",
+    "for",
+    "from",
+    "into",
+    "keeps",
+    "kept"
+  ],
+  "confidence_floor": 0.3,
+  "T_none": 0.5,
+  "T_agree": 0.6,
+  "thin_min_sources": 2
+}

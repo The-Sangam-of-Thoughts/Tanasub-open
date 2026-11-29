@@ -1,0 +1,24 @@
+{
+  "run_id": "run_fixture_g3",
+  "gate": "G3",
+  "draft": {
+    "id": "ch2",
+    "version": 1,
+    "text": "Asha pushed the gate open and turned her green eyes to the yard. Ravi died that winter, in the room above the shop.\n\nIn spring, “Leave the door open,” said Ravi, from the stairs.\n",
+    "position": {"part_of_work": "part", "index": 2, "total": 3}
+  },
+  "brief": {"ending": "closed", "claims_allowed": []},
+  "graph": {
+    "nodes": [
+      {"id": "nod_asha", "kind": "character", "label": "Asha", "attrs": {"aliases": []},
+       "first_seen": {"start": 0, "end": 4, "quote": "Asha", "draft_id": "ch1", "draft_version": 2},
+       "sources": [{"kind": "draft", "ref": "ch1", "date": "2026-11-20"}], "status": "active"},
+      {"id": "nod_ch1_f1", "kind": "fact", "label": "Asha eye_colour",
+       "attrs": {"subject": "nod_asha", "slot": "eye_colour", "value": "brown", "stance": "narrated",
+                 "frame": "present", "single_valued": true},
+       "first_seen": {"start": 40, "end": 60, "quote": "her brown eyes narrowed", "draft_id": "ch1", "draft_version": 2},
+       "sources": [{"kind": "draft", "ref": "ch1", "date": "2026-11-20"}], "status": "active"}
+    ],
+    "edges": []
+  }
+}

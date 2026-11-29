@@ -1,0 +1,20 @@
+{
+  "run_id": "run_test",
+  "gate": "G5",
+  "draft": {
+    "id": "hinglish",
+    "text": "Kal exam hai aur mujhe kuch bhi yaad nahi. Riya ne kitaab kholi, phir band kar di. Mummy ne awaaz di, chai bana rahi hoon, aa jao. Riya hans padi aur neeche chali gayi.",
+    "version": 1
+  },
+  "brief": {
+    "form": "short story",
+    "audience": {
+      "age_band": "18 to 25",
+      "region": "Delhi",
+      "language": "hinglish",
+      "formality": "low",
+      "script": "latin",
+      "code_mix": "native"
+    }
+  }
+}

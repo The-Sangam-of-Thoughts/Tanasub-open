@@ -1,0 +1,186 @@
+{
+  "calibrate": "pending",
+  "gate_version": "g5-v0",
+  "note": "Starting values, not tuned. Calibration is pending.",
+  "register_flag_levels": {
+    "low": [
+      "formal",
+      "archaic"
+    ],
+    "mid": [
+      "archaic"
+    ],
+    "high": []
+  },
+  "informal_flag_formalities": [
+    "high"
+  ],
+  "default_formality": "mid",
+  "young_age_bands": [
+    "under 8",
+    "8 to 12",
+    "13 to 17"
+  ],
+  "fast_pace_lowers_formality": true,
+  "rare_words_per_sentence_minor": 3,
+  "voice_sample_min_words": 300,
+  "voice_formal_per_1000_keep": 8,
+  "stale_severity": {
+    "stale_idiom": "minor",
+    "dated_slang": "minor",
+    "calque": "info",
+    "bureaucratic": "info"
+  },
+  "period_markers": [
+    "period",
+    "historical",
+    "archaic",
+    "1920s",
+    "1960s",
+    "1970s",
+    "1990s"
+  ],
+  "repeat_window_content_words": 40,
+  "repeat_min_length": 4,
+  "repeat_min_uses": 3,
+  "repeat_severity": "info",
+  "repeat_anchor_paragraphs": 3,
+  "refrain_line_end_min": 3,
+  "refrain_line_end_min_refrain_form": 2,
+  "refrain_genres": [
+    "P12"
+  ],
+  "refrain_forms": [
+    "poem",
+    "poetry",
+    "song",
+    "lyric",
+    "jingle",
+    "voice-over",
+    "voiceover",
+    "chant",
+    "ghazal",
+    "nazm",
+    "rap"
+  ],
+  "refrain_head_words": 3,
+  "opener_run_min": 3,
+  "codemix": {
+    "edge_tag_share": 0.5,
+    "edge_min_sentences": 3,
+    "tag_reuse_per_1000": 15,
+    "tag_reuse_min_count": 3,
+    "alternation_run": 4,
+    "sentence_hi_share": 0.7,
+    "sentence_en_share": 0.1,
+    "edit_distance_max": 1,
+    "edit_distance_min_len": 5
+  },
+  "flow": {
+    "strong_forms": [
+      "essay",
+      "explainer",
+      "ad",
+      "advert",
+      "post",
+      "product description",
+      "article",
+      "blog",
+      "newsletter",
+      "speech",
+      "op-ed"
+    ],
+    "off_forms": [
+      "script",
+      "screenplay",
+      "poem",
+      "poetry",
+      "song",
+      "lyric",
+      "jingle",
+      "stand-up",
+      "standup",
+      "ghazal",
+      "nazm"
+    ],
+    "opening_words": 6,
+    "gap_run": 3,
+    "gap_run_unaware": 2,
+    "pronoun_openers": [
+      "this",
+      "that",
+      "these",
+      "those",
+      "it",
+      "its",
+      "they",
+      "their",
+      "he",
+      "she",
+      "his",
+      "her",
+      "such",
+      "here",
+      "there",
+      "then",
+      "so",
+      "but",
+      "and",
+      "yet",
+      "also",
+      "still",
+      "both",
+      "each"
+    ],
+    "stress_check": false,
+    "weak_tails": [
+      "as well",
+      "etc",
+      "and so on",
+      "in order to do so",
+      "and stuff"
+    ]
+  },
+  "spelling_check": true,
+  "dialogue_heavy_share": 0.3,
+  "m1_chunk_words": 1500,
+  "m1_new_spans_per_chunk": 3,
+  "cap_flags_per_1000": 25,
+  "cap_min": 10,
+  "m1_severity_by_label": {
+    "too_formal": "info",
+    "too_informal": "info",
+    "dated": "minor",
+    "foreign_to_speaker": "minor",
+    "forced": "minor",
+    "uncertain": "info",
+    "flow_gap": null
+  },
+  "m1_drop_labels": [
+    "fits",
+    "natural",
+    "flow_ok"
+  ],
+  "m1_skip_subtypes": [
+    "repeat",
+    "repeat_opener",
+    "spelling_mix"
+  ],
+  "cap_priority": [
+    "stale_idiom",
+    "dated_slang",
+    "calque",
+    "bureaucratic",
+    "register",
+    "speaker_fit",
+    "language_mismatch",
+    "tag_edge",
+    "tag_reuse",
+    "alternation",
+    "spelling_mix",
+    "flow_gap",
+    "flow_stress",
+    "repeat_opener",
+    "repeat"
+  ]
+}

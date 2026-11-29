@@ -1,0 +1,1795 @@
+{
+  "list_version": "v0.1-2026-11-28",
+  "note": "pace is null: no package has a Pace line (build decision 6)",
+  "record_count": 140,
+  "norms": [
+    {
+      "ref": "P01/1.1",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Literary realist (character-and-consciousness realism)"
+    },
+    {
+      "ref": "P01/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "very_lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Minimalist"
+    },
+    {
+      "ref": "P01/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Lyrical"
+    },
+    {
+      "ref": "P01/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Autofiction"
+    },
+    {
+      "ref": "P01/1.5",
+      "explain": [
+        {
+          "aspect": "magic",
+          "level": "lean"
+        },
+        {
+          "aspect": "consequences",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Magical realism, Latin American"
+    },
+    {
+      "ref": "P01/1.6",
+      "explain": [
+        {
+          "aspect": "magic",
+          "level": "lean"
+        },
+        {
+          "aspect": "consequences",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Magical realism, Indian"
+    },
+    {
+      "ref": "P01/1.7",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "very_lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Fabulist / Kafkaesque deadpan"
+    },
+    {
+      "ref": "P02/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Cozy"
+    },
+    {
+      "ref": "P02/1.1",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Whodunit (classic, \"fair play\")"
+    },
+    {
+      "ref": "P02/1.3",
+      "explain": [
+        {
+          "aspect": "process",
+          "level": "guided"
+        },
+        {
+          "aspect": "feeling",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Police procedural"
+    },
+    {
+      "ref": "P02/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Hardboiled / noir"
+    },
+    {
+      "ref": "P02/1.5",
+      "explain": [
+        {
+          "aspect": "law",
+          "level": "guided"
+        },
+        {
+          "aspect": "feeling",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Legal (courtroom / lawyer)"
+    },
+    {
+      "ref": "P02/1.6",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Heist"
+    },
+    {
+      "ref": "P02/1.7",
+      "explain": [
+        {
+          "aspect": "mechanism only",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Locked-room / impossible crime"
+    },
+    {
+      "ref": "P02/1.8",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Bengali detective fiction: Byomkesh, Feluda"
+    },
+    {
+      "ref": "P02/1.9",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Hindi / Urdu jasoosi and crime pulp"
+    },
+    {
+      "ref": "P03/1.1",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Psychological thriller"
+    },
+    {
+      "ref": "P03/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Spy thriller"
+    },
+    {
+      "ref": "P03/1.7",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Cross-cutting note for Indian spy and security settings"
+    },
+    {
+      "ref": "P03/1.8",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian spy fiction in prose"
+    },
+    {
+      "ref": "P03/1.3",
+      "explain": [
+        {
+          "aspect": "mechanism only",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Techno-thriller"
+    },
+    {
+      "ref": "P03/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Domestic thriller"
+    },
+    {
+      "ref": "P03/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Action thriller"
+    },
+    {
+      "ref": "P03/1.6",
+      "explain": [
+        {
+          "aspect": "history or finance puzzle",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian commercial thriller: conspiracy, mytho-history, corporate"
+    },
+    {
+      "ref": "P03/1.8#pulp",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian spy fiction in prose: pulp"
+    },
+    {
+      "ref": "P03/1.8#insider",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian spy fiction in prose: insider"
+    },
+    {
+      "ref": "P03/1.8#mission",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian spy fiction in prose: mission"
+    },
+    {
+      "ref": "P03/1.0",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "What the genre is (shared by all five)"
+    },
+    {
+      "ref": "P04/1.1",
+      "explain": [
+        {
+          "aspect": "nature",
+          "level": "lean"
+        },
+        {
+          "aspect": "rules",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Supernatural horror (ghost, demon, haunting, possession)"
+    },
+    {
+      "ref": "P04/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Psychological horror"
+    },
+    {
+      "ref": "P04/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Gothic"
+    },
+    {
+      "ref": "P04/1.4",
+      "explain": [
+        {
+          "aspect": "entity",
+          "level": "lean"
+        },
+        {
+          "aspect": "discovery chain",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Cosmic horror"
+    },
+    {
+      "ref": "P04/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Folk horror"
+    },
+    {
+      "ref": "P04/1.6",
+      "explain": [
+        {
+          "aspect": "cause",
+          "level": "lean"
+        },
+        {
+          "aspect": "physical sequence",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Body horror"
+    },
+    {
+      "ref": "P04/1.7",
+      "explain": [
+        {
+          "aspect": "motive",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Slasher"
+    },
+    {
+      "ref": "P04/1.8",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Bengali and regional ghost story"
+    },
+    {
+      "ref": "P04/1.9",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Hindi horror film and pulp"
+    },
+    {
+      "ref": "P04/1.10",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Horror-comedy"
+    },
+    {
+      "ref": "P05/1.1",
+      "explain": [
+        {
+          "aspect": "mechanism",
+          "level": "guided"
+        },
+        {
+          "aspect": "feeling",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Hard SF"
+    },
+    {
+      "ref": "P05/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Soft / social SF"
+    },
+    {
+      "ref": "P05/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Space opera"
+    },
+    {
+      "ref": "P05/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Cyberpunk"
+    },
+    {
+      "ref": "P05/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Dystopian"
+    },
+    {
+      "ref": "P05/1.6",
+      "explain": [
+        {
+          "aspect": "mechanism",
+          "level": "balanced"
+        },
+        {
+          "aspect": "moral",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Climate fiction (cli-fi)"
+    },
+    {
+      "ref": "P05/1.7",
+      "explain": [
+        {
+          "aspect": "rules once",
+          "level": "guided"
+        },
+        {
+          "aspect": "physics",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Time travel"
+    },
+    {
+      "ref": "P05/1.8",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "First contact"
+    },
+    {
+      "ref": "P05/1.9",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced_guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Bengali and other Indian-language SF"
+    },
+    {
+      "ref": "P05/1.10",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Anti-caste and postcolonial Indian SF"
+    },
+    {
+      "ref": "P05/1.12",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Solarpunk"
+    },
+    {
+      "ref": "P05/1.11",
+      "explain": [
+        {
+          "aspect": "hard SF and time-travel rules",
+          "level": "guided"
+        },
+        {
+          "aspect": "soft",
+          "level": "balanced"
+        },
+        {
+          "aspect": "cyberpunk and first contact feeling",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Not covered (named, no entry)"
+    },
+    {
+      "ref": "P06/1.1",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Epic / high fantasy"
+    },
+    {
+      "ref": "P06/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Urban fantasy"
+    },
+    {
+      "ref": "P06/1.3",
+      "explain": [
+        {
+          "aspect": "known myth",
+          "level": "lean"
+        },
+        {
+          "aspect": "all",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Mythic retelling (general; Indian retelling is P11)"
+    },
+    {
+      "ref": "P06/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Sword and sorcery"
+    },
+    {
+      "ref": "P06/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Cozy fantasy"
+    },
+    {
+      "ref": "P06/1.6",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Portal fantasy"
+    },
+    {
+      "ref": "P06/1.7",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Grimdark"
+    },
+    {
+      "ref": "P06/1.8",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "South Asian tilism and dastan fantasy"
+    },
+    {
+      "ref": "P06/1.9",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Fantasy from non-European sources"
+    },
+    {
+      "ref": "P07/1.1",
+      "explain": [
+        {
+          "aspect": "feeling",
+          "level": "lean"
+        },
+        {
+          "aspect": "barrier",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Contemporary romance"
+    },
+    {
+      "ref": "P07/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Historical romance"
+    },
+    {
+      "ref": "P07/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Romantic comedy (owned here)"
+    },
+    {
+      "ref": "P07/1.4",
+      "explain": [
+        {
+          "aspect": "rules and cost",
+          "level": "balanced"
+        },
+        {
+          "aspect": "feeling",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Paranormal romance"
+    },
+    {
+      "ref": "P07/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Slow burn"
+    },
+    {
+      "ref": "P07/1.6",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Second chance"
+    },
+    {
+      "ref": "P07/1.7",
+      "explain": [
+        {
+          "aspect": "custom",
+          "level": "lean"
+        },
+        {
+          "aspect": "stakes",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian family-approval romance"
+    },
+    {
+      "ref": "P07/1.9#hindi_social",
+      "explain": [
+        {
+          "aspect": "stakes",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian-language popular romance: hindi social"
+    },
+    {
+      "ref": "P07/1.9#painkili",
+      "explain": [
+        {
+          "aspect": "feeling and strong on the class gap",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian-language popular romance: painkili"
+    },
+    {
+      "ref": "P07/1.9#tamil_soft",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian-language popular romance: tamil soft"
+    },
+    {
+      "ref": "P07/1.9#pratilipi",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian-language popular romance: pratilipi"
+    },
+    {
+      "ref": "P07/1.9",
+      "explain": [
+        {
+          "aspect": "custom and kin terms",
+          "level": "lean"
+        },
+        {
+          "aspect": "feeling",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian-language popular romance"
+    },
+    {
+      "ref": "P07/1.8",
+      "explain": [
+        {
+          "aspect": "feeling",
+          "level": "lean"
+        },
+        {
+          "aspect": "barrier",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "What Indian readers carry in from film (cross-subgenre note)"
+    },
+    {
+      "ref": "P08/1.1",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Historical saga (a period world across years or generations)"
+    },
+    {
+      "ref": "P08/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Biographical (fiction built on a real person)"
+    },
+    {
+      "ref": "P08/1.3",
+      "explain": [
+        {
+          "aspect": "divergence",
+          "level": "guided"
+        },
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Alternate history (one change, followed through)"
+    },
+    {
+      "ref": "P08/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Adventure quest (a journey to a goal, with obstacles)"
+    },
+    {
+      "ref": "P08/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Survival (the body against an environment)"
+    },
+    {
+      "ref": "P08/1.6",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Treasure hunt (clues, a map, a prize)"
+    },
+    {
+      "ref": "P08/1.7",
+      "explain": [
+        {
+          "aspect": "court politics for newcomers",
+          "level": "guided"
+        },
+        {
+          "aspect": "emotion",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian popular historical epic, serial"
+    },
+    {
+      "ref": "P08/1.8",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Indian travel-adventure tradition, Bengali"
+    },
+    {
+      "ref": "P09/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "very_lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Children's picture book (ages roughly 3 to 8; read aloud)"
+    },
+    {
+      "ref": "P09/1.7",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "very_lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Multilingual and bilingual read-aloud picture book (India; added)"
+    },
+    {
+      "ref": "P09/1.5",
+      "explain": [
+        {
+          "aspect": "word level",
+          "level": "guided"
+        },
+        {
+          "aspect": "feeling",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Early reader (and early chapter book; ages roughly 5 to 9; the child reads)"
+    },
+    {
+      "ref": "P09/1.6",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Middle grade (ages roughly 8 to 12)"
+    },
+    {
+      "ref": "P09/1.1",
+      "explain": [
+        {
+          "aspect": "feelings",
+          "level": "lean"
+        },
+        {
+          "aspect": "real-world facts",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Contemporary YA (teen point of view, real-world setting)"
+    },
+    {
+      "ref": "P09/1.2",
+      "explain": [
+        {
+          "aspect": "feelings",
+          "level": "lean"
+        },
+        {
+          "aspect": "real-world facts",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Campus (school and college; I own this)"
+    },
+    {
+      "ref": "P09/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "YA fantasy"
+    },
+    {
+      "ref": "P10/1.1",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Situational comedy (farce, sitcom, comedy of errors)"
+    },
+    {
+      "ref": "P10/1.2",
+      "explain": [
+        {
+          "aspect": "joke",
+          "level": "lean"
+        },
+        {
+          "aspect": "target",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Satire"
+    },
+    {
+      "ref": "P10/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Absurdist comedy"
+    },
+    {
+      "ref": "P10/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Parody"
+    },
+    {
+      "ref": "P10/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Romantic comedy: comic craft only (P07 owns the genre)"
+    },
+    {
+      "ref": "P10/1.6",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Hindi / Indian vyangya"
+    },
+    {
+      "ref": "P10/1.7",
+      "explain": [
+        {
+          "aspect": "joke",
+          "level": "lean"
+        },
+        {
+          "aspect": "feeling",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Affectionate character humour"
+    },
+    {
+      "ref": "P10/1.8",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Stand-up and sketch, written for performance"
+    },
+    {
+      "ref": "P11/1.1",
+      "explain": [
+        {
+          "aspect": "known plot",
+          "level": "lean"
+        },
+        {
+          "aspect": "one lesser-known variant",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Mythological retelling (Indian) (P11 owns this; P06 owns general myth fantasy)"
+    },
+    {
+      "ref": "P11/1.2",
+      "explain": [
+        {
+          "aspect": "who is who and when",
+          "level": "guided"
+        },
+        {
+          "aspect": "feeling",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Family saga"
+    },
+    {
+      "ref": "P11/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Partition and migration fiction"
+    },
+    {
+      "ref": "P11/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Small-town fiction"
+    },
+    {
+      "ref": "P11/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Hindi kahani"
+    },
+    {
+      "ref": "P11/1.6",
+      "explain": [],
+      "pace": null,
+      "source": "genre guide",
+      "note": "no explain level in the package; the brief's level decides",
+      "title": "Dalit and Adivasi narratives"
+    },
+    {
+      "ref": "P12/1.1",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Free verse"
+    },
+    {
+      "ref": "P12/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "very_lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Ghazal"
+    },
+    {
+      "ref": "P12/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Nazm"
+    },
+    {
+      "ref": "P12/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "extremely_lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Haiku"
+    },
+    {
+      "ref": "P12/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Sonnet"
+    },
+    {
+      "ref": "P12/1.6",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Spoken word / slam"
+    },
+    {
+      "ref": "P12/1.7",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Song lyric (including Hindi film song)"
+    },
+    {
+      "ref": "P12/1.8",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Jingle"
+    },
+    {
+      "ref": "P12/1.10",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Short social-media poetry / instapoetry"
+    },
+    {
+      "ref": "P12/1.9",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Hindi kavita: geet, nayi kavita, doha"
+    },
+    {
+      "ref": "P13/1.1",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Screenplay (feature film)"
+    },
+    {
+      "ref": "P13/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Web series episode (including Indian OTT, and Indian OTT crime)"
+    },
+    {
+      "ref": "P13/1.8",
+      "explain": [
+        {
+          "aspect": "emotion",
+          "level": "lean"
+        },
+        {
+          "aspect": "plot",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Vertical micro-drama"
+    },
+    {
+      "ref": "P13/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Stage play"
+    },
+    {
+      "ref": "P13/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Short film"
+    },
+    {
+      "ref": "P13/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Ad film (form and format only; brand craft is P15)"
+    },
+    {
+      "ref": "P13/1.6",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Game narrative"
+    },
+    {
+      "ref": "P13/1.7",
+      "explain": [
+        {
+          "aspect": "stakes",
+          "level": "guided"
+        },
+        {
+          "aspect": "feeling",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Interactive fiction (choice-based and parser; text)"
+    },
+    {
+      "ref": "P14/1.1",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Personal essay"
+    },
+    {
+      "ref": "P14/1.2",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Memoir"
+    },
+    {
+      "ref": "P14/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Opinion / op-ed"
+    },
+    {
+      "ref": "P14/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Explainer"
+    },
+    {
+      "ref": "P14/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Feature journalism"
+    },
+    {
+      "ref": "P14/1.6",
+      "explain": [
+        {
+          "aspect": "opinion",
+          "level": "lean"
+        },
+        {
+          "aspect": "background",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "News"
+    },
+    {
+      "ref": "P14/1.7",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Speech"
+    },
+    {
+      "ref": "P14/1.8",
+      "explain": [
+        {
+          "aspect": "method and terms",
+          "level": "guided"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Academic writing (essay, report, paper)"
+    },
+    {
+      "ref": "P14/1.9",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Admissions / statement-of-purpose essay"
+    },
+    {
+      "ref": "P14/1.10",
+      "explain": [],
+      "pace": null,
+      "source": "genre guide",
+      "note": "no explain level in the package; the brief's level decides",
+      "title": "Indian life-writing and testimony"
+    },
+    {
+      "ref": "P15/1.1",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean_balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Brand story / manifesto"
+    },
+    {
+      "ref": "P15/1.2",
+      "explain": [],
+      "pace": null,
+      "source": "genre guide",
+      "note": "level by awareness",
+      "title": "Campaign series (multi-episode)"
+    },
+    {
+      "ref": "P15/1.3",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Tagline / slogan"
+    },
+    {
+      "ref": "P15/1.4",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Print / outdoor ad"
+    },
+    {
+      "ref": "P15/1.5",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Social post / caption"
+    },
+    {
+      "ref": "P15/1.6",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "balanced"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Email"
+    },
+    {
+      "ref": "P15/1.7",
+      "explain": [
+        {
+          "aspect": "facts",
+          "level": "guided"
+        },
+        {
+          "aspect": "feeling",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Product description"
+    },
+    {
+      "ref": "P15/1.8",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "UGC / influencer script"
+    },
+    {
+      "ref": "P15/1.9",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "Festive campaign (Diwali, Eid, Raksha Bandhan, Onam, Pongal, Durga Puja, Christmas, Baisakhi, Chhath and others)"
+    },
+    {
+      "ref": "P15/1.10",
+      "explain": [
+        {
+          "aspect": "all",
+          "level": "lean"
+        }
+      ],
+      "pace": null,
+      "source": "genre guide",
+      "title": "WhatsApp / SMS broadcast"
+    },
+    {
+      "ref": "P15/1.0",
+      "explain": [],
+      "pace": null,
+      "source": "genre guide",
+      "note": "no explain level in the package; the brief's level decides",
+      "title": "Indian context (applies to every form)"
+    }
+  ]
+}

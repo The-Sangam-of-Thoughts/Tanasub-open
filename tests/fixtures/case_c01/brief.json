@@ -1,0 +1,18 @@
+{
+  "id": "brf_eval_c01", "version": 1, "confirmed": true, "project_id": "prj_eval_c01",
+  "form": "short story", "length": {"target_words": 500, "unit": "words"}, "venue": "anthology",
+  "genre": {"primary": "P02/1.2", "blend": [], "keep": [], "break_on_purpose": []},
+  "genre_answers": [],
+  "effect": {"rasa": "hasya", "supporting": ["shanta", "adbhuta"], "reader_feels": "amused, then quietly satisfied"},
+  "purpose": {"think_or_do": "enjoy a small puzzle solved fairly", "success_test": "the reader could have guessed the culprit from what was shown"},
+  "audience": {"age_band": "30-70", "background": "Indian English readers who like gentle mysteries", "region": "Meghalaya", "language": "en", "formality": "mid", "awareness": "unaware", "script": "latin", "code_mix": "none"},
+  "context": {"facts": ["Set in Laitumkhrah, Shillong, the week before Christmas", "The sleuth is Bernadette Lyngdoh, a retired postmistress", "Four thousand rupees of choir money is missing"], "must_include": ["the choir fund"], "uploads": []},
+  "pov": "third limited", "tense": "past",
+  "voice_samples": {"love": [], "hate": []},
+  "explain_level": "balanced", "ending": "closed",
+  "symbols": {"mode": "clear", "intended": []},
+  "pace": "steady",
+  "user_boundaries": [],
+  "permissions": {"invent_personal_detail": false, "parts_allowed": []},
+  "answered_by_user": []
+}

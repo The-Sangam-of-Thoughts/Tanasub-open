@@ -1,0 +1,59 @@
+{
+  "calibrate": "pending",
+  "note": "Starting values, not tuned. Calibration is pending.",
+  "single_valued_slots": [
+    "name",
+    "age",
+    "birth_year",
+    "alive",
+    "eye_colour",
+    "hair",
+    "height",
+    "build",
+    "handedness",
+    "occupation",
+    "home",
+    "marital_status",
+    "location",
+    "price",
+    "date",
+    "kin:mother",
+    "kin:father"
+  ],
+  "honorifics": [
+    "ji",
+    "sir",
+    "madam",
+    "mr",
+    "mrs",
+    "ms",
+    "dr"
+  ],
+  "dead_values": [
+    "false",
+    "no",
+    "dead",
+    "died"
+  ],
+  "alive_values": [
+    "true",
+    "yes",
+    "alive"
+  ],
+  "last_part_counts_whole": true,
+  "severity": {
+    "c1_number": "major",
+    "c1_swap": "minor",
+    "c1_text": "info",
+    "c4_dead_active": "major",
+    "c5_knowledge": "minor",
+    "c6_rule_forbidden": "minor",
+    "c6_rule_budget": "minor",
+    "c6_rule_against": "minor",
+    "c6_rule_unclear": "info",
+    "c10_dropped": "minor",
+    "c10_left_open": "info",
+    "c9_no_proof": "info",
+    "merge_unsure": "info"
+  }
+}

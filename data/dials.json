@@ -1,0 +1,1351 @@
+{
+  "list_version": "v0.1-2026-11-28",
+  "package_count": 15,
+  "dials": {
+    "P01": {
+      "1": {
+        "text": "Highest on the whole scale. Feeling, theme and the meaning of any symbol are left to the reader; false epiphany shows how the reader can know more than the character.",
+        "word": "highest",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "highest",
+            "raw": "highest"
+          }
+        ]
+      },
+      "2": {
+        "text": "The effect is usually a feeling the reader cannot name in a word (recognition, ache, wonder, unease). In magical realism it is \"the ordinary wonder\": one calm tone across both …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness lives in the angle (whose eyes, what object, which year), and in the image, not in the furniture. A fresh magic (a shadow that stays behind) fits only if …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Narrowest window. Almost no explanation of feelings, themes or magic.",
+        "word": "narrowest",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "narrowest",
+            "raw": "narrowest"
+          }
+        ]
+      },
+      "5": {
+        "text": "The core craft. Exact, placed objects and habits (the steel tiffin, the almirah key, a price in rupees) carry the meaning.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "The \"promise\" is a question or image set early; it need not be answered, but must be used or visibly set aside. In magical realism, the rule of the magic …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "The riskiest guidestone here: literary fiction invites symbol, and LLM prose turns every object into one. A symbol that can be removed with no loss should be removed (the removal …",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "Trouble is often internal, small or unspoken. Protagonists' choices should be morally less tidy than the model's default.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Strongest for Indian settings: real kin terms, food, work and speech; regional specificity beats \"India\". If you are unsure of a word or how a line sounds in a language …",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "Voice carries the genre. If the writer gives samples, match diction, sentence length and degree of withholding before anything else.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask which mode (plain, withheld, lyrical, autofiction, magical), what the magic is and what it is for, who the writer's reading touchstones are, and how much of the text is …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut the closing summary paragraph, the second simile, the feeling named after the gesture. Keep the odd detail that makes the scene unrepeatable.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P02": {
+      "1": {
+        "text": "High, with a rule. The reader is invited to solve.",
+        "word": "high",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "never omit a clue",
+            "word": "high",
+            "raw": "high (never omit a clue)"
+          }
+        ]
+      },
+      "2": {
+        "text": "The effect is \"the click\": curiosity resolving into recognition. Cozy adds warmth; noir adds unease; heist adds delight.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness lives in the angle on the crime (how, why, whose perspective, which setting), not in the genre furniture. A fresh culprit that breaks Knox rule 1 is not fitting …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Narrow window. Under-explaining the mechanism is the genre's failure; over-explaining feelings and deductions is the LLM's.",
+        "word": "narrow",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "narrow",
+            "raw": "narrow"
+          }
+        ]
+      },
+      "5": {
+        "text": "Clues must be specific objects, times, words (a brass key with a red tape strip), not \"a strange detail\". Setting detail must belong to the place.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "The strictest dial in the genre. Each clue, red herring and suspect must be paid off or visibly explained away; each stated fact must still hold at the reveal.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Mystery symbols are mostly clues, which must be unambiguous in the end. Mood symbols (rain, fog, the stopped clock) are the usual worn ones; see 3.4 G2.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "Suspects lie; evidence cuts both ways; the detective is wrong at least once before being right. LLM risk: the detective is right from the start and the suspects confess too …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Indian settings need real police ranks, local speech, local food and kin terms; avoid a generic Western police voice. If you are unsure of a word or how a line …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "Noir and cozy are voice genres: a user's samples decide the register. Whodunit voice may be neutral if the plot is the point.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask which subgenre, whether fair play is required, the culprit/solution if the writer already has one, setting and period, and whether violence is on-page. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut recaps, repeated explanations of the same clue, and the \"as you know\" detective summary. Keep clues, even when short.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P03": {
+      "1": {
+        "text": "Medium. The reader infers threat and fills dread; they should not do a puzzle (that is mystery).",
+        "word": "medium",
+        "strict": 0,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "medium",
+            "raw": "medium"
+          }
+        ]
+      },
+      "2": {
+        "text": "The effect is pressure: tension that keeps rising. A joke or warm beat is allowed only if it raises the cost of what follows (a breather, not a release).",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness lives in the angle on the threat (whose fear, what institution, which Indian place) and in how the setback costs the hero, not in a bigger bomb. A twist …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Lean, with one bridge. The villain and hero explain little; one technical or tradecraft fact is stated once so the plot can use it (see G4).",
+        "word": "lean",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "one bridge",
+            "word": "lean",
+            "raw": "lean (one bridge)"
+          }
+        ]
+      },
+      "5": {
+        "text": "The threat, the clock and the place must be concrete: a name, a time, a street, a number. \"A dangerous plan\" is not a threat.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "The stakes stated early must be paid or visibly lost; a gun on the wall is a threat to the hero in the finale; a clock that is mentioned must …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Thriller symbols are mostly props and clocks; keep a prop's meaning stable. Mood symbols (rain, mirrors, red) are the usual worn ones; see G2.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "The strictest dial for this genre. The hero must lose something real, and the biggest loss must land late, not early.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Agency staff, police, politicians and families speak in the register of their rank and region. For Indian settings avoid a generic Western spy voice; If you are unsure of a …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "Spy and psychological are voice-led (a user's samples set the register); action tolerates a plain voice.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask subgenre, whether the villain is known, who the hero is, the clock, the setting and period, how violent. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut recap, repeated stakes statements, the villain's speech, and the \"the clock is ticking\" reminder. Keep one hook per chapter at most.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P04": {
+      "1": {
+        "text": "Very high. Dread is made in the reader's imagination.",
+        "word": "very_high",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "very_high",
+            "raw": "very_high"
+          }
+        ]
+      },
+      "2": {
+        "text": "The effect is dread that lands, not \"scare plus joke plus lesson.\" Comedy that releases tension breaks the effect unless the story is horror-comedy on purpose (1.10).",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness lives in the angle (whose fear, which place, which rule), not in a new monster. Folk horror gets fresh from specific places, and the Indian shift to local folklore …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Narrow window, lean on cause. Explain the mechanism of what happened to the characters enough that the reader can follow.",
+        "word": "narrow",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "lean on cause",
+            "word": "narrow",
+            "raw": "narrow (lean on cause)"
+          }
+        ]
+      },
+      "5": {
+        "text": "A named, odd, physical detail beats \"an eerie feeling.\" Cosmic horror especially fails with \"indescribable\" as a label. For India: a named ghost type in a named place.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "A rule set up must hold. A forbidden act must have a consequence.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "A haunted object, a pond, a tree: pick what it stands for and keep it. Worn pairings in G2.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "The threat escalates; helpers fail; escape routes close. LLM risk: characters reassure each other, a rational explanation arrives, the stakes drop.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Indian ghost lore is regional. Use the real type, the real word, the real kin term, or ask.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "Voice carries dread. A user's sample sets restraint or spectacle: Ray's quiet versus the Ramsays' loud.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask subgenre, how explicit, whether an ending must be ambiguous.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut the reassurance beats and the recap after each scare. One precise image is worth five.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P05": {
+      "1": {
+        "text": "High, and it is the genre's skill. SF readers assemble the world from clues; Walton compares this to solving a mystery.",
+        "word": "high",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "high",
+            "raw": "high"
+          }
+        ]
+      },
+      "2": {
+        "text": "The effect is \"wonder with weight\": the idea changes how the reader sees things. Cyberpunk adds unease, space opera adds scale, first contact adds awe and loss, cli-fi adds grief.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness is in the novum and its consequences, not in genre furniture (neon, starship, AI uprising). A fresh idea that breaks its own rules is not fitting.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Guided in a narrow window. Explain a mechanism once, when a character needs it to act; explaining what the characters already know is the \"as you know\" failure.",
+        "word": "guided",
+        "strict": 0,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "narrow window",
+            "word": "guided",
+            "raw": "guided (narrow window)"
+          }
+        ]
+      },
+      "5": {
+        "text": "Name the object, the number, the place. \"A quantum neural interface\" is general; \"a thumbnail-sized chip behind the left ear that costs 4,000 rupees a month\" is specific.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "The strictest dial. A rule or limit stated once is a contract.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "SF symbols are mostly objects with function (the chip, the elevator, the seed bank). Keep their meaning single; mood symbols (rain, neon, stars as hope) are the usual worn ones.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "The idea must cost somebody something. LLM risk: the technology works and the problem is solved; the cost is a line in the epilogue.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Futures should sound like people who live there: Indian-set SF with names, kin terms, food, and code-switched speech that are plausible in 2060, not copied from 2020 or from US …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "Voice carries cyberpunk and soft SF; hard SF can be plain and exact; Shonku-style diaries are first-person and warm. The user's samples decide.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask which subgenre, how hard the science must be, what the one idea is, setting and period, and Indian-language register. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut the orientation paragraph, the recap, the second explanation of the same device, and the closing moral. Keep the numbers and the limits.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P06": {
+      "1": {
+        "text": "High, with a limit. Leave the world's gaps for the reader to fill, as immersive fantasy does; but give the rules that decide the plot before the plot depends on …",
+        "word": "high",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "with a limit",
+            "word": "high",
+            "raw": "high (with a limit)"
+          }
+        ]
+      },
+      "2": {
+        "text": "The effect is wonder with weight: adbhuta that costs something. Cozy swaps in comfort, grimdark swaps in bleak defiance, sword and sorcery swaps in thrill.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness sits in the angle (whose world, what source, what cost), not in a new species or a new noun for \"king\". A fresh world that breaks its own rules …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Balanced. Explain the cost and limit of magic; trust the reader with the history.",
+        "word": "balanced",
+        "strict": 0,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "balanced",
+            "raw": "balanced"
+          }
+        ]
+      },
+      "5": {
+        "text": "\"A river-ferry in a delta kingdom where the toll is paid in salt\" beats \"a medieval kingdom\". Names, food, money, weather and work should belong to the invented place.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "Every magic rule, named object, prophecy and political fact must hold for the rest of the book. Long LLM stories often contradict established facts and world rules.",
+        "word": null,
+        "strict": 1,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Fantasy runs on worn symbols (black as evil, the lone tower, the dying land). Use a symbol for one stated thing, or flip it on purpose.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "Magic should create problems, and costs and limits should bite. LLM risk: magic arrives when needed; the villain is defeated by a power the hero acquires in the last chapter.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "The invented world needs its own speech, not a Hinglish pastiche or Shakespeare-lite; Indian-inspired worlds need names that follow a language's patterns, If you are unsure of a word or …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "Cozy and sword and sorcery are voice genres (warm and dry respectively); epic can carry a neutral, chronicle-like voice. A user's samples decide the register; \"ancient bard\" prose is a …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask subgenre, world source (European, South Asian, invented), magic hardness and cost, scale of stakes, ending, whether real myth is involved. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut the prologue that is only history, the \"ancient prophecy\" paragraph, the second description of the same magic, and the recap of the world's rules. Keep the one exact detail …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P07": {
+      "1": {
+        "text": "High. Leave the look, the pause, the unsent message, the changed order of a cup of tea.",
+        "word": "high",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "high",
+            "raw": "high"
+          }
+        ]
+      },
+      "2": {
+        "text": "The effect is \"longing, then release\" (union at the end). Rom-com adds delight; second chance adds ache; paranormal adds wonder.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness lives in the barrier and the two particular people, not in the beats (meet, barrier, low point, declaration ). A fresh barrier must still end optimistically.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Lean, with one exception. Feelings are shown; the barrier's logic (why they cannot simply be together) is explained once, early and clearly.",
+        "word": "lean",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "barrier once",
+            "word": "lean",
+            "raw": "lean (barrier once)"
+          }
+        ]
+      },
+      "5": {
+        "text": "Specific objects, habits, foods, words (the tiffin she never finishes; the voice note he replays). \"A bustling wedding\" is general.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "The ending is the biggest promise. Smaller ones: a stated want is paid off; a running joke returns; a barrier that is raised is resolved by the lovers' own choices.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Romance leans on worn symbols (rain, red, roses, a locked door, a river). Use one object with one meaning per couple (see G2).",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "The barrier should be hard and personal; not a misunderstanding. Both leads should lose something at the low point.",
+        "word": null,
+        "strict": 1,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Each lead has a distinct speech pattern shaped by age, region, class, language mix, work. Indian leads switch language by listener (Hindi with Dadi, English with colleagues, Hinglish with friends) …",
+        "word": null,
+        "strict": 1,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "Romance is a voice genre as much as a plot genre. A writer's samples decide warmth, wit and heat level.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask: subgenre, heat level on the page, the leads' pairing, point of view, the family dimension, ending type. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut the repeated declaration of feelings, the recap of how they feel in every chapter, and the \"inner monologue\" that restates the scene. Keep the beat that shows a change.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P08": {
+      "1": {
+        "text": "Medium for history, high for adventure. Let the reader infer the period's rules from what people do (who eats first, who may speak, what is owed).",
+        "word": "medium",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "history",
+            "word": "medium",
+            "raw": "medium (history)"
+          },
+          {
+            "form": "adventure",
+            "word": "high",
+            "raw": "high (adventure)"
+          }
+        ]
+      },
+      "2": {
+        "text": "History: immersion (the reader forgets the present). Adventure: wonder under pressure.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness lives in the angle on the period (whose eyes: a clerk, a cook, a lascar, a spy, not the king) and in the place in the world (not another …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Narrow, with a trap. Explain a strange institution or object only when a character needs it now, in action.",
+        "word": "narrow",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "with a trap",
+            "word": "narrow",
+            "raw": "narrow (with a trap)"
+          }
+        ]
+      },
+      "5": {
+        "text": "Specific period objects, prices, foods, trades, ranks, and local words, not \"bustling bazaars\" and \"ancient temples\". Survival: the exact cost of water, the exact blister.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "A stated date, rank, distance, or what a character knows must still hold later. Historical facts stated early must match the later plot.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Period symbols carry a particular meaning in their time (a turban colour, a thread, a lamp, a river). Do not import modern meanings.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "The period's rules are the trouble: law, caste, class, gender, distance, disease, weather. A hero who ignores them loses the story.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "The core dial. Characters speak in a register fitting their time, class and language, in clear modern English, with idiom and word choice that is plausible for the period, not …",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "A saga or serial thrives on a strong narrator (Kalki's chatty voice). The user's sample sets the register, and a generic \"epic\" style tends to flatten it, so keep to …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask about period, place, real persons involved, how much invention is wanted, whether the writer wants fact-checkable accuracy or a \"dazzling\" legend. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut research that does not touch a character or a choice. Cut the second explanation of any institution.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P09": {
+      "1": {
+        "text": "High for YA and MG, medium for picture books. The teen reader fills in the unsaid feeling; the picture-book reader fills in with the picture.",
+        "word": "high",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "YA, MG",
+            "word": "high",
+            "raw": "high (YA, MG)"
+          },
+          {
+            "form": "picture book",
+            "word": "medium",
+            "raw": "medium (picture book)"
+          }
+        ]
+      },
+      "2": {
+        "text": "One small effect per book: the laugh, the lump in the throat, the pride of \"I did it\". A joke in the middle of a grief scene is fine in …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness lives in the teen's specific want and a specific place, not the genre furniture. Fitting means age-fit: a fresh idea the reader's age cannot hold is not fitting.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Varies sharply by band. Picture book: very lean (the picture explains).",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": null,
+            "raw": "by age band"
+          }
+        ]
+      },
+      "5": {
+        "text": "A named object (a steel tiffin with a dented lid), not \"a sense of nostalgia\". In picture books, text carries only the detail the art cannot.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "Strong. A planted object (the lost cricket ball, the exam hall ticket) must come back.",
+        "word": null,
+        "strict": 1,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Children read symbols literally; teens read them knowingly and notice staleness. A symbol in a picture book should be an object in the child's world (a kite, a torn ticket).",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "The trouble must be the child's own and must cost something real, even in a gentle book. The hopeful ending is a convention for MG and children's; it does not …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "The strictest dial. A teen from a Class 11 Pune school does not sound like a Californian teen or a 45-year-old copywriter.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "For a teen writer, the draft's voice may be the point. Tanasub should keep a young writer's own phrasing and not smooth it into adult prose.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask the reader's age band and language level first (it changes everything), then the setting, then the want. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut the closing summary, the \"she realised\" line, and the second explanation of any joke. In picture books the text should be less than the picture.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P10": {
+      "1": {
+        "text": "Very high. The reader supplies the connection that makes the laugh; a joke explained takes it away.",
+        "word": "very_high",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "very_high",
+            "raw": "very_high"
+          }
+        ]
+      },
+      "2": {
+        "text": "The effect is \"the laugh of recognition\" (or the laugh with a sting, for satire). Mixed effects need distance: Bergson says feeling must be set aside for the comic to …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "The angle on the target is the freshness: a new rule for the absurd world, a new institution to satirise. A fresh premise must still fit its own rules.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Narrowest window of any genre. Explanations are almost never earned inside a joke; the world's rules and the satire's target may need one.",
+        "word": "narrowest",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "narrowest",
+            "raw": "narrowest"
+          }
+        ]
+      },
+      "5": {
+        "text": "The core craft of the genre: named objects, numbers, forms, brands, local detail. \"A bureaucratic office\" is not a joke; \"Form 16-B in triplicate\" starts to be.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "A comic rule, once set, must be honoured; a running gag set up must pay off, and overused ones sour. Callbacks are a promise kept.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Satire often runs on allegory; the allegory must keep a single stable meaning (the chair is power, always). The worn ones are in 3.4.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "The character wants something and the world refuses. Comedy needs genuine stakes for the person, even small ones.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Humour is the most language-bound genre. PuLa's wordplay resists translation; a Hindi stand-up says forced language jars.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "Voice is most of the joke in vyangya, stand-up and character humour. Use the user's samples for rhythm, not just topic.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask target, how far the user will go, audience, language, and whether real people appear. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut the setup that is not paid off, the reaction line, the second explanation and the third example. Brevity helps (thin:, snippet, L).",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P11": {
+      "1": {
+        "text": "High in retelling and kahani. The reader's memory of the known story and their reading of an ending are the co-author's half.",
+        "word": "high",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "high",
+            "raw": "high"
+          }
+        ]
+      },
+      "2": {
+        "text": "One rasa per piece (3.4). A retelling that mixes devotional awe, slang comedy and modern grief in one chapter breaks the effect; the Adipurush language backlash is the cautionary case.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness lives in the angle on a known story: whose eyes, which scene the epic skips, what question it leaves open. \"Fitting\" (aucitya) means the new angle fits the telling's …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Narrow, with two directions. Retelling: lean on the known plot, guided only for a lesser-known variant.",
+        "word": "narrow",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "two directions",
+            "word": "narrow",
+            "raw": "narrow (two directions)"
+          }
+        ]
+      },
+      "5": {
+        "text": "The object, place and kin term, not \"an ancient temple\" or \"a small town\". In retelling: one chosen detail of the telling (a boat, a leaf hut, a bow's name) …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "In sagas, every planted heirloom, will or feud is paid off or left open on purpose; in retelling, every departure from the anchor telling is either a payoff of the …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Mythic images carry inherited meanings (river, fire, bow, lotus) that differ across tellings and communities. Keep one meaning per story.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "Retelling: the old story's tragedy is not softened by the new angle without cost (the model default is to rescue and reconcile). Partition: no redemptive ending by default.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "The hardest dial. Choose a language and register (Hindi, English, Hinglish; Sanskritised, Hindustani, dialect) and keep to it.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "Quiz samples decide. A writer who loves Premchand wants a different register from one who loves new Hindi.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask which telling, which community, which language. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut the glossed Sanskrit, the cosmic opening, the summary between saga scenes and the closing moral.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P12": {
+      "1": {
+        "text": "Very high. The reader finishes the couplet, the cut in a haiku, the turn in a sonnet.",
+        "word": "very_high",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "very_high",
+            "raw": "very_high"
+          }
+        ]
+      },
+      "2": {
+        "text": "One rasa or mood per poem. A ghazal's couplets may vary in tone (tender, ironic) but the refrain must hold the one mood together.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness lives in the image and the angle, not in the form. A new idea inside the right form beats a new form for its own sake.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Narrow, lean window. Almost nothing is explained in poetry.",
+        "word": "narrow",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "lean",
+            "word": "narrow",
+            "raw": "narrow (lean)"
+          }
+        ]
+      },
+      "5": {
+        "text": "The most important dial here. A named object, a street, a food, a time of day, a sound.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "In poetry the promise is the form: the refrain returns each time, the rhyme holds, the turn arrives, the hook comes back. A promised refrain that vanishes in couplet 4 …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Bends. In ghazal, symbols are partly a shared code (wine, cupbearer, moth and flame, the beloved) and their meanings are fixed by tradition, so \"one meaning\" means \"the tradition's meaning …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "Poetry has no plot, but it needs a pressure: a loss, a contradiction, a turn the poem does not resolve. The soft ending (consolation, a lesson) is the main LLM …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Script, language and register must match the community the poem speaks from. Urdu, Hindi, Hinglish, English-from-India are different voices.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "A poem is closer to the voice than any other form. Ask for the writer's own lines (without copying them into the output); avoid sounding like a stock \"poet\" voice.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask language and script, form, whether there is a tune, whether it will be read or heard, and what the poet wants to avoid. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut every padding word; the Urdu tradition names this fault (hashv). Short wins: a haiku is one breath.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P13": {
+      "1": {
+        "text": "Very high in screen and stage; changed in interactive. In film, the audience reads feelings from behaviour; the page leaves subtext as subtext.",
+        "word": "very_high",
+        "strict": 2,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "screen, stage",
+            "word": "very_high",
+            "raw": "very_high (screen, stage)"
+          }
+        ]
+      },
+      "2": {
+        "text": "Each scene, episode or branch serves one effect; a short film more than any. In series, the season effect (small-town warmth, moral rot) must survive plot twists.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Freshness lives in the situation and the milieu, not in the beat sheet. For Indian OTT, a fresh angle beats the default crime furniture.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Lean on screen and stage; guided on stakes in IF. Screen: no narrator, no thoughts on the page.",
+        "word": "lean",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "guided on stakes in interactive",
+            "word": "lean",
+            "raw": "lean (guided on stakes in interactive)"
+          }
+        ]
+      },
+      "5": {
+        "text": "The prop, the line in a dialect, the exact place on the slug line (a real master location). For Indian scenes, name the street, the dish, the kin term.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "A planted object, a stated choice, a recorded flag must pay off. In IF, state that is recorded and never used is a broken promise.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Screen symbols are objects the camera can hold; reuse is read as a motif. Worn pairings in 3.4 G2.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "Stakes and a crisis are required, even in a short. LLM scripts give characters no clear wants; in series, padding is a lack of trouble.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Critical for Indian screen. Dialogue in the characters' own language and idiom; translated English is a known fault.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "Screen voice is the characters' voices, one for each; the writer's voice lives in action lines and structure. Samples decide how spare or how colourful action lines may be.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask the form, the format (Roman or Devanagari; film or series; 30 or 90 seconds), the market, and for IF the number of branches and the endings. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut anything that does not serve the journey; cut recap lines and \"as you know\" exposition; in series, cut padding.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P14": {
+      "1": {
+        "text": "R: high. Leave the lesson to the reader; end on an image.",
+        "word": "high",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "reflective",
+            "word": "high",
+            "raw": "high (reflective)"
+          },
+          {
+            "form": "public",
+            "word": "medium",
+            "raw": "medium (public)"
+          }
+        ]
+      },
+      "2": {
+        "text": "R: one feeling that turns (the \"turn\" ). P: one claim, one question or one fact; one point only.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "The angle is the writer's own observation or a fresh question, not the topic. For an essay on \"festivals\", the fresh part is the one thing that only this writer …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "R: lean. Explainer: guided (the reader's gap is the point).",
+        "word": "lean",
+        "strict": 1,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": "R",
+            "word": "lean",
+            "raw": "lean (R)"
+          },
+          {
+            "form": "explainer",
+            "word": "guided",
+            "raw": "guided (explainer)"
+          },
+          {
+            "form": "op-ed",
+            "word": "balanced",
+            "raw": "balanced (op-ed)"
+          }
+        ]
+      },
+      "5": {
+        "text": "The strictest in R: a named street, a dish, a sentence somebody actually said. In P: figures, names, dates, each checkable.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "The question posed in the opening is answered, or honestly left open. The nut graf's promise is kept.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "Rare in non-fiction. When an image recurs (the unfinished letter), it should mean one thing.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "R: the writer's own doubt or fault is on the page. P: the strongest objection is named and answered.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Indian readers notice journalese, generic India and wrong kin or caste terms. Register: the student's own, not \"the corporate essay\".",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "R: voice is the genre. P: a house voice for news; the writer's voice for op-ed and feature.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask which form, who the audience is, and what real material (facts, scenes, sources) the writer will supply. See 3.3.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Cut the \"in conclusion\" paragraph, the recap, the generic first paragraph, the call to action nobody asked for. Keep any specific fact that the piece rests on.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    },
+    "P15": {
+      "1": {
+        "text": "Medium, form by form. An ad has a few seconds; the audience must complete a gap but not work for it.",
+        "word": "medium",
+        "strict": 0,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": "medium",
+            "raw": "medium, by form"
+          }
+        ]
+      },
+      "2": {
+        "text": "One proposition, one emotion, one action. A sad film that ends on a discount breaks the effect.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "3": {
+        "text": "Fresh = not the default \"inspirational\" or festive angle. Fitting = suits the brand, the audience and the law.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "4": {
+        "text": "Set by audience awareness, our reading of Schwartz: unaware needs the problem named; most aware needs the offer. The product's role must be clear (under-explaining), the feeling must not be …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide",
+        "forms": [
+          {
+            "form": null,
+            "word": null,
+            "raw": "by awareness"
+          }
+        ]
+      },
+      "5": {
+        "text": "Facts for products (sizes, dates, terms); a real ritual detail for festive; one object, not \"moments\". A claim with no fact behind it is general and may be misleading.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "6": {
+        "text": "In two senses: story promises (a planted device pays off) and commercial promises (the product does what the ad says). The second is legal as well as craft ⚖️ Verify …",
+        "word": null,
+        "strict": 1,
+        "source": "genre guide"
+      },
+      "7": {
+        "text": "In ads, symbols are borrowed meaning: the product takes value from a referent (a diya, a kitchen, a mountain). Keep one referent per piece and do not mix (a diya …",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "8": {
+        "text": "Even a 30-second ad needs a small friction (a delayed train, a missing ingredient) or it reads as a sermon. The brand's solution must be the smaller hero.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "9": {
+        "text": "Strongest dial. Hinglish, regional forms, kin terms and festival vocabulary are G5 matters, If you are unsure of a word or how a line sounds in a language, say so.",
+        "word": null,
+        "strict": 2,
+        "source": "genre guide"
+      },
+      "10": {
+        "text": "In marketing the voice is the brand's, set by its past ads and the user's samples. Tanasub must not average it into the model's house voice.",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "11": {
+        "text": "Ask for the facts sheet, allowed claims, awareness stage, channel, language, audience age and (for series) the campaign bible (see 3.3).",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      },
+      "12": {
+        "text": "Ads are short; cut recap, cut the second benefit, cut the sermon line. Keep legally required text; it is not \"padding\".",
+        "word": null,
+        "strict": 0,
+        "source": "genre guide"
+      }
+    }
+  }
+}

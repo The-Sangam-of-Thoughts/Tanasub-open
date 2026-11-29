@@ -1,0 +1,126 @@
+{
+  "list_version": "v0-2026-11-28",
+  "source": "hand-built v0, calibrate: pending",
+  "suffixes": [
+    "",
+    "s",
+    "e",
+    "es",
+    "ed",
+    "ing",
+    "ful",
+    "less",
+    "ite",
+    "ites",
+    "ation",
+    "ations",
+    "er",
+    "ers"
+  ],
+  "pairs": [
+    {
+      "uk": "colour",
+      "us": "color"
+    },
+    {
+      "uk": "favour",
+      "us": "favor"
+    },
+    {
+      "uk": "honour",
+      "us": "honor"
+    },
+    {
+      "uk": "humour",
+      "us": "humor"
+    },
+    {
+      "uk": "flavour",
+      "us": "flavor"
+    },
+    {
+      "uk": "neighbour",
+      "us": "neighbor"
+    },
+    {
+      "uk": "behaviour",
+      "us": "behavior"
+    },
+    {
+      "uk": "labour",
+      "us": "labor"
+    },
+    {
+      "uk": "rumour",
+      "us": "rumor"
+    },
+    {
+      "uk": "harbour",
+      "us": "harbor"
+    },
+    {
+      "uk": "centre",
+      "us": "center"
+    },
+    {
+      "uk": "theatre",
+      "us": "theater"
+    },
+    {
+      "uk": "organis",
+      "us": "organiz"
+    },
+    {
+      "uk": "realis",
+      "us": "realiz"
+    },
+    {
+      "uk": "recognis",
+      "us": "recogniz"
+    },
+    {
+      "uk": "apologis",
+      "us": "apologiz"
+    },
+    {
+      "uk": "analys",
+      "us": "analyz",
+      "suffixes": [
+        "e",
+        "ed",
+        "ing"
+      ]
+    },
+    {
+      "uk": "travell",
+      "us": "travel",
+      "suffixes": [
+        "ed",
+        "ing",
+        "er",
+        "ers"
+      ]
+    },
+    {
+      "uk": "defence",
+      "us": "defense"
+    },
+    {
+      "uk": "grey",
+      "us": "gray"
+    },
+    {
+      "uk": "jewellery",
+      "us": "jewelry"
+    },
+    {
+      "uk": "catalogue",
+      "us": "catalog"
+    },
+    {
+      "uk": "mould",
+      "us": "mold"
+    }
+  ],
+  "note": "A pair may list its own suffixes where a bare form is shared by both varieties (travel, analyses)."
+}

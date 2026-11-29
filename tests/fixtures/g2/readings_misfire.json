@@ -1,0 +1,13 @@
+{
+  "readers": [
+    {"id": "R1", "frame": "background", "model": "host", "answers": [{"item": "kite", "meaning": "childhood freedom and festival joy", "quotes": ["On Sankranti the whole lane went up to the roofs."], "confidence": 0.7}]},
+    {"id": "R2", "frame": "background", "model": "host", "answers": [{"item": "kite", "meaning": "carefree play", "quotes": ["The wind took the kite on the third try."], "confidence": 0.6}]},
+    {"id": "R3", "frame": "none", "model": "host", "answers": [{"item": "kite", "meaning": "the joy of being a child", "quotes": ["It climbed past the tanks and the wires"], "confidence": 0.65}]},
+    {"id": "R4", "frame": "none", "model": "host", "answers": [{"item": "kite", "meaning": "freedom", "quotes": ["kept climbing"], "confidence": 0.5}]},
+    {"id": "R5", "frame": "none", "model": "host", "answers": [{"item": "kite", "meaning": "nothing", "quotes": [], "confidence": 0.2}]}
+  ],
+  "clusters": {
+    "kite": {"clusters": [{"id": 1, "reader_ids": ["R1", "R2", "R3", "R4"], "summary": "childhood freedom and joy", "family": "freedom"}],
+             "none_ids": ["R5"], "intent_match": {"cluster_id": 1, "relation": "different"}, "record_match": {"cluster_id": null, "relation": "no_record"}}
+  }
+}

@@ -1,0 +1,5172 @@
+{
+  "list_version": "v0.1-2026-11-28",
+  "pattern_count": 136,
+  "patterns": [
+    {
+      "id": "pat_ai_vocab_001",
+      "family": "ai_vocab",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "tapestry",
+          "delve",
+          "intricate",
+          "underscore",
+          "testament to",
+          "symphony",
+          "kaleidoscope"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "antislop",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_model_ngrams_002",
+      "family": "model_ngrams",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "voice barely whisper",
+          "flickered"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "cluster",
+      "severity": "minor",
+      "guidestone": 9,
+      "fix": {
+        "action": "sharpen"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "antislop",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_stock_names_003",
+      "family": "stock_names",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Elara",
+          "Kael",
+          "Elias",
+          "Lyra",
+          "Priya",
+          "Rahul",
+          "Aarav",
+          "Sharma"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 3,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "wikipedia",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_significance_004",
+      "family": "significance",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "stands as",
+          "serves as",
+          "a testament to",
+          "a pivotal moment",
+          "key turning point"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "wikipedia",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_vague_attrib_005",
+      "family": "vague_attrib",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "experts say",
+          "research shows",
+          "studies show",
+          "Despite these challenges"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "wikipedia",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_vague_sense_006",
+      "family": "vague_sense",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "a sense of",
+          "a mix of emotions",
+          "the city buzzed with life"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 1,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "wikipedia",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_craft1_001",
+      "family": "craft1",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "she felt a wave of",
+          "a mix of emotions"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 1,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "craft5",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_craft2_002",
+      "family": "craft2",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "little did he know",
+          "unbeknownst to",
+          "the stage was set"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "narration",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "craft5",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_craft3_003",
+      "family": "craft3",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Priya",
+          "Rahul",
+          "Aarav",
+          "Sharma",
+          "Elara",
+          "Kael"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 3,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "craft5",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_craft4_004",
+      "family": "craft4",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "bustling bazaar",
+          "aroma of masala chai",
+          "dusty lanes",
+          "temple bells",
+          "rich cultural heritage"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "craft5",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_craft5_005",
+      "family": "craft5",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "As you know"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "craft5",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_craft6_006",
+      "family": "craft6",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "In the year 2150",
+          "Long ago",
+          "In today's fast-paced world",
+          "In a world where"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "opening",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "craft5",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_craft7_007",
+      "family": "craft7",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "But she was wrong",
+          "Nothing would ever be the same"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "craft5",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_craft8_008",
+      "family": "craft8",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "heart pounded",
+          "a chill ran down her spine",
+          "a breath she didn't know she was holding",
+          "heart skipped a beat"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "craft5",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_craft10_009",
+      "family": "craft10",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "tapestry",
+          "symphony",
+          "dance of light",
+          "testament to",
+          "delve",
+          "intricate",
+          "underscore"
+        ],
+        "lang": "en"
+      },
+      "scope": "all",
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "craft5",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p01_a_001",
+      "family": "p01_a",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "she felt a wave of sadness"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P01/3.4#a"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 1,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p01_b_002",
+      "family": "p01_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "realised that",
+          "understood now that",
+          "for the first time she saw"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P01/3.4#b"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p01_d_004",
+      "family": "p01_d",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "the weight of",
+          "heavy with",
+          "echoed with",
+          "a silence that spoke"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P01/3.4#d"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p01_e_005",
+      "family": "p01_e",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "tapestry",
+          "symphony",
+          "dance of light",
+          "kaleidoscope"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P01/3.4#e"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p01_g_007",
+      "family": "p01_g",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "like a"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P01/3.4#g"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 7,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p01_j_010",
+      "family": "p01_j",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "inexplicably",
+          "as if by magic",
+          "no one could explain",
+          "scientists",
+          "doctors were baffled",
+          "it was a curse"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P01/3.4#j"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p01_m_013",
+      "family": "p01_m",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "little did they know",
+          "bustling bazaar",
+          "the aroma of masala chai / jasmine / ghee",
+          "the call of the azaan",
+          "ancient and mystical land"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P01/3.4#m"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 1,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p02_a_001",
+      "family": "p02_a",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "summary of the case"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P02/3.4#a"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p02_b_002",
+      "family": "p02_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "It all came together",
+          "Everything clicked"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P02/3.4#b"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p02_d_004",
+      "family": "p02_d",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "you were always too clever"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P02/3.4#d"
+      ],
+      "applies_in": "dialogue",
+      "position": "any",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 8,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p02_f_006",
+      "family": "p02_f",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Who would want Mr. Sharma dead?"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P02/3.4#f"
+      ],
+      "applies_in": "both",
+      "position": "opening",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p02_g_007",
+      "family": "p02_g",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "But she was wrong"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P02/3.4#g"
+      ],
+      "applies_in": "both",
+      "position": "chapter_end",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p02_h_008",
+      "family": "p02_h",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "little did he know"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P02/3.4#h"
+      ],
+      "applies_in": "narration",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p02_i_009",
+      "family": "p02_i",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "city as a character",
+          "bustling bazaar",
+          "the aroma of masala chai"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P02/3.4#i"
+      ],
+      "applies_in": "narration",
+      "position": "opening",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p03_a_001",
+      "family": "p03_a",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "loss",
+          "rescue"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P03/3.4#a"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 8,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p03_b_002",
+      "family": "p03_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "all is lost"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P03/3.4#b"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p03_c_003",
+      "family": "p03_c",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "you were always too clever"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P03/3.4#c"
+      ],
+      "applies_in": "dialogue",
+      "position": "opening",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p03_d_004",
+      "family": "p03_d",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "just then",
+          "luckily"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P03/3.4#d"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p03_e_005",
+      "family": "p03_e",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "But she was wrong"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P03/3.4#e"
+      ],
+      "applies_in": "narration",
+      "position": "chapter_end",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p03_f_006",
+      "family": "p03_f",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "little did he know",
+          "he did not know it yet"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P03/3.4#f"
+      ],
+      "applies_in": "narration",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p03_g_007",
+      "family": "p03_g",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "her heart pounded",
+          "blood ran cold",
+          "a chill ran down her spine"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P03/3.4#g"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p03_j_010",
+      "family": "p03_j",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "withholds a fact"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P03/3.4#j"
+      ],
+      "applies_in": "narration",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p03_o_003",
+      "family": "p03_o",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "RAW",
+          "black op",
+          "asset",
+          "extraction"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P03/3.4#o"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p04_b_002",
+      "family": "p04_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "it was probably nothing",
+          "she told herself it was the wind"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P04/3.4#b"
+      ],
+      "applies_in": "narration",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p04_c_003",
+      "family": "p04_c",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "it was all a dream,",
+          "she woke up,",
+          "he was mad all along"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P04/3.4#c"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p04_e_005",
+      "family": "p04_e",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "fear gripped her,",
+          "a chill ran down his spine,",
+          "her heart pounded"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P04/3.4#e"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 1,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p04_f_006",
+      "family": "p04_f",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "ancient,",
+          "eldritch,",
+          "unspeakable,",
+          "indescribable,",
+          "forbidden,",
+          "horrible,",
+          "eerie",
+          "indescribable"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P04/3.4#f"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p04_g_007",
+      "family": "p04_g",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Suddenly",
+          "Without warning"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P04/3.4#g"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p04_k_011",
+      "family": "p04_k",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "some things are best left alone",
+          "ancient curse of the haveli",
+          "the old tantrik/baba arrives",
+          "the villagers were superstitious",
+          "the aroma of masala chai",
+          "bustling bazaar"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P04/3.4#k"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_a_001",
+      "family": "p05_a",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "As you know"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#a"
+      ],
+      "applies_in": "dialogue",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_b_002",
+      "family": "p05_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "In the year 2150, humanity had"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#b"
+      ],
+      "applies_in": "both",
+      "position": "opening",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_c_003",
+      "family": "p05_c",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "quantum",
+          "neural",
+          "nano",
+          "plasma",
+          "algorithm"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#c"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_e_005",
+      "family": "p05_e",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "somehow it worked this time"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#e"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_g_007",
+      "family": "p05_g",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "the hum of servers",
+          "neon-lit rain"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#g"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_j_010",
+      "family": "p05_j",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Vimana",
+          "Brahmastra",
+          "Neo-",
+          "bustling, futuristic Bengaluru"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#j"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 5,
+      "fix": {
+        "action": "sharpen"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_n_002",
+      "family": "p05_n",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "after the Shift",
+          "since the Greening"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#n"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_o_003",
+      "family": "p05_o",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "as you know"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#o"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_p_004",
+      "family": "p05_p",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "green roofs",
+          "vertical gardens",
+          "solar panels glinting"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#p"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_q_005",
+      "family": "p05_q",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "eco-friendly Bengaluru",
+          "solar-powered village"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#q"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 5,
+      "fix": {
+        "action": "sharpen"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p05_r_006",
+      "family": "p05_r",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "just live"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P05/3.4#r"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p06_b_002",
+      "family": "p06_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Long ago, in an age before",
+          "Ancient prophecy foretold"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P06/3.4#b"
+      ],
+      "applies_in": "narration",
+      "position": "opening",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p06_c_003",
+      "family": "p06_c",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "little did he know",
+          "unbeknownst to"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P06/3.4#c"
+      ],
+      "applies_in": "narration",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p06_d_004",
+      "family": "p06_d",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "a power older than time",
+          "the weight of destiny",
+          "whispers of ancient magic",
+          "the air crackled with magic"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P06/3.4#d"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p06_g_007",
+      "family": "p06_g",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "darkness",
+          "shadow"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P06/3.4#g"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p06_h_008",
+      "family": "p06_h",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "council of the wise"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P06/3.4#h"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p06_i_009",
+      "family": "p06_i",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "cozy",
+          "gentle"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P06/3.4#i"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p06_k_011",
+      "family": "p06_k",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "maharaja",
+          "dharma",
+          "karma",
+          "chakra",
+          "mantra",
+          "aroma of spices"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P06/3.4#k"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_a_001",
+      "family": "p07_a",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "she felt a rush of longing as his hand brushed hers"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#a"
+      ],
+      "applies_in": "narration",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 1,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_b_002",
+      "family": "p07_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "a breath she didn't know she was holding",
+          "her heart skipped a beat",
+          "electricity shot through",
+          "butterflies"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#b"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 3,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_c_003",
+      "family": "p07_c",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "I need you to know that I'm scared too"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#c"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 1,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_d_004",
+      "family": "p07_d",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "I'm not ready to process this",
+          "I need space",
+          "I'm setting a boundary"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#d"
+      ],
+      "applies_in": "dialogue",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 9,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_e_005",
+      "family": "p07_e",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "misunderstanding"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#e"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_f_006",
+      "family": "p07_f",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "mine"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#f"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_g_007",
+      "family": "p07_g",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "chosen one"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#g"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_h_008",
+      "family": "p07_h",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Everything was about to change"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#h"
+      ],
+      "applies_in": "both",
+      "position": "chapter_end",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_i_009",
+      "family": "p07_i",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "haldi, mehndi, sangeet",
+          "mummy-ji",
+          "beta",
+          "bustling",
+          "aroma of masala chai",
+          "arranged marriage"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#i"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_a_001",
+      "family": "p07_a",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "heart skipped a beat",
+          "butterflies",
+          "a breath I didn't know I was holding"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#a"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_d_004",
+      "family": "p07_d",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "I need space",
+          "set boundaries",
+          "process this"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#d"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_e_005",
+      "family": "p07_e",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "chai (tea)",
+          "Bua, his father's sister"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#e"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_f_006",
+      "family": "p07_f",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Mummy-ji",
+          "Uncle"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#f"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_g_007",
+      "family": "p07_g",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "default"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#g"
+      ],
+      "applies_in": "narration",
+      "position": "opening",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p07_h_010",
+      "family": "p07_h",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "every chapter ends on an 'everything was about to change' line"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P07/3.4#h"
+      ],
+      "applies_in": "both",
+      "position": "chapter_end",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p08_a_001",
+      "family": "p08_a",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "In 1857, India was"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P08/3.4#a"
+      ],
+      "applies_in": "both",
+      "position": "opening",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p08_b_002",
+      "family": "p08_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "as you know"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P08/3.4#b"
+      ],
+      "applies_in": "dialogue",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p08_c_003",
+      "family": "p08_c",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "okay/OK",
+          "process",
+          "boundaries",
+          "toxic",
+          "empower",
+          "reach out",
+          "closure",
+          "triggered",
+          "reality check",
+          "no big deal"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P08/3.4#c"
+      ],
+      "applies_in": "dialogue",
+      "position": "closing",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 1,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p08_d_004",
+      "family": "p08_d",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "forsooth",
+          "prithee",
+          "ere",
+          "'tis"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P08/3.4#d"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p08_e_005",
+      "family": "p08_e",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "glorious empire",
+          "ancient wisdom",
+          "the spice-scented air",
+          "bustling bazaar"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P08/3.4#e"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p08_f_006",
+      "family": "p08_f",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "golden age",
+          "greatest ruler"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P08/3.4#f"
+      ],
+      "applies_in": "narration",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p08_g_007",
+      "family": "p08_g",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "like a coffee shop"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P08/3.4#g"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p08_h_008",
+      "family": "p08_h",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "history would remember",
+          "little did she know the times were changing"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P08/3.4#h"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p08_i_009",
+      "family": "p08_i",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "heart pounding"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P08/3.4#i"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 5,
+      "fix": {
+        "action": "sharpen"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p08_k_011",
+      "family": "p08_k",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "what if"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P08/3.4#k"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p09_lesson_ending_patterns_001",
+      "family": "p09_lesson_ending_patterns",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "from that day on",
+          "the real [treasure / magic / victory] was",
+          "she finally understood that",
+          "sometimes all you need is to believe in yourself"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P09/3.4#lesson_ending_patterns"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 5,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p09_adult_rescue_patterns_002",
+      "family": "p09_adult_rescue_patterns",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "wise elder explains it all"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P09/3.4#adult_rescue_patterns"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p09_adult_voice_in_003",
+      "family": "p09_adult_voice_in",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "I couldn't help but feel",
+          "a mix of emotions washed over me",
+          "I realised that",
+          "something I would later understand",
+          "resilience",
+          "I let out a breath I didn't know I was holding"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P09/3.4#adult_voice_in"
+      ],
+      "applies_in": "narration",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 1,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p09_dated_or_invented_004",
+      "family": "p09_dated_or_invented",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "bro / fam / vibe / no cap / lit / slay / rizz",
+          "dude",
+          "bummer"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P09/3.4#dated_or_invented"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "cluster",
+      "severity": "minor",
+      "guidestone": 9,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p09_picture_book_text_005",
+      "family": "p09_picture_book_text",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "She was very happy and smiled",
+          "as can be"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P09/3.4#picture_book_text"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p09_indian_settings_a_007",
+      "family": "p09_indian_settings_a",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "bustling bazaar",
+          "the aroma of masala chai",
+          "Diwali lights",
+          "namaste"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P09/3.4#indian_settings_a"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 3,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p09_ya_fantasy_elara_008",
+      "family": "p09_ya_fantasy_elara",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "ancient prophecy",
+          "the fate of the realm"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P09/3.4#ya_fantasy_elara"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "cluster",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p10_a_001",
+      "family": "p10_a",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "which was funny because",
+          "the irony was not lost on",
+          "in a hilarious twist",
+          "comically",
+          "hilariously",
+          "ironically"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P10/3.4#a"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p10_b_002",
+      "family": "p10_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "everyone burst out laughing",
+          "she chuckled",
+          "a ripple of laughter",
+          "(laughs)"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P10/3.4#b"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p10_d_004",
+      "family": "p10_d",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Well, that escalated quickly"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P10/3.4#d"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p10_i_009",
+      "family": "p10_i",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "bureaucracy",
+          "social media"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P10/3.4#i"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p10_j_010",
+      "family": "p10_j",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Sharma ji ka beta",
+          "jugaad",
+          "yaar",
+          "arre",
+          "boss"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P10/3.4#j"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 9,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_mystic_ornament_cluster_001",
+      "family": "p11_mystic_ornament_cluster",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "eternal wheel of karma",
+          "cosmic dance",
+          "the cosmic law of dharma",
+          "primordial",
+          "ancient wisdom",
+          "the divine plan",
+          "sacred"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#mystic_ornament_cluster"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 7,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_cosmic_or_creation_002",
+      "family": "p11_cosmic_or_creation",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "In the age of",
+          "Long ago in Aryavarta"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#cosmic_or_creation"
+      ],
+      "applies_in": "narration",
+      "position": "opening",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 3,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_fate_narration_flag_003",
+      "family": "p11_fate_narration_flag",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Little did he know that the fate of the three worlds",
+          "the stage was set for the great war"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#fate_narration_flag"
+      ],
+      "applies_in": "narration",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_archaic_dress_up_004",
+      "family": "p11_archaic_dress_up",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "thee",
+          "thou",
+          "O noble one",
+          "mighty"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#archaic_dress_up"
+      ],
+      "applies_in": "dialogue",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 9,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_register_collision_flag_005",
+      "family": "p11_register_collision_flag",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "chill",
+          "bro",
+          "let's be real"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#register_collision_flag"
+      ],
+      "applies_in": "dialogue",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 9,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_moral_closer_flag_007",
+      "family": "p11_moral_closer_flag",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "And so dharma prevailed",
+          "the lesson was",
+          "moral endings"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#moral_closer_flag"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_postcard_india_flag_008",
+      "family": "p11_postcard_india_flag",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "bustling bazaar",
+          "aroma of masala chai",
+          "dusty lanes",
+          "temple bells in the distance",
+          "the smell of petrichor"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#postcard_india_flag"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_kahani_irony_closer_009",
+      "family": "p11_kahani_irony_closer",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "It was only then that he understood",
+          "such was the irony of",
+          "in India, a man is only as real as",
+          "the poor",
+          "India",
+          "life"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#kahani_irony_closer"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_partition_clich_s_010",
+      "family": "p11_partition_clich_s",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "the line that cut the land and hearts in two",
+          "blood-soaked soil",
+          "the ghosts of Partition",
+          "unspoken trauma",
+          "generational trauma",
+          "healing"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#partition_clich_s"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_saga_summary_flag_011",
+      "family": "p11_saga_summary_flag",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "years passed",
+          "the years rolled by"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#saga_summary_flag"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p11_repeated_stock_names_012",
+      "family": "p11_repeated_stock_names",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Sharma",
+          "Verma",
+          "Ravi",
+          "Priya"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P11/3.4#repeated_stock_names"
+      ],
+      "applies_in": "both",
+      "position": "opening",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 3,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p12_b_002",
+      "family": "p12_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "in the end",
+          "a world of",
+          "shattered like glass",
+          "wings to fly"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P12/3.4#b"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p12_c_003",
+      "family": "p12_c",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "And so",
+          "For",
+          "Because",
+          "Remember",
+          "Let"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P12/3.4#c"
+      ],
+      "applies_in": "both",
+      "position": "closing",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p12_g_007",
+      "family": "p12_g",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "like a",
+          "as if"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P12/3.4#g"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 7,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p12_k_011",
+      "family": "p12_k",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Eastern",
+          "Sanskritised"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P12/3.4#k"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 7,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p13_screen_format_and_001",
+      "family": "p13_screen_format_and",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "feels",
+          "realises",
+          "remembers",
+          "wonders",
+          "thinks about",
+          "seems to",
+          "CUT TO:"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P13/3.4#screen_format_and"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 1,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p13_dialogue_as_you_002",
+      "family": "p13_dialogue_as_you",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "as you know",
+          "you remember when",
+          "I feel so betrayed",
+          "We need to talk",
+          "It's complicated"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P13/3.4#dialogue_as_you"
+      ],
+      "applies_in": "dialogue",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p13_series_and_micro_003",
+      "family": "p13_series_and_micro",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "But she was not alone",
+          "Nothing would ever be the same",
+          "season recap"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P13/3.4#series_and_micro"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p13_indian_ott_and_004",
+      "family": "p13_indian_ott_and",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "bhaiya",
+          "I will see you in the evening, no problem",
+          "basically"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P13/3.4#indian_ott_and"
+      ],
+      "applies_in": "dialogue",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 9,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p13_interactive_options_that_005",
+      "family": "p13_interactive_options_that",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "bravely / carefully / kindly",
+          "your choice will be remembered"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P13/3.4#interactive_options_that"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p13_short_film_and_006",
+      "family": "p13_short_film_and",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "it was all a dream"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P13/3.4#short_film_and"
+      ],
+      "applies_in": "dialogue",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p14_a_001",
+      "family": "p14_a",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "In today's fast-paced world",
+          "Since the dawn of time",
+          "In an ever-changing society"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P14/3.4#a"
+      ],
+      "applies_in": "both",
+      "position": "opening",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p14_b_002",
+      "family": "p14_b",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "In conclusion",
+          "Ultimately",
+          "Life teaches us"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P14/3.4#b"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p14_c_003",
+      "family": "p14_c",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "people",
+          "society",
+          "humans"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P14/3.4#c"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p14_d_004",
+      "family": "p14_d",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "experts say",
+          "research shows"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P14/3.4#d"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p14_e_005",
+      "family": "p14_e",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "delve",
+          "intricate",
+          "underscore",
+          "tapestry",
+          "camaraderie",
+          "navigate the complexities",
+          "testament to",
+          "multifaceted"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P14/3.4#e"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p14_h_008",
+      "family": "p14_h",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "I felt a mix of sadness and hope"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P14/3.4#h"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 1,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p14_j_010",
+      "family": "p14_j",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "balanced both-sides"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P14/3.4#j"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p14_k_011",
+      "family": "p14_k",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "land of diversity",
+          "unity in diversity",
+          "bustling streets",
+          "rich cultural heritage",
+          "the youth are the future of the nation"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P14/3.4#k"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p15_inspirational_voice_over_001",
+      "family": "p15_inspirational_voice_over",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "In a world where",
+          "Every journey begins",
+          "hope, love, togetherness",
+          "because you deserve it"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P15/3.4#inspirational_voice_over"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 9,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p15_social_let_s_002",
+      "family": "p15_social_let_s",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Let's dive in",
+          "Here's the thing",
+          "game-changer",
+          "Are you ready to...?",
+          "Tag someone who"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P15/3.4#social_let_s"
+      ],
+      "applies_in": "narration",
+      "position": "opening",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p15_email_and_messaging_003",
+      "family": "p15_email_and_messaging",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "Unlock",
+          "Don't miss out",
+          "Last chance",
+          "I hope this email finds you well",
+          "Dear Valued Customer"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P15/3.4#email_and_messaging"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p15_product_description_elev_004",
+      "family": "p15_product_description_elev",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "elevate",
+          "seamlessly",
+          "crafted with care",
+          "perfect for any occasion",
+          "premium quality"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P15/3.4#product_description_elev"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p15_festive_india_festival_005",
+      "family": "p15_festive_india_festival",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "festival of lights",
+          "the joy of giving",
+          "the spirit of the season",
+          "togetherness"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P15/3.4#festive_india_festival"
+      ],
+      "applies_in": "narration",
+      "position": "closing",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 4,
+      "fix": {
+        "action": "cut"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p15_ugc_i_was_006",
+      "family": "p15_ugc_i_was",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "I was sceptical but",
+          "obsessed",
+          "game-changer",
+          "you guys"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P15/3.4#ugc_i_was"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p15_hinglish_a_hindi_007",
+      "family": "p15_hinglish_a_hindi",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "yaar",
+          "bhai"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P15/3.4#hinglish_a_hindi"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 9,
+      "fix": {
+        "action": "rewrite"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "pat_p15_claims_flag_by_008",
+      "family": "p15_claims_flag_by",
+      "kind": "phrase",
+      "match": {
+        "forms": [
+          "No. 1",
+          "best",
+          "100% natural"
+        ],
+        "lang": "en"
+      },
+      "scope": [
+        "P15/3.4#claims_flag_by"
+      ],
+      "applies_in": "both",
+      "position": "any",
+      "mode": "rate",
+      "severity": "info",
+      "guidestone": 12,
+      "fix": {
+        "action": "keep"
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide",
+      "category": "legal",
+      "message": "This may be a claim that needs proof. ⚖️ Verify with CA/lawyer"
+    }
+  ],
+  "host_check_count": 57,
+  "host_checks": [
+    {
+      "id": "hc_craft9_001",
+      "kind": "host_check",
+      "describe": "One voice for every character: all characters speak in the same polished, complete, warm or quipping register",
+      "genre_ref": "craft/5#9",
+      "guidestone": 9,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "craft5",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p01_c_003",
+      "kind": "host_check",
+      "describe": "closing aphorism: a last sentence that generalises about life, memory, love, time or home",
+      "genre_ref": "P01/3.4#c",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p01_f_006",
+      "kind": "host_check",
+      "describe": "three-item sensory lists in every opening paragraph",
+      "genre_ref": "P01/3.4#f",
+      "guidestone": 12,
+      "severity": "info",
+      "applies_in": "narration",
+      "position": "opening",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p01_h_008",
+      "kind": "host_check",
+      "describe": "dreamy openings: sunlight, dust motes, or rain as the first sentence in more than 1 of 10 scenes (a related GPT tendency, dream sequences, is a different pattern; it is not support)",
+      "genre_ref": "P01/3.4#h",
+      "guidestone": 12,
+      "severity": "info",
+      "applies_in": "narration",
+      "position": "opening",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p01_i_009",
+      "kind": "host_check",
+      "describe": "stock names and jobs repeated across drafts. For magical realism, add:",
+      "genre_ref": "P01/3.4#i",
+      "guidestone": 3,
+      "severity": "info",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p01_k_011",
+      "kind": "host_check",
+      "describe": "gasp reaction to the impossible in more than one scene",
+      "genre_ref": "P01/3.4#k",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p01_l_012",
+      "kind": "host_check",
+      "describe": "the closing decode: a sentence that says the magic stood for grief, memory, oppression or the nation",
+      "genre_ref": "P01/3.4#l",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p02_c_003",
+      "kind": "host_check",
+      "describe": "the culprit's confession prompted by a leading question, followed by a self-justifying speech",
+      "genre_ref": "P02/3.4#c",
+      "guidestone": 9,
+      "severity": "info",
+      "applies_in": "dialogue",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p02_e_005",
+      "kind": "host_check",
+      "describe": "stock sleuth names and occupations repeated across stories",
+      "genre_ref": "P02/3.4#e",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p03_h_008",
+      "kind": "host_check",
+      "describe": "Clock reminders: the same deadline restated in each scene without a new consequence.",
+      "genre_ref": "P03/3.4#h",
+      "guidestone": 12,
+      "severity": "info",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p03_i_009",
+      "kind": "host_check",
+      "describe": "Tidy ending: every threat resolved, every loss repaired, final paragraph moralising.",
+      "genre_ref": "P03/3.4#i",
+      "guidestone": 8,
+      "severity": "minor",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p03_k_011",
+      "kind": "host_check",
+      "describe": "Spy (India): generic or repeated Indian names.",
+      "genre_ref": "P03/3.4#k",
+      "guidestone": 12,
+      "severity": "info",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p03_l_012",
+      "kind": "host_check",
+      "describe": "Techno: a technical explanation paragraph of over ~100 words with no character conflict.",
+      "genre_ref": "P03/3.4#l",
+      "guidestone": 8,
+      "severity": "info",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p03_m_001",
+      "kind": "host_check",
+      "describe": "Faceless enemy: a villain whose only stated drive is hatred of a country, or who has no want that a reader could name in a line (a debt, a promotion, a cover-up, a family). Flag when the antagonist's want is …",
+      "genre_ref": "P03/3.4#m",
+      "guidestone": 8,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p03_n_002",
+      "kind": "host_check",
+      "describe": "Patriot banner: the hero's love of country announced in the opening chapters, instead of shown by a cost.",
+      "genre_ref": "P03/3.4#n",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "narration",
+      "position": "opening",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p03_p_004",
+      "kind": "host_check",
+      "describe": "HQ rescue: the fix arrives by a call from Delhi or a briefing, not by the hero's choice.",
+      "genre_ref": "P03/3.4#p",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p03_q_005",
+      "kind": "host_check",
+      "describe": "Flattened pulp register (pulp mode only): no villain ornament, no comic or romantic seasoning, no hook at the volume's end.",
+      "genre_ref": "P03/3.4#q",
+      "guidestone": 8,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p03_r_006",
+      "kind": "host_check",
+      "describe": "Name drift: the same generic Indian first names across drafts (see P03 (k)).",
+      "genre_ref": "P03/3.4#r",
+      "guidestone": 12,
+      "severity": "info",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p03_s_007",
+      "kind": "host_check",
+      "describe": "Flag-waving close: the last paragraph states that the nation is safe or that duty was its own reward.",
+      "genre_ref": "P03/3.4#s",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p04_a_001",
+      "kind": "host_check",
+      "describe": "the expert explainer: a late scene where an elder, scholar or priest narrates the history and rules of the threat in more than one paragraph",
+      "genre_ref": "P04/3.4#a",
+      "guidestone": 4,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p04_d_004",
+      "kind": "host_check",
+      "describe": "the rational-cause closure: carbon monoxide, mould or a prank explains the haunting in the last scene unless the writer chose it",
+      "genre_ref": "P04/3.4#d",
+      "guidestone": 4,
+      "severity": "minor",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p04_h_008",
+      "kind": "host_check",
+      "describe": "the sceptic-taught-a-lesson frame used in every story",
+      "genre_ref": "P04/3.4#h",
+      "guidestone": 12,
+      "severity": "info",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p04_i_009",
+      "kind": "host_check",
+      "describe": "the cold open murder or prologue that spends the threat in the first 500 words",
+      "genre_ref": "P04/3.4#i",
+      "guidestone": 8,
+      "severity": "info",
+      "applies_in": "both",
+      "position": "opening",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p04_j_010",
+      "kind": "host_check",
+      "describe": "stock names and professions repeated across drafts",
+      "genre_ref": "P04/3.4#j",
+      "guidestone": 3,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p05_d_004",
+      "kind": "host_check",
+      "describe": "The last-minute tech fix: a capability used for the first time in the final third that solves the climax. Flag when the device's first mention is after the midpoint.",
+      "genre_ref": "P05/3.4#d",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p05_f_006",
+      "kind": "host_check",
+      "describe": "The warning summary: a closing paragraph that states what humanity must learn; for cli-fi, the narrator who explains the cause.",
+      "genre_ref": "P05/3.4#f",
+      "guidestone": 4,
+      "severity": "minor",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p05_h_008",
+      "kind": "host_check",
+      "describe": "The AI that wants to be human, and the evil corporation with no texture, flagged only if used with no new angle.",
+      "genre_ref": "P05/3.4#h",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p05_i_009",
+      "kind": "host_check",
+      "describe": "Stock names and professions (a doctor with a fixed surname, a ship's AI with a soft female name) repeated across drafts.",
+      "genre_ref": "P05/3.4#i",
+      "guidestone": 5,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p05_k_011",
+      "kind": "host_check",
+      "describe": "Chosen-one prophecy in a space or dystopian frame.",
+      "genre_ref": "P05/3.4#k",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p05_l_012",
+      "kind": "host_check",
+      "describe": "The neon-and-rain cyberpunk template with no political point.",
+      "genre_ref": "P05/3.4#l",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p05_m_001",
+      "kind": "host_check",
+      "describe": "The harmony template: a small problem, a community gathering or meeting, reconciliation, a return to local tradition, with no one losing anything. Flag when the climax is a gathering and the only opposition is a misunderstanding.",
+      "genre_ref": "P05/3.4#m",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p06_a_001",
+      "kind": "host_check",
+      "describe": "stock fantasy names recurring across a draft or across drafts, flag Elara, Elias, Mara, Kael, Kaleb, Lyra, Thorne, Voss, Eldoria, Aldoria-type kingdom names",
+      "genre_ref": "P06/3.4#a",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p06_e_005",
+      "kind": "host_check",
+      "describe": "a mentor speech that explains the world's rules in more than 120 words",
+      "genre_ref": "P06/3.4#e",
+      "guidestone": 4,
+      "severity": "info",
+      "applies_in": "dialogue",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p06_f_006",
+      "kind": "host_check",
+      "describe": "magic that resolves the climax with a power first mentioned in the same chapter",
+      "genre_ref": "P06/3.4#f",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p06_j_010",
+      "kind": "host_check",
+      "describe": "in grimdark: violence scenes where the injury has no effect two scenes later; every cynical line ends on a one-line quip",
+      "genre_ref": "P06/3.4#j",
+      "guidestone": 12,
+      "severity": "info",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p07_b_002",
+      "kind": "host_check",
+      "describe": "English sentence order with Indic words swapped in.",
+      "genre_ref": "P07/3.4#b",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p07_c_003",
+      "kind": "host_check",
+      "describe": "Over-formal vocabulary in speech (Sanskritised Hindi, bookish Tamil or Malayalam) in a lover's or a mother's dialogue.",
+      "genre_ref": "P07/3.4#c",
+      "guidestone": 9,
+      "severity": "minor",
+      "applies_in": "dialogue",
+      "position": "any",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p07_h_008",
+      "kind": "host_check",
+      "describe": "Resolving family opposition in one speech (from 1.7). Flag.",
+      "genre_ref": "P07/3.4#h",
+      "guidestone": 9,
+      "severity": "info",
+      "applies_in": "dialogue",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p07_i_009",
+      "kind": "host_check",
+      "describe": "Serial mode exception: a closing hook on each instalment may be the form's norm (the evidence found is about detective serials and web-novel readers), so the P07 rule",
+      "genre_ref": "P07/3.4#i",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p08_j_010",
+      "kind": "host_check",
+      "describe": "for survival: hyper-competent hero (more than 2 expert feats with no failure)",
+      "genre_ref": "P08/3.4#j",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p09_early_reader_sentences_006",
+      "kind": "host_check",
+      "describe": "Early reader: sentences above the chosen StoryWeaver level; new words beyond one or two stretch words; mechanical repetition.",
+      "genre_ref": "P09/3.4#early_reader_sentences",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p10_c_003",
+      "kind": "host_check",
+      "describe": "memorised joke shapes across drafts or in one draft: the same joke skeleton on repeat",
+      "genre_ref": "P10/3.4#c",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p10_e_005",
+      "kind": "host_check",
+      "describe": "the rule-of-three on autopilot: the third item always a silly escalation, in more than 1 of 3 lists",
+      "genre_ref": "P10/3.4#e",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p10_f_006",
+      "kind": "host_check",
+      "describe": "random insertions: an unrelated element with no tie to the established rule",
+      "genre_ref": "P10/3.4#f",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p10_g_007",
+      "kind": "host_check",
+      "describe": "moral-summary closer after a satire",
+      "genre_ref": "P10/3.4#g",
+      "guidestone": 12,
+      "severity": "info",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p10_h_008",
+      "kind": "host_check",
+      "describe": "pop-culture reference carrying the whole joke",
+      "genre_ref": "P10/3.4#h",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p11_gloss_lecture_flag_006",
+      "kind": "host_check",
+      "describe": "Gloss lecture (flag on rate): a Sanskrit or Hindi term defined inside dialogue between two people who would know it, or parenthetical definitions in narration.",
+      "genre_ref": "P11/3.4#gloss_lecture_flag",
+      "guidestone": 4,
+      "severity": "info",
+      "applies_in": "dialogue",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p12_a_001",
+      "kind": "host_check",
+      "describe": "Abstract-noun density. A list of feeling and idea nouns (love, pain, soul, hope, dreams, heart, silence, time, memory, fear, light, darkness, freedom): flag a poem where they outnumber concrete nouns, or any stanza with more than two.",
+      "genre_ref": "P12/3.4#a",
+      "guidestone": 1,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p12_d_004",
+      "kind": "host_check",
+      "describe": "Rhyme from a narrow pool. Repeated use of rhyme pairs such as heart/apart, night/light, pain/rain, eyes/skies, soul/whole, fire/desire.",
+      "genre_ref": "P12/3.4#d",
+      "guidestone": 5,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p12_e_005",
+      "kind": "host_check",
+      "describe": "Repeated openers across poems in one session. \"In the ___ of ___\", \"Beneath the ___\", \"Like a ___\".",
+      "genre_ref": "P12/3.4#e",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "opening",
+      "evidence": {
+        "status": "partly",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p12_f_006",
+      "kind": "host_check",
+      "describe": "Symmetry. All stanzas the same length and line count; every line the same length; a closing stanza that mirrors the first.",
+      "genre_ref": "P12/3.4#f",
+      "guidestone": 12,
+      "severity": "info",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p12_h_008",
+      "kind": "host_check",
+      "describe": "Padding (hashv). A word that can be cut without loss, in any line (strongest in ghazal and song).",
+      "genre_ref": "P12/3.4#h",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p12_i_009",
+      "kind": "host_check",
+      "describe": "Ghazal-specific: the radif changes form across couplets; the qafiya sound drifts after the matla; a pen name in the maqta with no link to the poem; a closing couplet that gives advice. from E1 and E3.",
+      "genre_ref": "P12/3.4#i",
+      "guidestone": 5,
+      "severity": "info",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p12_j_010",
+      "kind": "host_check",
+      "describe": "Song and jingle: a hook of a list of benefits; the brand name on a weak beat; a bridge that repeats the chorus in new words.",
+      "genre_ref": "P12/3.4#j",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p14_f_006",
+      "kind": "host_check",
+      "describe": "the \"not just X, but Y\" and rule-of-three rhythm run in more than one of ten paragraphs",
+      "genre_ref": "P14/3.4#f",
+      "guidestone": 12,
+      "severity": "info",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "hypothesis",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p14_g_007",
+      "kind": "host_check",
+      "describe": "a rhetorical-question opener or close (does justice get served; only time will tell)",
+      "genre_ref": "P14/3.4#g",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "narration",
+      "position": "closing",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    },
+    {
+      "id": "hc_p14_i_009",
+      "kind": "host_check",
+      "describe": "fewer stance and confidence markers and more noun-heavy phrasing than a human baseline (measure by rate, not by sight)",
+      "genre_ref": "P14/3.4#i",
+      "guidestone": 12,
+      "severity": "minor",
+      "applies_in": "both",
+      "position": "any",
+      "evidence": {
+        "status": "sourced",
+        "refs": []
+      },
+      "origin": "genre_package",
+      "list_version": "v0.1-2026-11-28",
+      "source": "genre guide"
+    }
+  ]
+}

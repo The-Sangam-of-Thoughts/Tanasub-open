@@ -1,0 +1,474 @@
+{
+  "calibrate": "pending",
+  "note": "Starting values, not tuned. Calibration is pending.",
+  "chunk_words": 1200,
+  "tail_words": 150,
+  "max_candidates_per_chunk": 8,
+  "restatement": {
+    "window_sentences": 3,
+    "min_shared_words": 3,
+    "min_share": 0.5,
+    "min_word_len": 4
+  },
+  "near_shown_prev_sentences": 2,
+  "hint_time_cue_sentences": 2,
+  "level_scale": {
+    "extremely_lean": 0,
+    "very_lean": 1,
+    "lean": 2,
+    "lean_balanced": 3,
+    "balanced": 4,
+    "balanced_guided": 5,
+    "guided": 6
+  },
+  "default_level": "balanced",
+  "band_cutoffs": {
+    "lean_max": 3,
+    "balanced_max": 4
+  },
+  "base_aspects": [
+    "all",
+    "nature",
+    "entity",
+    "known plot",
+    "magic",
+    "physics"
+  ],
+  "aspect_topics": {
+    "feeling": "feeling",
+    "feelings": "feeling",
+    "emotion": "feeling",
+    "moral": "feeling",
+    "joke": "feeling",
+    "opinion": "feeling",
+    "plot": "plot",
+    "stakes": "plot",
+    "motive": "plot",
+    "cause": "plot",
+    "barrier": "plot",
+    "discovery chain": "plot",
+    "physical sequence": "plot",
+    "consequences": "plot",
+    "rules": "rules",
+    "rules once": "rules",
+    "rules and cost": "rules",
+    "mechanism": "rules",
+    "mechanism only": "rules",
+    "process": "rules",
+    "law": "rules",
+    "divergence": "rules",
+    "custom": "knowledge",
+    "custom and kin terms": "knowledge",
+    "background": "knowledge",
+    "facts": "knowledge",
+    "real-world facts": "knowledge",
+    "word level": "knowledge",
+    "who is who and when": "knowledge",
+    "court politics for newcomers": "knowledge",
+    "history or finance puzzle": "knowledge",
+    "method and terms": "knowledge",
+    "one lesser-known variant": "knowledge",
+    "known myth": "knowledge",
+    "target": "knowledge"
+  },
+  "awareness_driven_refs": [
+    "P14/1.3",
+    "P14/1.4",
+    "P14/1.7",
+    "P15/"
+  ],
+  "awareness_knowledge_level": {
+    "unaware": "balanced",
+    "problem": "balanced",
+    "solution": "balanced",
+    "product": "balanced_guided",
+    "most": "lean"
+  },
+  "rule_topic": {
+    "O1": "feeling",
+    "O2": "plot",
+    "O3": "feeling",
+    "O4": "rules",
+    "O5": "feeling",
+    "O6": "rules",
+    "O7": "knowledge",
+    "O8": "knowledge",
+    "U1": "plot",
+    "U2": "knowledge",
+    "U3": "knowledge",
+    "U4": "plot",
+    "U5": "plot",
+    "U6": "rules",
+    "U7": "knowledge",
+    "U8": "knowledge",
+    "U9": "knowledge"
+  },
+  "rule_guidestone": {
+    "O1": 1,
+    "O2": 4,
+    "O3": 1,
+    "O4": 4,
+    "O5": 4,
+    "O6": 12,
+    "O7": 12,
+    "O8": 4,
+    "U1": 4,
+    "U2": 4,
+    "U3": 4,
+    "U4": 4,
+    "U5": 4,
+    "U6": 4,
+    "U7": 4,
+    "U8": 4,
+    "U9": 4
+  },
+  "under_kind_rule": {
+    "time": "U1",
+    "space": "U2",
+    "character": "U3",
+    "cause": "U4",
+    "goal": "U5",
+    "rule": "U6",
+    "term": "U7",
+    "recap": "U8",
+    "offer": "U9"
+  },
+  "over_severity": {
+    "same": {
+      "lean": "major",
+      "balanced": "minor",
+      "guided": "info"
+    },
+    "partial": {
+      "lean": "minor",
+      "balanced": "info",
+      "guided": null
+    },
+    "adds": {
+      "lean": null,
+      "balanced": null,
+      "guided": null
+    }
+  },
+  "under_severity": {
+    "lost": {
+      "lean": "major",
+      "balanced": "major",
+      "guided": "major"
+    },
+    "strained": {
+      "lean": "info",
+      "balanced": "minor",
+      "guided": "minor"
+    },
+    "unsure": {
+      "lean": "info",
+      "balanced": "info",
+      "guided": "minor"
+    }
+  },
+  "dialogue_o1_max": "minor",
+  "d_flag_rules": [
+    "O1",
+    "O3",
+    "O4"
+  ],
+  "emotion_words": [
+    "angry",
+    "anger",
+    "furious",
+    "fury",
+    "sad",
+    "sadness",
+    "grief",
+    "happy",
+    "happiness",
+    "joy",
+    "afraid",
+    "scared",
+    "fear",
+    "terrified",
+    "nervous",
+    "anxious",
+    "anxiety",
+    "jealous",
+    "jealousy",
+    "ashamed",
+    "shame",
+    "guilty",
+    "guilt",
+    "lonely",
+    "loneliness",
+    "relieved",
+    "relief",
+    "proud",
+    "pride",
+    "hurt",
+    "betrayed",
+    "embarrassed",
+    "excited",
+    "disappointed",
+    "disappointment",
+    "upset",
+    "hopeless",
+    "hopeful",
+    "elated",
+    "devastated",
+    "heartbroken",
+    "frustrated",
+    "frustration",
+    "resentful",
+    "resentment",
+    "love",
+    "hatred",
+    "rage",
+    "sorrow",
+    "despair",
+    "dread",
+    "envy",
+    "bitter"
+  ],
+  "emotion_frames": [
+    "felt",
+    "feel",
+    "feels",
+    "feeling",
+    "was",
+    "were",
+    "is",
+    "are",
+    "seemed",
+    "grew",
+    "became",
+    "looked"
+  ],
+  "emotion_phrases": [
+    "a wave of \\w+",
+    "a mix of emotions",
+    "a surge of \\w+",
+    "filled with \\w+",
+    "overcome with \\w+",
+    "a pang of \\w+"
+  ],
+  "shown_cues": [
+    "slam\\w*",
+    "clench\\w*",
+    "fist\\w*",
+    "jaw",
+    "trembl\\w*",
+    "shook",
+    "shaking",
+    "tears?",
+    "cried",
+    "cry\\w*",
+    "wept",
+    "glar\\w*",
+    "stared",
+    "threw",
+    "thrown",
+    "kick\\w*",
+    "flush\\w*",
+    "sigh\\w*",
+    "swallow\\w*",
+    "gripp?\\w*",
+    "pac(?:ed|ing)",
+    "laugh\\w*",
+    "grinn?\\w*",
+    "frown\\w*",
+    "rattl\\w*",
+    "bit her lip",
+    "bit his lip",
+    "stormed",
+    "hugg?\\w*",
+    "smil\\w*"
+  ],
+  "patterns": [
+    {
+      "rule": "O2",
+      "regex": "\\b(?:because|so that|which meant|in order to|(?:he|she|they|i) reali[sz]ed)\\b"
+    },
+    {
+      "rule": "O3",
+      "regex": "\\b(?:the (?:lesson|moral) (?:was|is)|moral of|teach(?:es|ing)? (?:us|me|you)|taught (?:me|us|him|her|them|you)|learn(?:ed|t) that|(?:he|she|they|i) (?:finally )?understood that|that was when (?:he|she|they|i) knew)\\b"
+    },
+    {
+      "rule": "O4",
+      "regex": "\\bas (?:you|we both|you all) (?:know|are aware|remember)\\b"
+    },
+    {
+      "rule": "O5",
+      "regex": "\\b(?:in other words|this was a reference to|which is to say|what (?:he|she|they) meant was)\\b"
+    },
+    {
+      "rule": "O7",
+      "regex": "^(?:previously|to recap|as (?:we|i) (?:saw|said) (?:earlier|before))\\b"
+    },
+    {
+      "rule": "O8",
+      "regex": "\\((?:meaning|which means|i\\.e\\.)[^)]*\\)"
+    }
+  ],
+  "scene_break_regex": "^\\s*(?:(?:\\*\\s*){3,}|-{3,}|#{1,6}\\s.*|chapter\\b.*)$",
+  "time_cues": [
+    "morning",
+    "noon",
+    "afternoon",
+    "evening",
+    "night",
+    "dawn",
+    "dusk",
+    "later",
+    "next",
+    "after",
+    "before",
+    "since",
+    "ago",
+    "yesterday",
+    "tomorrow",
+    "today",
+    "week",
+    "weeks",
+    "month",
+    "months",
+    "year",
+    "years",
+    "day",
+    "days",
+    "hour",
+    "hours",
+    "o'clock",
+    "when",
+    "monday",
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday",
+    "saturday",
+    "sunday",
+    "\\d+"
+  ],
+  "acronym_regex": "\\b[A-Z]{2,6}s?\\b",
+  "acronym_ignore": [
+    "OK",
+    "TV",
+    "AM",
+    "PM",
+    "UK",
+    "USA",
+    "US",
+    "I"
+  ],
+  "break_keywords": {
+    "narrated feelings": [
+      "O1",
+      "O3"
+    ],
+    "narrate feelings": [
+      "O1",
+      "O3"
+    ],
+    "name the emotion": [
+      "O1",
+      "O3"
+    ],
+    "tell the feeling": [
+      "O1",
+      "O3"
+    ],
+    "inner monologue": [
+      "O1",
+      "O3"
+    ],
+    "moral": [
+      "O3"
+    ],
+    "lesson": [
+      "O3"
+    ],
+    "theme stated": [
+      "O3"
+    ],
+    "explicit ending": [
+      "O3"
+    ],
+    "explain the joke": [
+      "O5"
+    ],
+    "explained jokes": [
+      "O5"
+    ],
+    "gloss the metaphor": [
+      "O5"
+    ],
+    "exposition": [
+      "O4",
+      "O6"
+    ],
+    "info-dump": [
+      "O4",
+      "O6"
+    ],
+    "as you know": [
+      "O4",
+      "O6"
+    ],
+    "explainer character": [
+      "O4",
+      "O6"
+    ],
+    "recap": [
+      "O7"
+    ],
+    "previously": [
+      "O7"
+    ],
+    "gloss": [
+      "O8"
+    ],
+    "translate": [
+      "O8"
+    ],
+    "footnote": [
+      "O8"
+    ],
+    "no time markers": [
+      "U1",
+      "U2"
+    ],
+    "unmarked jumps": [
+      "U1",
+      "U2"
+    ],
+    "fragmented timeline": [
+      "U1",
+      "U2"
+    ]
+  },
+  "break_explain_words": [
+    "explain",
+    "tell",
+    "narrat",
+    "moral",
+    "recap",
+    "gloss",
+    "expos"
+  ],
+  "level_words": {
+    "lean": "this reader wants to work gaps out: stop only where you are truly lost",
+    "balanced": "this reader likes some help: stop where you had to work hard to follow",
+    "guided": "this reader wants to be guided: stop wherever a link or term was not given"
+  },
+  "d_flag_max": "minor",
+  "honorifics": [
+    "Mr",
+    "Mrs",
+    "Ms",
+    "Dr",
+    "Prof",
+    "St",
+    "Smt",
+    "Shri",
+    "Sr",
+    "Jr"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "step": "P6",
+  "structure": "rising",
+  "solution_note": "",
+  "beats": [
+    {
+      "n": 1,
+      "words": 200,
+      "new_info": "the moth wakes on the colony wall",
+      "withheld": "",
+      "question": "open",
+      "emotion": "wonder",
+      "setback": false,
+      "turn": false,
+      "covers": [
+        "the colony gate"
+      ]
+    },
+    {
+      "n": 2,
+      "words": 200,
+      "new_info": "lamps everywhere, too many to choose",
+      "withheld": "",
+      "question": null,
+      "emotion": "karuna",
+      "setback": false,
+      "turn": false,
+      "covers": []
+    },
+    {
+      "n": 3,
+      "words": 200,
+      "new_info": "a power cut kills every light",
+      "withheld": "",
+      "question": null,
+      "emotion": "fear",
+      "setback": true,
+      "turn": false,
+      "covers": [
+        "a power cut"
+      ]
+    },
+    {
+      "n": 4,
+      "words": 200,
+      "new_info": "one diya survives on a balcony",
+      "withheld": "",
+      "question": null,
+      "emotion": "karuna",
+      "setback": false,
+      "turn": false,
+      "covers": []
+    },
+    {
+      "n": 5,
+      "words": 200,
+      "new_info": "the moth stops short of the flame and stays",
+      "withheld": "",
+      "question": "close",
+      "emotion": "karuna",
+      "setback": false,
+      "turn": true,
+      "covers": []
+    }
+  ]
+}

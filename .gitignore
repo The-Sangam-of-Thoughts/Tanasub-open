@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Tanasub run state and output
+out/
+.tanasub/
+
+# Development-only material
+evals/
+rev*/
+tools/*_genres.py
+docs/
+design*/
+*-plan.md
+research*

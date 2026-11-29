@@ -1,0 +1,420 @@
+{
+  "list_version": "v0-2026-11-28",
+  "source": "hand-built v0, calibrate: pending",
+  "note": "region: 'any' = flag for every audience; 'in' = Indian-English usage, flagged only when the audience is not Indian; 'uk'/'us' = flagged only when the audience region names that country. ok_in tags: dialogue, dialogue_<role>, period_piece, formality_high. No ai_register entries: G1 owns LLM-marker words.",
+  "entries": [
+    {
+      "id": "stl_0001",
+      "text": "raining cats and dogs",
+      "match": "exact",
+      "kind": "stale_idiom",
+      "register": "informal",
+      "region": "any",
+      "era": "",
+      "note": "A worn idiom; most readers skip past it.",
+      "evidence": "usage note",
+      "ok_in": [
+        "dialogue"
+      ],
+      "swap": [
+        "pouring"
+      ]
+    },
+    {
+      "id": "stl_0002",
+      "text": "fit as a fiddle",
+      "match": "exact",
+      "kind": "stale_idiom",
+      "register": "informal",
+      "region": "any",
+      "era": "",
+      "note": "A worn idiom.",
+      "evidence": "usage note",
+      "ok_in": [
+        "dialogue"
+      ],
+      "swap": [
+        "healthy"
+      ]
+    },
+    {
+      "id": "stl_0003",
+      "text": "cool as a cucumber",
+      "match": "exact",
+      "kind": "stale_idiom",
+      "register": "informal",
+      "region": "any",
+      "era": "",
+      "note": "A worn idiom.",
+      "evidence": "usage note",
+      "ok_in": [
+        "dialogue"
+      ],
+      "swap": [
+        "calm"
+      ]
+    },
+    {
+      "id": "stl_0004",
+      "text": "the whole nine yards",
+      "match": "exact",
+      "kind": "stale_idiom",
+      "register": "informal",
+      "region": "any",
+      "era": "",
+      "note": "A worn idiom, and an American one.",
+      "evidence": "usage note",
+      "ok_in": [
+        "dialogue"
+      ],
+      "swap": [
+        "everything"
+      ]
+    },
+    {
+      "id": "stl_0005",
+      "text": "the bee's knees",
+      "match": "exact",
+      "kind": "dated_slang",
+      "register": "informal",
+      "region": "any",
+      "era": "1920s",
+      "note": "Slang from a century ago.",
+      "evidence": "usage note",
+      "ok_in": [
+        "period_piece"
+      ],
+      "swap": [
+        "the best"
+      ]
+    },
+    {
+      "id": "stl_0006",
+      "text": "groovy",
+      "match": "stem",
+      "kind": "dated_slang",
+      "register": "informal",
+      "region": "any",
+      "era": "1960s-1970s",
+      "note": "Slang that dates the speaker.",
+      "evidence": "usage note",
+      "ok_in": [
+        "period_piece"
+      ],
+      "swap": [
+        "great"
+      ]
+    },
+    {
+      "id": "stl_0007",
+      "text": "far out",
+      "match": "exact",
+      "kind": "dated_slang",
+      "register": "informal",
+      "region": "any",
+      "era": "1960s-1970s",
+      "note": "Slang that dates the speaker.",
+      "evidence": "usage note",
+      "ok_in": [
+        "period_piece"
+      ],
+      "swap": [
+        "amazing"
+      ]
+    },
+    {
+      "id": "stl_0008",
+      "text": "da bomb",
+      "match": "exact",
+      "kind": "dated_slang",
+      "register": "informal",
+      "region": "any",
+      "era": "1990s",
+      "note": "Slang that dates the speaker.",
+      "evidence": "usage note",
+      "ok_in": [
+        "period_piece"
+      ],
+      "swap": [
+        "the best"
+      ]
+    },
+    {
+      "id": "stl_0009",
+      "text": "talk to the hand",
+      "match": "exact",
+      "kind": "dated_slang",
+      "register": "informal",
+      "region": "any",
+      "era": "1990s",
+      "note": "Slang that dates the speaker.",
+      "evidence": "usage note",
+      "ok_in": [
+        "period_piece"
+      ],
+      "swap": []
+    },
+    {
+      "id": "stl_0010",
+      "text": "gee whiz",
+      "match": "exact",
+      "kind": "dated_slang",
+      "register": "informal",
+      "region": "any",
+      "era": "mid-1900s",
+      "note": "Old exclamation.",
+      "evidence": "usage note",
+      "ok_in": [
+        "period_piece"
+      ],
+      "swap": [
+        "wow"
+      ]
+    },
+    {
+      "id": "stl_0011",
+      "text": "swell",
+      "match": "regex",
+      "pattern": "\\b(?:a|so|just|real|pretty)\\s+swell\\b",
+      "kind": "dated_slang",
+      "register": "informal",
+      "region": "any",
+      "era": "mid-1900s",
+      "note": "'Swell' as praise dates the speaker.",
+      "evidence": "usage note",
+      "ok_in": [
+        "period_piece"
+      ],
+      "swap": [
+        "great"
+      ]
+    },
+    {
+      "id": "stl_0012",
+      "text": "please find attached",
+      "match": "exact",
+      "kind": "bureaucratic",
+      "register": "formal",
+      "region": "any",
+      "era": "",
+      "note": "Office-letter phrase.",
+      "evidence": "usage note",
+      "ok_in": [
+        "dialogue_clerk",
+        "dialogue_officer",
+        "dialogue_bureaucrat",
+        "formality_high"
+      ],
+      "swap": [
+        "here is",
+        "I have attached"
+      ]
+    },
+    {
+      "id": "stl_0013",
+      "text": "herewith",
+      "match": "exact",
+      "kind": "bureaucratic",
+      "register": "formal",
+      "region": "any",
+      "era": "",
+      "note": "Office-letter word.",
+      "evidence": "usage note",
+      "ok_in": [
+        "dialogue_clerk",
+        "dialogue_officer",
+        "dialogue_bureaucrat",
+        "formality_high"
+      ],
+      "swap": [
+        "with this"
+      ]
+    },
+    {
+      "id": "stl_0014",
+      "text": "the undersigned",
+      "match": "exact",
+      "kind": "bureaucratic",
+      "register": "formal",
+      "region": "any",
+      "era": "",
+      "note": "Legal-form phrase.",
+      "evidence": "usage note",
+      "ok_in": [
+        "dialogue_clerk",
+        "dialogue_officer",
+        "dialogue_lawyer",
+        "formality_high"
+      ],
+      "swap": [
+        "I",
+        "we"
+      ]
+    },
+    {
+      "id": "stl_0015",
+      "text": "do the needful",
+      "match": "exact",
+      "kind": "bureaucratic",
+      "register": "formal",
+      "region": "in",
+      "era": "",
+      "note": "Indian office register; can puzzle readers outside India.",
+      "evidence": "usage note",
+      "ok_in": [
+        "dialogue_clerk",
+        "dialogue_officer",
+        "dialogue_bureaucrat"
+      ],
+      "swap": [
+        "please handle this"
+      ]
+    },
+    {
+      "id": "stl_0016",
+      "text": "kindly revert",
+      "match": "exact",
+      "kind": "bureaucratic",
+      "register": "formal",
+      "region": "in",
+      "era": "",
+      "note": "Indian office register ('revert' for reply); can puzzle readers outside India.",
+      "evidence": "usage note",
+      "ok_in": [
+        "dialogue_clerk",
+        "dialogue_officer",
+        "dialogue_bureaucrat"
+      ],
+      "swap": [
+        "please reply"
+      ]
+    },
+    {
+      "id": "stl_0017",
+      "text": "prepone",
+      "match": "stem",
+      "kind": "bureaucratic",
+      "register": "neutral",
+      "region": "in",
+      "era": "",
+      "note": "Indian-English word; readers outside India may not know it.",
+      "evidence": "usage note",
+      "ok_in": [],
+      "swap": [
+        "bring forward",
+        "move up"
+      ]
+    },
+    {
+      "id": "stl_0018",
+      "text": "timepass",
+      "match": "exact",
+      "kind": "calque",
+      "register": "informal",
+      "region": "in",
+      "era": "",
+      "note": "Indian-English word; readers outside India may not know it.",
+      "evidence": "usage note",
+      "ok_in": [],
+      "swap": [
+        "killing time"
+      ]
+    },
+    {
+      "id": "stl_0019",
+      "text": "passed out of",
+      "match": "exact",
+      "kind": "bureaucratic",
+      "register": "neutral",
+      "region": "in",
+      "era": "",
+      "note": "Indian usage for 'graduated from'; reads as 'fainted' elsewhere.",
+      "evidence": "usage note",
+      "ok_in": [],
+      "swap": [
+        "graduated from"
+      ]
+    },
+    {
+      "id": "stl_0020",
+      "text": "out of station",
+      "match": "exact",
+      "kind": "bureaucratic",
+      "register": "neutral",
+      "region": "in",
+      "era": "",
+      "note": "Indian usage for 'out of town'.",
+      "evidence": "usage note",
+      "ok_in": [],
+      "swap": [
+        "out of town"
+      ]
+    },
+    {
+      "id": "stl_0021",
+      "text": "cousin brother",
+      "match": "exact",
+      "kind": "calque",
+      "register": "neutral",
+      "region": "in",
+      "era": "",
+      "note": "Indian usage; elsewhere just 'cousin'.",
+      "evidence": "usage note",
+      "ok_in": [],
+      "swap": [
+        "cousin"
+      ]
+    },
+    {
+      "id": "stl_0022",
+      "text": "eating my brain",
+      "match": "regex",
+      "pattern": "\\beat(?:s|ing)?\\s+(?:my|his|her|your|our|their)\\s+brains?\\b",
+      "kind": "calque",
+      "register": "informal",
+      "region": "in",
+      "era": "",
+      "note": "Translated from Hindi 'dimaag khana'; reads oddly in plain English.",
+      "evidence": "usage note",
+      "ok_in": [
+        "dialogue"
+      ],
+      "swap": [
+        "nagging me",
+        "driving me mad"
+      ]
+    },
+    {
+      "id": "stl_0023",
+      "text": "today itself",
+      "match": "exact",
+      "kind": "calque",
+      "register": "neutral",
+      "region": "in",
+      "era": "",
+      "note": "Indian usage for 'this very day'.",
+      "evidence": "usage note",
+      "ok_in": [],
+      "swap": [
+        "today",
+        "this very day"
+      ]
+    },
+    {
+      "id": "stl_0024",
+      "text": "years back",
+      "match": "regex",
+      "pattern": "\\b(?:\\d+|two|three|four|five|six|seven|eight|nine|ten|many|few)\\s+years\\s+back\\b",
+      "kind": "calque",
+      "register": "neutral",
+      "region": "in",
+      "era": "",
+      "note": "Indian usage for 'years ago'.",
+      "evidence": "usage note",
+      "ok_in": [],
+      "swap": [
+        "years ago"
+      ]
+    }
+  ]
+}

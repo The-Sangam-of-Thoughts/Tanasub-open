@@ -1,0 +1,85 @@
+{
+  "step": "P4",
+  "scores": [
+    {
+      "id": "a1",
+      "new": 0.7,
+      "new_reason": "flips who gives",
+      "fitting": {
+        "rasa": "pass",
+        "purpose": "pass",
+        "audience": "pass",
+        "genre_keep": "pass",
+        "breaks_only_on_purpose": "pass",
+        "ending_and_pace": "pass",
+        "form_and_length": "pass"
+      },
+      "fitting_reasons": "",
+      "hard_fail": null
+    },
+    {
+      "id": "a2",
+      "new": 0.9,
+      "new_reason": "unseen narrator",
+      "fitting": {
+        "rasa": "pass",
+        "purpose": "pass",
+        "audience": "pass",
+        "genre_keep": "pass",
+        "breaks_only_on_purpose": "pass",
+        "ending_and_pace": "pass",
+        "form_and_length": "pass"
+      },
+      "fitting_reasons": "",
+      "hard_fail": "invent_personal_detail is false; needs an invented memory of the user's father as watchman"
+    },
+    {
+      "id": "a3",
+      "new": 0.6,
+      "new_reason": "comic frame",
+      "fitting": {
+        "rasa": "pass",
+        "purpose": "pass",
+        "audience": "pass",
+        "genre_keep": "pass",
+        "breaks_only_on_purpose": "pass",
+        "ending_and_pace": "fail",
+        "form_and_length": "pass"
+      },
+      "fitting_reasons": "too fast for a slow piece",
+      "hard_fail": null
+    },
+    {
+      "id": "a4",
+      "new": 0.8,
+      "new_reason": "strange eye",
+      "fitting": {
+        "rasa": "pass",
+        "purpose": "pass",
+        "audience": "partial",
+        "genre_keep": "partial",
+        "breaks_only_on_purpose": "pass",
+        "ending_and_pace": "pass",
+        "form_and_length": "pass"
+      },
+      "fitting_reasons": "",
+      "hard_fail": null
+    },
+    {
+      "id": "a5",
+      "new": 0.4,
+      "new_reason": "close to default",
+      "fitting": {
+        "rasa": "pass",
+        "purpose": "pass",
+        "audience": "pass",
+        "genre_keep": "pass",
+        "breaks_only_on_purpose": "pass",
+        "ending_and_pace": "pass",
+        "form_and_length": "pass"
+      },
+      "fitting_reasons": "",
+      "hard_fail": null
+    }
+  ]
+}

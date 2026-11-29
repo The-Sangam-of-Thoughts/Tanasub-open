@@ -1,0 +1,182 @@
+{
+  "calibrate": "pending",
+  "_note": "Starting values, not tuned. Calibration is pending.",
+  "gate_version": "g1-0.1.0",
+  "max_flags": 20,
+  "cluster": {
+    "window_words": 60,
+    "min_families": 3
+  },
+  "rates": {
+    "min_words": 300,
+    "min_count": 2
+  },
+  "short_draft_word_rate_severity": "info",
+  "love_min_words": 300,
+  "dialogue_max_severity": "minor",
+  "india_rate_flag_max_severity": "info",
+  "info_alone_families": [
+    "ai_vocab",
+    "craft10",
+    "model_ngrams"
+  ],
+  "default_baseline": {
+    "calibrate": "pending",
+    "name": "default_placeholder",
+    "_note": "Hypothesis, no human baseline yet. g1-slop.md gives no rate numbers (P15's '2 per 100 words' is not adopted). Word families use 1.0 per 1,000 words; the two structural rates are set higher because human prose uses them often. '*' covers any other rate family, so compiler renames need no edit here. GateInput.baseline.rates overrides per family.",
+    "rates": {
+      "*": 1.0,
+      "ai_vocab": 1.0,
+      "vague_sense": 1.0,
+      "neg_parallel": 2.0,
+      "rule_of_three": 4.0
+    }
+  },
+  "user_hate_phrase_max_words": 6,
+  "user_hate_severity": "minor",
+  "user_boundary_severity": "major",
+  "devanagari_share_unsupported": 0.5,
+  "detectors": [
+    {
+      "id": "pat_closer",
+      "family": "closer",
+      "kind": "structural",
+      "detector": "closer_last_paragraph",
+      "label": "summary or lesson closer",
+      "applies_in": "narration",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut",
+        "hint": "End on the image or action; let the reader draw the lesson."
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": [
+          "E4"
+        ]
+      },
+      "scope": "all"
+    },
+    {
+      "id": "pat_orientation_opener",
+      "family": "orientation_opener",
+      "kind": "structural",
+      "detector": "orientation_opener",
+      "label": "stock orientation opener",
+      "applies_in": "narration",
+      "mode": "sight",
+      "severity": "minor",
+      "guidestone": 5,
+      "fix": {
+        "action": "rewrite",
+        "hint": "Open inside a specific moment instead of a stock frame."
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": [
+          "craft/5#6"
+        ]
+      },
+      "scope": "all"
+    },
+    {
+      "id": "pat_neg_parallel",
+      "family": "neg_parallel",
+      "kind": "structural",
+      "detector": "neg_parallel",
+      "label": "\"not X, but Y\" construction",
+      "applies_in": "both",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "rewrite",
+        "hint": "Say what it is; drop the 'not X' set-up."
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": [
+          "E2",
+          "E4"
+        ]
+      },
+      "scope": "all"
+    },
+    {
+      "id": "pat_rule_of_three",
+      "family": "rule_of_three",
+      "kind": "structural",
+      "detector": "rule_of_three",
+      "label": "list of three short items",
+      "applies_in": "both",
+      "mode": "rate",
+      "severity": "minor",
+      "guidestone": 12,
+      "fix": {
+        "action": "cut",
+        "hint": "Keep the one item that matters, or break the rhythm on purpose."
+      },
+      "evidence": {
+        "status": "sourced",
+        "refs": [
+          "E4"
+        ]
+      },
+      "scope": "all"
+    }
+  ],
+  "closer": {
+    "cues": [
+      "in conclusion",
+      "ultimately",
+      "in the end",
+      "life teaches us",
+      "and so",
+      "from that day on",
+      "the real \\w+ was",
+      "(?:she|he|they|i|we) finally understood that",
+      "learned that",
+      "realised that",
+      "realized that",
+      "for the first time (?:she|he|they|i|we) saw",
+      "it was only then that",
+      "such was the irony",
+      "sometimes all you need",
+      "some things are best left alone",
+      "little did"
+    ],
+    "generic_subjects": [
+      "life",
+      "love",
+      "time",
+      "memory",
+      "home",
+      "people",
+      "we",
+      "everyone"
+    ],
+    "teaching_verbs": [
+      "is",
+      "are",
+      "means",
+      "teaches",
+      "shows",
+      "remains"
+    ]
+  },
+  "orientation_openers": [
+    "in the year",
+    "in \\d{4}\\b",
+    "long ago",
+    "once upon",
+    "in a world where",
+    "in today's",
+    "since the dawn of time",
+    "in an ever-changing"
+  ],
+  "neg_parallel_window_words": 12,
+  "rule_of_three_max_item_words": 4,
+  "opening_words": 80
+}

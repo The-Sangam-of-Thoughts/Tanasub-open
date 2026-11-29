@@ -1,0 +1,48 @@
+{
+  "step": "P5",
+  "contract": {
+    "angle": "A moth that has never seen fire meets its first lamp.",
+    "obvious_take": "",
+    "common_takes": [],
+    "operator": "defamiliarise",
+    "working": "Thing: the clay lamp; strange eye: a moth on its first night out.",
+    "level": "whole",
+    "from_seed": false,
+    "scores": {
+      "new": 0.8,
+      "fitting": 0.857,
+      "calibrate": "pending"
+    },
+    "controlling_image": "one diya on a balcony ledge during a power cut",
+    "rasa": "karuna",
+    "pov": "",
+    "intended_symbols": [
+      {
+        "symbol": "the diya",
+        "meaning": "waiting"
+      },
+      {
+        "symbol": "the moth",
+        "meaning": "the one who left"
+      }
+    ],
+    "open_questions": [
+      {
+        "question": "Will the moth reach the flame?",
+        "payoff_at": "the last beat",
+        "payoff_beat": 5
+      }
+    ],
+    "banned_moves": []
+  },
+  "hate_moves": [
+    "closing line that states the lesson about family"
+  ],
+  "brief_fills": [
+    {
+      "field": "pov",
+      "value": "third person, close on the moth",
+      "why": "the strange eye needs it"
+    }
+  ]
+}

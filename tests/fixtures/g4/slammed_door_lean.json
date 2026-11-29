@@ -1,0 +1,13 @@
+{
+  "run_id": "run_g4_test",
+  "gate": "G4",
+  "draft": {"id": "drf_door", "version": 1,
+    "text": "Mira came home after the parent meeting. She slammed the door so hard the window rattled in its frame. She was angry.\n\nIn the kitchen her brother kept peeling onions and did not look up. The tap dripped twice before either of them spoke."},
+  "brief": {
+    "form": "story", "explain_level": "lean",
+    "genre": {"primary": "P01/1.1", "keep": [], "break_on_purpose": []},
+    "audience": {"age_band": "adult", "background": "reads literary fiction", "language": "en", "formality": "mid", "awareness": "unaware"},
+    "answered_by_user": []
+  },
+  "angle": {}
+}

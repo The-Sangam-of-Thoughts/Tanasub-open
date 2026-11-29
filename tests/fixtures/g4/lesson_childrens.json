@@ -1,0 +1,13 @@
+{
+  "run_id": "run_g4_lesson",
+  "gate": "G4",
+  "draft": {"id": "drf_lesson", "version": 1,
+    "text": "Tara has one mango. Her little brother has none. He looks at the mango. He looks at Tara.\n\nTara cuts the mango in two. Ammu eats his half in four bites and grins with yellow cheeks.\n\nThis teaches us that sharing makes everyone happy. And they ate mangoes together every summer after."},
+  "brief": {
+    "form": "picture book text", "explain_level": "lean",
+    "genre": {"primary": "P09/1.4", "keep": [], "break_on_purpose": []},
+    "audience": {"age_band": "3-6", "background": "Indian children, read aloud", "language": "en", "formality": "low", "awareness": "unaware"},
+    "answered_by_user": []
+  },
+  "angle": {}
+}

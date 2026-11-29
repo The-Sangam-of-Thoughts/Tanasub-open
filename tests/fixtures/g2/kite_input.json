@@ -1,0 +1,14 @@
+{
+  "run_id": "run_test_g2",
+  "gate": "G2",
+  "draft": {"id": "drf_kite", "version": 1, "text": "# The Blue Kite\n\nThe blue kite hung on the nail behind the door, where Arjun had left it the morning he took the bus to Pune. Meera did not touch it for a week.\n\nIn the afternoons she sat on the roof and watched the other children fly theirs over the water tanks. Paper squares dipped and rose. Hers stayed on its nail.\n\nAmma asked once if she wanted to give the kite to the neighbour's boy. Meera said nothing and went to wash the rice.\n\nOn Sankranti the whole lane went up to the roofs. Someone's radio played an old film song. Meera took the kite down, blew the dust off the frame, and found Arjun's handwriting along the spar: a phone number, half rubbed away.\n\nShe tied the string herself, badly, the way he used to laugh at. The wind took the kite on the third try. It climbed past the tanks and the wires and kept climbing until it was a blue dot in the sky.\n\nWhen the string ran out she did not pull it in. She cut it, and watched the kite go.\n"},
+  "brief": {
+    "form": "story", "venue": "book", "ending": "closed",
+    "audience": {"language": "en", "region": "IN"},
+    "symbols": {"mode": "clear", "intended": [{"symbol": "kite", "meaning": "Meera's grief for her absent brother, and letting him go"}]}
+  },
+  "angle": {},
+  "graph": {"nodes": [], "edges": []},
+  "symbol_record": [],
+  "genre_refs": []
+}

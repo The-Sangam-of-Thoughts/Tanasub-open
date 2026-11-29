@@ -1,0 +1,66 @@
+{
+  "step": "P6",
+  "structure": "rising",
+  "solution_note": "",
+  "beats": [
+    {
+      "n": 1,
+      "words": 200,
+      "new_info": "the moth wakes on the colony wall",
+      "withheld": "",
+      "question": "open",
+      "emotion": "karuna",
+      "setback": false,
+      "turn": false,
+      "covers": [
+        "the colony gate"
+      ]
+    },
+    {
+      "n": 2,
+      "words": 200,
+      "new_info": "the moth chooses the diya at once",
+      "withheld": "",
+      "question": null,
+      "emotion": "karuna",
+      "setback": false,
+      "turn": true,
+      "covers": []
+    },
+    {
+      "n": 3,
+      "words": 200,
+      "new_info": "the lights fail",
+      "withheld": "",
+      "question": null,
+      "emotion": "karuna",
+      "setback": true,
+      "turn": false,
+      "covers": [
+        "a power cut"
+      ]
+    },
+    {
+      "n": 4,
+      "words": 200,
+      "new_info": "it waits",
+      "withheld": "",
+      "question": null,
+      "emotion": "karuna",
+      "setback": false,
+      "turn": false,
+      "covers": []
+    },
+    {
+      "n": 5,
+      "words": 200,
+      "new_info": "it stays",
+      "withheld": "",
+      "question": "close",
+      "emotion": "karuna",
+      "setback": false,
+      "turn": false,
+      "covers": []
+    }
+  ]
+}

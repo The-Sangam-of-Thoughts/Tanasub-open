@@ -1,0 +1,848 @@
+{
+  "list_version": "v0-2026-11-28",
+  "note": "Closed lists for romanised Hindi. Words that are also common English words (main, to, me, par, the, hi, is, so, bus, are) are left out on purpose: they would mark English text as Hindi. Devanagari tokens are detected by script, not by list. Also left out: log, tab, jab, beta, ham, he (English homographs).",
+  "lists": {
+    "romanised": {
+      "source": "hand-built v0, calibrate: pending",
+      "entries": [
+        {
+          "word": "hai",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "hain",
+          "variants": [
+            "hai'n",
+            "hein"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "hoon",
+          "variants": [
+            "hu"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "jao",
+          "variants": [
+            "jaao"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "tha",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "thi",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "kya",
+          "variants": [
+            "kia",
+            "kyaa"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "nahi",
+          "variants": [
+            "nahin",
+            "nhi",
+            "nai",
+            "nahii"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "bhi",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "aur",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "ki",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "ka",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "ke",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "ko",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "se",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "mein",
+          "variants": [
+            "mei",
+            "mai",
+            "mien"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "mujhe",
+          "variants": [
+            "mjhe",
+            "mujhee",
+            "muje"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "tum",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "tu",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "aap",
+          "variants": [
+            "ap"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "hum",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "yeh",
+          "variants": [
+            "ye",
+            "yah"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "woh",
+          "variants": [
+            "wo",
+            "voh",
+            "vo"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "kuch",
+          "variants": [
+            "kuchh"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "sab",
+          "variants": [
+            "sabh"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "bahut",
+          "variants": [
+            "bohot",
+            "bahot",
+            "bht",
+            "bohat"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "accha",
+          "variants": [
+            "achha",
+            "acha",
+            "achcha"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "theek",
+          "variants": [
+            "thik"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "kyun",
+          "variants": [
+            "kyon",
+            "kyu",
+            "kyoon"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "kaise",
+          "variants": [
+            "kese",
+            "kaisey"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "kahan",
+          "variants": [
+            "kaha",
+            "kahaan"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "abhi",
+          "variants": [
+            "abi"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "phir",
+          "variants": [
+            "fir",
+            "phirse"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "toh",
+          "variants": [
+            "tohh"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "matlab",
+          "variants": [
+            "matlb"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "chalo",
+          "variants": [
+            "chal",
+            "chalein"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "haan",
+          "variants": [
+            "haa",
+            "han"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "kar",
+          "variants": [
+            "kr"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "karo",
+          "variants": [
+            "kro"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "raha",
+          "variants": [
+            "rha"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "rahi",
+          "variants": [
+            "rhi"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "rahe",
+          "variants": [
+            "rhe"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "gaya",
+          "variants": [
+            "gya"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "gayi",
+          "variants": [
+            "gyi",
+            "gayee"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "diya",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "liya",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "hoga",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "hogi",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "sakta",
+          "variants": [
+            "skta"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "chahiye",
+          "variants": [
+            "chaiye",
+            "chahie"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "wala",
+          "variants": [
+            "waala",
+            "vala"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "wali",
+          "variants": [
+            "waali"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "wale",
+          "variants": [
+            "waale"
+          ],
+          "kind": "function"
+        },
+        {
+          "word": "jaldi",
+          "variants": [],
+          "kind": "common"
+        },
+        {
+          "word": "kal",
+          "variants": [],
+          "kind": "common"
+        },
+        {
+          "word": "aaj",
+          "variants": [
+            "aj"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "ghar",
+          "variants": [],
+          "kind": "common"
+        },
+        {
+          "word": "khana",
+          "variants": [
+            "khaana"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "paani",
+          "variants": [
+            "pani"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "dost",
+          "variants": [],
+          "kind": "common"
+        },
+        {
+          "word": "pagal",
+          "variants": [
+            "paagal"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "chai",
+          "variants": [
+            "chaay"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "didi",
+          "variants": [],
+          "kind": "kin"
+        },
+        {
+          "word": "dada",
+          "variants": [],
+          "kind": "kin"
+        },
+        {
+          "word": "dadi",
+          "variants": [],
+          "kind": "kin"
+        },
+        {
+          "word": "nana",
+          "variants": [],
+          "kind": "kin"
+        },
+        {
+          "word": "nani",
+          "variants": [],
+          "kind": "kin"
+        },
+        {
+          "word": "maa",
+          "variants": [
+            "ma"
+          ],
+          "kind": "kin"
+        },
+        {
+          "word": "chacha",
+          "variants": [],
+          "kind": "kin"
+        },
+        {
+          "word": "mausi",
+          "variants": [
+            "masi"
+          ],
+          "kind": "kin"
+        },
+        {
+          "word": "bua",
+          "variants": [],
+          "kind": "kin"
+        },
+        {
+          "word": "bhaiya",
+          "variants": [
+            "bhaiyya",
+            "bhaia"
+          ],
+          "kind": "kin"
+        },
+        {
+          "word": "yaar",
+          "variants": [
+            "yar",
+            "yaara"
+          ],
+          "kind": "tag"
+        },
+        {
+          "word": "bhai",
+          "variants": [
+            "bhay"
+          ],
+          "kind": "tag"
+        },
+        {
+          "word": "arre",
+          "variants": [
+            "arey",
+            "arrey"
+          ],
+          "kind": "tag"
+        },
+        {
+          "word": "ji",
+          "variants": [
+            "jee"
+          ],
+          "kind": "tag"
+        },
+        {
+          "word": "na",
+          "variants": [
+            "naa"
+          ],
+          "kind": "tag"
+        },
+        {
+          "word": "re",
+          "variants": [],
+          "kind": "tag"
+        },
+        {
+          "word": "bas",
+          "variants": [],
+          "kind": "tag"
+        },
+        {
+          "word": "ne",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "di",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "padi",
+          "variants": [],
+          "kind": "function"
+        },
+        {
+          "word": "padh",
+          "variants": [
+            "parh"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "kitaab",
+          "variants": [
+            "kitab"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "awaaz",
+          "variants": [
+            "awaz",
+            "aawaz"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "neeche",
+          "variants": [
+            "niche"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "upar",
+          "variants": [
+            "oopar"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "bana",
+          "variants": [
+            "banaa"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "dekh",
+          "variants": [],
+          "kind": "common"
+        },
+        {
+          "word": "dekho",
+          "variants": [
+            "dekha"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "bola",
+          "variants": [
+            "bol"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "boli",
+          "variants": [],
+          "kind": "common"
+        },
+        {
+          "word": "hans",
+          "variants": [],
+          "kind": "common"
+        },
+        {
+          "word": "kholi",
+          "variants": [
+            "khola"
+          ],
+          "kind": "common"
+        },
+        {
+          "word": "chali",
+          "variants": [
+            "chala"
+          ],
+          "kind": "common"
+        }
+      ]
+    },
+    "tag_words": {
+      "source": "hand-built v0, calibrate: pending",
+      "entries": [
+        "yaar",
+        "yar",
+        "bhai",
+        "arre",
+        "arey",
+        "na",
+        "re",
+        "ji",
+        "bas",
+        "scene",
+        "full on",
+        "boss"
+      ]
+    },
+    "tatsama": {
+      "source": "hand-built v0, calibrate: pending",
+      "entries": [
+        {
+          "id": "g5hi_0001",
+          "text": "प्रारंभ",
+          "swap": [
+            "शुरू"
+          ]
+        },
+        {
+          "id": "g5hi_0002",
+          "text": "अत्यंत",
+          "swap": [
+            "बहुत"
+          ]
+        },
+        {
+          "id": "g5hi_0003",
+          "text": "उपरांत",
+          "swap": [
+            "बाद"
+          ]
+        },
+        {
+          "id": "g5hi_0004",
+          "text": "आवश्यक",
+          "swap": [
+            "ज़रूरी"
+          ]
+        },
+        {
+          "id": "g5hi_0005",
+          "text": "प्रयास",
+          "swap": [
+            "कोशिश"
+          ]
+        },
+        {
+          "id": "g5hi_0006",
+          "text": "सहायता",
+          "swap": [
+            "मदद"
+          ]
+        },
+        {
+          "id": "g5hi_0007",
+          "text": "प्रतीक्षा",
+          "swap": [
+            "इंतज़ार"
+          ]
+        },
+        {
+          "id": "g5hi_0008",
+          "text": "भोजन",
+          "swap": [
+            "खाना"
+          ]
+        },
+        {
+          "id": "g5hi_0009",
+          "text": "वार्तालाप",
+          "swap": [
+            "बातचीत"
+          ]
+        },
+        {
+          "id": "g5hi_0010",
+          "text": "किंतु",
+          "swap": [
+            "लेकिन"
+          ]
+        },
+        {
+          "id": "g5hi_0011",
+          "text": "परंतु",
+          "swap": [
+            "लेकिन"
+          ]
+        },
+        {
+          "id": "g5hi_0012",
+          "text": "शीघ्र",
+          "swap": [
+            "जल्दी"
+          ]
+        },
+        {
+          "id": "g5hi_0013",
+          "text": "prarambh",
+          "swap": [
+            "shuru"
+          ]
+        },
+        {
+          "id": "g5hi_0014",
+          "text": "atyant",
+          "swap": [
+            "bahut"
+          ]
+        },
+        {
+          "id": "g5hi_0015",
+          "text": "avashyak",
+          "swap": [
+            "zaroori"
+          ]
+        },
+        {
+          "id": "g5hi_0016",
+          "text": "prayas",
+          "swap": [
+            "koshish"
+          ]
+        },
+        {
+          "id": "g5hi_0017",
+          "text": "sahayata",
+          "swap": [
+            "madad"
+          ]
+        },
+        {
+          "id": "g5hi_0018",
+          "text": "pratiksha",
+          "swap": [
+            "intezaar"
+          ]
+        },
+        {
+          "id": "g5hi_0019",
+          "text": "bhojan",
+          "swap": [
+            "khana"
+          ]
+        },
+        {
+          "id": "g5hi_0020",
+          "text": "kintu",
+          "swap": [
+            "lekin"
+          ]
+        },
+        {
+          "id": "g5hi_0021",
+          "text": "parantu",
+          "swap": [
+            "lekin"
+          ]
+        },
+        {
+          "id": "g5hi_0022",
+          "text": "shighra",
+          "swap": [
+            "jaldi"
+          ]
+        }
+      ]
+    },
+    "english_homographs": {
+      "source": "hand-built v0, calibrate: pending",
+      "entries": [
+        "niche",
+        "re",
+        "bas",
+        "hum",
+        "ki",
+        "na",
+        "naa",
+        "hu",
+        "ye",
+        "han",
+        "ma",
+        "di",
+        "dada",
+        "nana",
+        "kal",
+        "chai",
+        "hans",
+        "bola",
+        "boli",
+        "bana",
+        "tu",
+        "ap",
+        "sab",
+        "raha",
+        "mai",
+        "pani",
+        "bus",
+        "jee",
+        "ji",
+        "diya",
+        "chal",
+        "dekh"
+      ]
+    }
+  }
+}

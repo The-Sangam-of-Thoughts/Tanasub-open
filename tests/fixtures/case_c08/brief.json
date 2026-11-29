@@ -1,0 +1,18 @@
+{
+  "id": "brf_eval_c08", "version": 1, "confirmed": true, "project_id": "prj_eval_c08",
+  "form": "short story", "length": {"target_words": 500, "unit": "words"}, "venue": "anthology of retellings",
+  "genre": {"primary": "P11/1.1", "blend": [], "keep": [], "break_on_purpose": []},
+  "genre_answers": [],
+  "effect": {"rasa": "karuna", "supporting": ["shanta"], "reader_feels": "the long patience of the one who stayed"},
+  "purpose": {"think_or_do": "see the exile from the palace that was left behind", "success_test": "a reader who knows the epic learns something new about Urmila"},
+  "audience": {"age_band": "18-60", "background": "Indian readers who know the Ramayana", "region": "pan-India", "language": "en", "formality": "high", "awareness": "unaware", "script": "latin", "code_mix": "none"},
+  "context": {"facts": ["Anchor telling: Valmiki's Ramayana", "Departure chosen on purpose: the story is told from Urmila's side", "Lakshmana leaves with Rama and Sita for fourteen years"], "must_include": ["the lamp"], "uploads": [], "telling_note": {"kind": "user", "ref": "Valmiki Ramayana, Ayodhya Kanda, as the anchor", "date": "2026-11-28"}},
+  "pov": "third limited (Urmila)", "tense": "past",
+  "voice_samples": {"love": [], "hate": []},
+  "explain_level": "lean", "ending": "open",
+  "symbols": {"mode": "layered", "intended": [{"symbol": "the lamp Urmila keeps lit", "meaning": "patient waiting; a vigil, not mourning"}]},
+  "pace": "slow",
+  "user_boundaries": [],
+  "permissions": {"invent_personal_detail": false, "parts_allowed": []},
+  "answered_by_user": []
+}

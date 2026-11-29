@@ -1,0 +1,60 @@
+{
+  "records": [
+    {
+      "key": "P01/1.1#M1",
+      "kind": "must",
+      "text": "a consistent point of view",
+      "tier": "mode",
+      "applies_to": [
+        "P01/1.1"
+      ],
+      "scope": "piece",
+      "when": "any",
+      "owner_gate": "G6",
+      "guidestone": 12,
+      "legal": false
+    },
+    {
+      "key": "P01/1.1#C1",
+      "kind": "cliche",
+      "text": "epiphany close",
+      "tier": "mode",
+      "applies_to": [
+        "P01/1.1"
+      ],
+      "scope": "piece",
+      "when": "any",
+      "owner_gate": "G6",
+      "guidestone": 12,
+      "legal": false
+    },
+    {
+      "key": "P01/1.1#C2",
+      "kind": "cliche",
+      "text": "a wise elder explains the meaning",
+      "tier": "mode",
+      "applies_to": [
+        "P01/1.1"
+      ],
+      "scope": "piece",
+      "when": "any",
+      "owner_gate": "G6",
+      "guidestone": 12,
+      "legal": false
+    },
+    {
+      "key": "P02/1.2#C3",
+      "kind": "cliche",
+      "text": "secret passage beyond one",
+      "tier": "mode",
+      "applies_to": [
+        "P02/1.2"
+      ],
+      "scope": "piece",
+      "when": "any",
+      "owner_gate": "G6",
+      "guidestone": 12,
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "run_id": "run_test",
+  "gate": "G5",
+  "draft": {
+    "id": "dialogue_fit",
+    "text": "\"The hearing will commence at ten,\" said Mehra. Kabir nodded and sat down near the window.",
+    "version": 1
+  },
+  "brief": {
+    "form": "short story",
+    "audience": {
+      "age_band": "18 to 25",
+      "region": "Lucknow, India",
+      "language": "en",
+      "formality": "low",
+      "awareness": "unaware"
+    }
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "nod_1",
+        "kind": "character",
+        "label": "Mehra",
+        "attrs": {
+          "role": "judge"
+        }
+      },
+      {
+        "id": "nod_2",
+        "kind": "character",
+        "label": "Kabir",
+        "attrs": {
+          "role": "student"
+        }
+      }
+    ],
+    "edges": []
+  }
+}

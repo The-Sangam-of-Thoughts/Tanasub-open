@@ -1,0 +1,9 @@
+{
+  "readers": [
+    {"id": "R1", "frame": "none", "model": "host", "answers": [{"item": "kite", "meaning": "nothing", "quotes": [], "confidence": 0.9}]},
+    {"id": "R2", "frame": "none", "model": "host", "answers": [{"item": "kite", "meaning": "nothing", "quotes": [], "confidence": 0.9}]},
+    {"id": "R3", "frame": "none", "model": "host", "answers": [{"item": "kite", "meaning": "a toy", "quotes": ["The wind took the kite on the third try."], "confidence": 0.4}]}
+  ],
+  "clusters": {"kite": {"clusters": [{"id": 1, "reader_ids": ["R3"], "summary": "a toy", "family": "play"}], "none_ids": ["R1", "R2"],
+                        "intent_match": {"cluster_id": null, "relation": "no_intent"}, "record_match": {"cluster_id": null, "relation": "no_record"}}}
+}

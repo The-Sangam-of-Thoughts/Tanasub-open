@@ -1,0 +1,13 @@
+{
+  "run_id": "run_g4_jump",
+  "gate": "G4",
+  "draft": {"id": "drf_jump", "version": 1,
+    "text": "Ravi pulled the shutter down over the shop at nine and counted the day's notes twice. He walked to the bus stop under the broken lamp.\n\n***\n\nRavi stood at the departure gate with a one-way ticket to Muscat folded in his fist. He did not call his mother."},
+  "brief": {
+    "form": "story", "explain_level": "balanced",
+    "genre": {"primary": "P01/1.1"},
+    "audience": {"age_band": "adult", "background": "general", "language": "en", "formality": "mid", "awareness": "unaware"},
+    "answered_by_user": []
+  },
+  "angle": {"open_questions": [{"question": "Who sent Ravi the letter?", "payoff_at": "end"}]}
+}

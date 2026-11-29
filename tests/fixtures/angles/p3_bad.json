@@ -1,0 +1,60 @@
+{
+  "step": "P3",
+  "angles": [
+    {
+      "id": "a1",
+      "line": "This year the grandson makes the ladoos, badly, and Dadi lets him.",
+      "operator": "invert",
+      "working": "Assumption flipped: the elder always feeds the young at Diwali.",
+      "level": "scene",
+      "controlling_image": "a cracked ladoo on a steel plate",
+      "p_typical": 0.2,
+      "from_seed": false,
+      "sample": "Arjun ne besan zyada bhoon diya. Dadi ne kuch nahi kaha, bas plate aage kar di."
+    },
+    {
+      "id": "a2",
+      "line": "The colony watchman narrates the night he guards but never joins.",
+      "operator": "invert",
+      "working": "Who: the watchman; only he knows which windows stay lit past midnight.",
+      "level": "whole",
+      "controlling_image": "a torch beam on locked gates",
+      "p_typical": 0.15,
+      "from_seed": false,
+      "sample": "Gate number do pe main baitha tha jab saari building ki batti ek saath gayi."
+    },
+    {
+      "id": "a3",
+      "line": "The household budget for the festival reads like cricket commentary.",
+      "operator": "bisociation",
+      "working": "",
+      "level": "sentence",
+      "controlling_image": "a ruled notebook with rupee scores",
+      "p_typical": 0.1,
+      "from_seed": false,
+      "sample": "Mithai pe chaar sau, aur yeh gaya boundary ke paar, Mummy ne likha."
+    },
+    {
+      "id": "a4",
+      "line": "A moth that has never seen fire meets its first lamp.",
+      "operator": "defamiliarise",
+      "working": "Thing: the clay lamp; strange eye: a moth on its first night out.",
+      "level": "whole",
+      "controlling_image": "one diya on a balcony ledge during a power cut",
+      "p_typical": 0.05,
+      "from_seed": false,
+      "sample": "Andhere mein ek hi roshni thi, aur woh kaanp rahi thi, jaise saans le rahi ho."
+    },
+    {
+      "id": "a5",
+      "line": "A dead pet watches the rangoli being drawn.",
+      "operator": "blend",
+      "working": "Inputs: rangoli dots and a metro map; new: a route home drawn on the floor.",
+      "level": "scene",
+      "controlling_image": "chalk dots joined into station names",
+      "p_typical": 0.12,
+      "from_seed": false,
+      "sample": "Har bindu ek station tha. Neha ne laal rang se apna ghar wala stop bana diya."
+    }
+  ]
+}

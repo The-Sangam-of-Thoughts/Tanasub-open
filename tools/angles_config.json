@@ -1,0 +1,45 @@
+{
+  "calibrate": "pending",
+  "_note": "Starting values, not tuned. Calibration is pending.",
+  "version": "angles-0.1.0",
+  "fit_values": {
+    "pass": 1.0,
+    "partial": 0.5,
+    "fail": 0.0
+  },
+  "fit_weights": {
+    "rasa": 1,
+    "purpose": 1,
+    "audience": 1,
+    "genre_keep": 1,
+    "breaks_only_on_purpose": 1,
+    "ending_and_pace": 1,
+    "form_and_length": 1
+  },
+  "fit_floor": 0.5,
+  "new_cap_overlap": 0.4,
+  "new_cap": 0.3,
+  "p3_obvious_overlap_max": 0.6,
+  "p3_pair_overlap_max": 0.6,
+  "min_working_words": 3,
+  "track_b_sample_max_words": 250,
+  "show": {
+    "A": 5,
+    "B": 3,
+    "C": 3
+  },
+  "bands": {
+    "high": 0.67,
+    "medium": 0.34
+  },
+  "rising_turn_from": 0.667,
+  "four_part_turn": [
+    0.5,
+    0.75
+  ],
+  "beat_words_tolerance": 0.1,
+  "words_per_beat": [
+    150,
+    300
+  ]
+}

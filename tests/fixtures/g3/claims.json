@@ -1,0 +1,21 @@
+{
+  "chunk": 1,
+  "entities": [
+    {"ref": "e1", "kind": "character", "name_as_written": "Asha", "resolves_to": "nod_asha",
+     "possible_same_as": [], "quote": "Asha pushed the gate open"},
+    {"ref": "e2", "kind": "character", "name_as_written": "Ravi", "resolves_to": null,
+     "possible_same_as": [], "quote": "Ravi died that winter"}
+  ],
+  "events": [
+    {"ref": "v1", "summary": "Ravi dies", "participants": ["e2"], "frame": "present", "tags": ["death"],
+     "changes": [{"subject": "e2", "slot": "alive", "to": "false"}], "quote": "Ravi died that winter"},
+    {"ref": "v2", "summary": "Ravi speaks from the stairs", "participants": ["e2"], "frame": "present",
+     "tags": ["speech"], "changes": [], "quote": "\"Leave the door open,\" said Ravi"}
+  ],
+  "facts": [
+    {"ref": "f1", "subject": "e1", "slot": "eye_colour", "value": "green", "stance": "narrated",
+     "by": null, "frame": "present", "quote": "her green eyes"}
+  ],
+  "knowledge": [], "rules": [], "rule_uses": [],
+  "questions_planted": [], "questions_paid": [], "claims": []
+}

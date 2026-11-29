@@ -1,0 +1,13 @@
+{
+  "readers": [
+    {"id": "R1", "frame": "none", "model": "host", "answers": [{"item": "lamp", "meaning": "mourning; she treats him as already dead", "quotes": ["its smoke rose grey as a pyre"], "confidence": 0.8}]},
+    {"id": "R2", "frame": "background", "model": "host", "answers": [{"item": "lamp", "meaning": "a funeral lamp for a lost husband", "quotes": ["She lit the lamp the way one lights a lamp for the dead"], "confidence": 0.7}]},
+    {"id": "R3", "frame": "background", "model": "host", "answers": [{"item": "lamp", "meaning": "grief, as for a death", "quotes": ["the way one lights a lamp for the dead"], "confidence": 0.7}]},
+    {"id": "R4", "frame": "none", "model": "host", "answers": [{"item": "lamp", "meaning": "her patient watch until he returns", "quotes": ["She trimmed the wick every dusk."], "confidence": 0.6}]}
+  ],
+  "clusters": {
+    "the lamp Urmila keeps lit": {"clusters": [{"id": 1, "reader_ids": ["R1", "R2", "R3"], "summary": "mourning, as for the dead", "family": "death"},
+                                              {"id": 2, "reader_ids": ["R4"], "summary": "a patient vigil", "family": "waiting"}],
+             "none_ids": [], "intent_match": {"cluster_id": 1, "relation": "different"}, "record_match": {"cluster_id": null, "relation": "no_record"}}
+  }
+}
