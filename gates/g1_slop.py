@@ -119,8 +119,33 @@ def det_neg_parallel(norm: str, ctx: dict) -> list[tuple[int, int]]:
 def det_rule_of_three(norm: str, ctx: dict) -> list[tuple[int, int]]:
     k = CONFIG["rule_of_three_max_item_words"] - 1
     item = rf"\w+(?:[ \t]+\w+){{0,{k}}}"
-    rx = re.compile(rf"\b\w+,[ \t]+{item},?[ \t]+and[ \t]+\w+\b", re.I)
-    return [m.span() for m in rx.finditer(norm)]
+    rx = re.compile(rf"\b(\w+),[ \t]+({item}),?[ \t]+and[ \t]+(\w+)\b", re.I)
+    cfg = CONFIG.get("rule_of_three") or {}
+    suffixes = tuple(cfg.get("abstract_suffixes") or ())
+    slop_words = set(cfg.get("abstract_words") or ()) | set(cfg.get("promo_modifiers") or ())
+    concrete_exempt = set(cfg.get("concrete_exempt_words") or ())
+    brief_terms = ctx.get("brief_terms") or ()
+
+    def _is_slop_word(w: str) -> bool:
+        base = w[:-1] if w.endswith("s") and len(w) > 3 else w
+        if w in concrete_exempt or base in concrete_exempt:
+            return False
+        if w in slop_words or base in slop_words:
+            return True
+        return (len(w) > 4 and w.endswith(suffixes)) or (len(base) > 4 and base.endswith(suffixes))
+
+    out = []
+    for m in rx.finditer(norm):
+        x, y, z = m.group(1), m.group(2), m.group(3)
+        if x[0].isupper() and y[0].isupper() and z[0].isupper():
+            continue
+        if brief_terms:
+            parts_low = (m.group(0).lower(), x.lower(), y.lower(), z.lower())
+            if any(re.search(rf"(?<!\w){re.escape(p)}(?!\w)", bt) for p in parts_low for bt in brief_terms):
+                continue
+        if any(_is_slop_word(w) for part in (x, y, z) for w in _WORD.findall(part.lower())):
+            out.append(m.span())
+    return out
 
 
 DETECTORS = {"closer_last_paragraph": det_closer, "orientation_opener": det_orientation,
@@ -201,11 +226,11 @@ def _opening_end(text: str, segs: list[dict], paras: list) -> int:
     return len(text)
 
 
-def scan(text: str, segs: list[dict], pats: list[dict], protected=(), user_terms="") -> tuple[list, list]:
+def scan(text: str, segs: list[dict], pats: list[dict], protected=(), user_terms="", brief_terms=()) -> tuple[list, list]:
     """Returns (flag owners after the S5 merge, every hit). Rates count every hit, so a
     family that loses a span to a cousin still counts toward its rate."""
     norm = text.translate(_QUOTES)
-    ctx = {"paras": paragraphs(text), "sents": sentences(text), "segs": segs}
+    ctx = {"paras": paragraphs(text), "sents": sentences(text), "segs": segs, "brief_terms": brief_terms}
     paras = ctx["paras"] or [(0, len(text))]
     opening_end = _opening_end(text, segs, paras)
     hits = []
@@ -291,8 +316,10 @@ def run(gi: dict, patterns: list[dict] | None = None, host_checks: list[dict] | 
     protected += [m.span() for m in re.finditer(r"^>.*$", text, re.M)]
     labels = [n.get("label", "") for n in (gi.get("graph") or {}).get("nodes", []) if n.get("kind") in ("character", "place")]
     user_terms = "\n".join(list(ctx_b.get("facts") or []) + must + labels).lower()
+    claims = [c.get("claim", "") if isinstance(c, dict) else str(c) for c in (brief.get("claims_allowed") or []) if c]
+    brief_terms = tuple(t.lower() for t in (must + [c for c in claims if c]))
 
-    hits, all_hits = scan(text, segs, upats + skill_pats, protected, user_terms)
+    hits, all_hits = scan(text, segs, upats + skill_pats, protected, user_terms, brief_terms)
     words = _WORD.findall(text)
     word_starts = [m.start() for m in _WORD.finditer(text)]
     n_words = max(len(words), 1)

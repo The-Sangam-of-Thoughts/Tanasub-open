@@ -2,6 +2,25 @@
 
 All notable changes to Tanasub are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions use [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] - 2026-11-30
+
+Layered workflow, content-aware slop detection, and calibrated ending guidance.
+
+### Changed
+
+- **Layered execution flow (`SKILL.md`, `prompts/context.md`, `prompts/revision.md`):**
+  - Separated **Layer 0** (brief confirmation, angle ranking, contract & beats), **Layer 1** (pure creative drafting with minimal context: brief, contract, top 3 strictest dials, and guidestones — zero gate clutter), and **Layer 2+** (sequential single-gate rewrite passes: Pass A `G1 + G5`, Pass B `G3 + G4`, Pass C `G2 + G6`).
+- **Content-aware G1 slop detection (`gates/g1_slop.py`, `gates/g1_config.json`, `tests/test_g1_slop.py`):**
+  - Improved `rule_of_three` detection to filter content-bearing enumerations, dialogue cadence, and technical lists, reducing false-positive flags while preserving rhetorical AI-slop detection.
+- **Calibrated ending & climax guidance (`prompts/guidestones.md`, `prompts/angles.md`):**
+  - Added distinct ending examples pairing punchy climactic beats for thriller/comedy/ad tracks with quiet perceptual resonance for memoir/literary pieces.
+- **Documentation & RTK (`README.md`):**
+  - Documented optional host-side `rtk` CLI stdout compression, unified MVP gate profile limit, and 12-case paired blind benchmark highlights (`8/12` wins, `100%` length adherence).
+
+### Tests
+
+- Test suite expanded to **212** passing standard-library `unittest` tests.
+
 ## [0.1.0] - 2026-11-29
 
 First public release.

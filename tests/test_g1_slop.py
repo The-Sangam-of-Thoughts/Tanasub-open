@@ -243,6 +243,50 @@ class TestG1(unittest.TestCase):
         self.assert_contract(out, gi["draft"]["text"])
         self.assertEqual(families(out), {"pat_heart", "pat_end"})
 
+    def test_rule_of_three_exempts_concrete_and_brief_lists(self):
+        clean = (FIX / "clean.md").read_text(encoding="utf-8")
+        concrete = "\n\n".join([clean] * 3 + [
+            "The pot held lentils, vegetables, and coconut.",
+            "She served Sambar, Rasam, and Aviyal for lunch.",
+            "The stall stocked lentils, vegetables, and coconut every morning.",
+            "On Sundays they ordered Sambar, Rasam, and Aviyal.",
+        ])
+        out = g1_slop.run(gi_for(concrete, baseline={"name": "test", "rates": {"rule_of_three": 1.0}}), patterns=[])
+        self.assert_contract(out, concrete)
+        self.assertNotIn("rule_of_three", families(out))
+        self.assertNotIn("rule_of_three", out["metrics"]["by_family"])
+
+        # items present in brief.context.must_include or brief.claims_allowed are also exempted
+        abstract_text = "\n\n".join([clean] * 3 + [
+            "She spoke with clarity, grace, and resilience.",
+            "He led with clarity, grace, and resilience.",
+        ])
+        out_must = g1_slop.run(
+            gi_for(abstract_text, brief={"context": {"must_include": ["resilience"]}},
+                   baseline={"name": "test", "rates": {"rule_of_three": 1.0}}),
+            patterns=[],
+        )
+        self.assertNotIn("rule_of_three", families(out_must))
+
+        out_claims = g1_slop.run(
+            gi_for(abstract_text, brief={"claims_allowed": [{"claim": "builds resilience daily", "proof": "r1"}]},
+                   baseline={"name": "test", "rates": {"rule_of_three": 1.0}}),
+            patterns=[],
+        )
+        self.assertNotIn("rule_of_three", families(out_claims))
+
+    def test_rule_of_three_flags_abstract_and_promo_tricolons(self):
+        clean = (FIX / "clean.md").read_text(encoding="utf-8")
+        slop = "\n\n".join([clean] * 3 + [
+            "She spoke with clarity, grace, and resilience.",
+            "The market was vibrant, bustling, and timeless.",
+        ])
+        out = g1_slop.run(gi_for(slop, baseline={"name": "test", "rates": {"rule_of_three": 1.0}}), patterns=[])
+        self.assert_contract(out, slop)
+        self.assertIn("rule_of_three", families(out))
+        self.assertEqual(out["metrics"]["by_family"]["rule_of_three"]["count"], 2)
+        self.assertTrue(out["metrics"]["by_family"]["rule_of_three"]["exceeded"])
+
     def test_cli(self):
         r = subprocess.run([sys.executable, str(ROOT / "gates" / "g1_slop.py"), str(FIX / "planted_slop.md")],
                            capture_output=True, text=True, encoding="utf-8", cwd=ROOT)

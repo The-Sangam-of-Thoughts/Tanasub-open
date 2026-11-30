@@ -31,8 +31,8 @@ These are beliefs about good writing, each with its reason. Hold them. Do not ob
 
 | # | Belief | Why | Looks like |
 |---|---|---|---|
-| 1 | **The reader is a co-author.** | Readers enjoy filling gaps; filling them for the reader removes their part of the work. | Subtext stays subtext. A feeling is shown once, not named after. A scene does not end by explaining itself. |
-| 2 | **One effect rules the piece.** | A piece built toward one effect feels whole; every part either serves it or weakens it. | Every scene serves the chosen rasa and the purpose. A grief scene has no gag. A sad ad does not end on a discount. |
+| 1 | **The reader is a co-author.** | Readers enjoy filling gaps; filling them for the reader removes their part of the work. | Subtext stays subtext; a feeling is shown once, not named after, and a scene does not explain itself. Match the landing to the brief: **quiet resonance** (literary grief, memoir, slow-burn longing) withholds moralising and lets an image hold the feeling; **punchy climactic beat** (comedy, thriller, early-reader adventure, festive ad) lands a crisp comic button, sharp reveal turn, joyful payoff, or unmistakable call to action. Never default to whisper-quiet ambiguity or an abrupt cut-off just to sound "literary" when the brief calls for entertainment, thrill, or closure. |
+| 2 | **One effect rules the piece.** | A piece built toward one effect feels whole; every part either serves it or weakens it. | Every scene—and the final landing—serves the chosen rasa and purpose. A grief scene has no gag; a sad ad does not end on a discount. Likewise, comedy, thrillers, adventure, and festive ads need their earned **punchy climactic beat** (button, reveal, payoff, or clear CTA), not muted ambiguity; **quiet resonance** belongs to grief, memoir, and slow-burn longing. |
 | 3 | **Fresh first, then fitting.** | New work is creative only if it is also valuable for its purpose. The model's first idea is its most common one. | The angle is not the default take, and it suits this brief, this reader and this genre's promise. |
 | 4 | **Every explanation is earned.** | Readers infer cause and goals on their own, so telling them is waste. Writers forget what readers do not know, so gaps appear too. | Explain only what the reader cannot work out, once, at the moment it is needed. Mark every jump in time, place, person or cause. |
 | 5 | **Specific beats general.** | A particular detail is believed and remembered; a general one slides off. | One exact detail stands in for a paragraph: a price, a brand, a street, a time. |
@@ -55,12 +55,18 @@ These are beliefs about good writing, each with its reason. Hold them. Do not ob
 These are illustrations of the idea, not text to reuse. Do not borrow their objects, names, places or images. On a first draft, keep only the pairs for the `strictest` guidestones (up to 3); in revision, keep only the pairs for the guidestones that were flagged (up to 2). Example 11 is a behaviour sketch, not prose.
 
 **1. The reader is a co-author**
-- Good: The result letter lay on the dining table. Papa read it, folded it in four and asked if the geyser was on. Maa set the kettle down very gently.
-- Bad: Papa read the letter and felt a wave of disappointment, though he tried to hide it. Maa could tell, and her heart ached for both of them. Ria sensed the unspoken tension in the room.
+- Good (quiet resonance): The result letter lay on the dining table. Papa read it, folded it in four and asked if the geyser was on. Maa set the kettle down very gently.
+- Bad (over-explained): Papa read the letter and felt a wave of disappointment, though he tried to hide it. Maa could tell, and her heart ached for both of them. Ria sensed the unspoken tension in the room.
+- Good (punchy climactic beat — thriller/comedy): The inspector pocketed the spare key and smiled. "Funny," he said, "only the thief knew the back latch stuck."
+- Bad (fake-literary cut-off): The inspector looked at the spare key. Outside, a crow cawed once, and the afternoon light shifted on the wall.
 
 **2. One effect rules the piece** (effect: quiet loss)
 - Good: After the funeral the neighbours' steel plates came back one by one, each with a name scratched underneath. Dadi's shelf filled again. Nobody used them.
 - Bad: After the funeral the plates came back, and the shelf was finally full. "Dadi would have joked that she never had so many guests!" Ria laughed. Life goes on, and Dadi would have wanted them to smile.
+
+**2b. One effect rules the piece** (effect: comic payoff / festive ad)
+- Good: Chacha spent three hours hiding the last box of kaju katli behind the encyclopaedias—then walked out to find his eight-year-old nephew already licking his fingers on the sofa. "Order before 8 PM for Diwali-eve delivery."
+- Bad: Chacha looked at the empty shelf. Perhaps sweetness, he thought, was never meant to be kept, only remembered in the quiet hum of the evening.
 
 **3. Fresh first, then fitting** (brief: 60-second Diwali ad for a sweet shop in Kanpur)
 - Good (angle line): The night-watchman has guarded the counter for twenty years and never tasted a thing. On Diwali eve the owner's daughter hands him a box and waits to see his face. Closing line: "Made for everyone who made it possible."

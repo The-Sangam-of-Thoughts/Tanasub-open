@@ -1,6 +1,6 @@
 # Revision loop and iteration flow
 
-You (the host) do the M steps; scripts check. Paste `prompts/guidestones.md` first.
+You (the host) do the M steps; scripts check. Load only the current layer/pass context (`prompts/context.md` §3).
 
 ## 1. Iteration flow: angle → opening → draft
 
@@ -18,9 +18,15 @@ Fork rules:
 - The user may pick, mix, ask for more or go back. "You decide" counts only if typed; the card then says "chosen by the model at your request".
 - Forks 1 and 2 run only G1 and G5; all gates run on the full draft.
 
-## 2. The automatic loop (at most 2 loops)
+## 2. Sequential gate passes and the automatic loop (at most 2 loops)
 
-After the gates run on a full draft:
+Never dump all six gates' diagnostics into one prompt. After Layer 1 produces `draft_v1.md`, run gates and rewrite **sequentially** across three focused passes:
+
+- **Pass A (Slop & Register — G1 + G5):** `run.py init` on `draft_v1.md` → `run.py gates` → complete G1 + G5 host steps → target and rewrite only G1/G5 flagged spans → `draft_v2.md`.
+- **Pass B (Continuity & Explanation — G3 + G4):** `run.py init --prior <run_A>` on `draft_v2.md` → `run.py gates` → complete G3 + G4 host steps (G4 blind) → target and rewrite only G3/G4 flagged spans → `draft_v3.md`.
+- **Pass C (Symbolism & Genre/Climax Fit — G2 + G6):** `run.py init --prior <run_B>` on `draft_v3.md` → `run.py gates` → complete G2 + G6 host steps (G2 blind) → target and rewrite only G2/G6 flagged spans → `draft_v4.md` → `run.py finish <run_C> [--lang <lang>]` to print the grade card.
+
+Within each pass (or any follow-up loop, capped at 2 loops total per user-approved draft version):
 
 1. Save each gate's output (`out_G1.json` …) and run `python tools/grade_card.py targets out_G1.json … --origin <draft.origin> --mode <coach|write>` (add `--skill-spans spans.json` for a mixed draft). Targets are flagged spans only: minor or major, an automatic fix action, not superseded, fixed, reverted or on a kept span. `info`, `legal`, `ask_user` and whole-piece flags go to the card, never the loop.
    **No automatic loop on the user's own text or in comedy coach mode; those flags go on the card as coaching notes.** For a mixed draft, only spans the skill wrote are looped.

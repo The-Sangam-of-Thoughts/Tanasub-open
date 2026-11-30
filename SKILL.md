@@ -40,35 +40,52 @@ Read `prompts/angles.md`. Pick the track from `brief.form` (`prompts/revision.md
 - P2, P3: `python tools/angles.py check <step.json> --brief brief.json [--p2 p2.json] [--track A|B|C]`
 - P4: `python tools/angles.py rank --brief brief.json --p2 p2.json --track <T> p3.json p4.json`. Show what it returns. The user picks, mixes or asks for more.
 - P5: `python tools/angles.py contract --brief brief.json p2.json p5.json > contract.json`. Any `brief_update` or `symbols_to_confirm` goes back to the user first.
+### P6 to Layer 0 wrap-up
 - P6 (Tracks B and C): `python tools/angles.py beats --brief brief.json --contract contract.json p6.json`. On Track C, show the beats for approval.
 
 Fix every `error:` line and re-check. On a fork (several short variants or openings), run only G1 and G5 on each: `python gates/g1_slop.py variant.md` and `python gates/g5_word_fit.py variant.md`.
 
-### Draft (guidestones top and bottom)
-Read `prompts/guidestones.md`. Run `python tools/dials.py brief.json`. Lay out the context as it says: **top** the guidestones block, the dial lines and the examples for the `strictest` guidestones; **middle** the brief card, angle contract, checkpoint facts and uploads; **bottom** the guidestones reminder, the strictest dial lines and `<hold>` with `angle.banned_moves`, `angle.rasa` and the task. Write the draft to `draft.md`. In coach mode, the user's text is the draft; do not write one.
+**Layer 0 (Intake & Contract) complete:** confirm `brief.json` + `contract.json` (+ `p6.json` beats for Tracks B/C), save them to `./.tanasub/<project_id>/`, and clear working clutter (quiz scratch and rejected fork notes) before drafting.
 
-### Gates (G1 to G6, via run.py)
-1. `python tools/run.py init --brief brief.json --draft draft.md [--angle contract.json] [--checkpoint checkpoint.json] [--origin model|user|mixed]` prints the run folder.
-2. `python tools/run.py gates <run>` runs the plain-code passes in the order G1, G5, G3, G2, G4, G6 and writes `<run>/todo.json`.
-3. For each step in `todo.json`: read its `prompt` file, read only the files in `read`, and write the answer JSON to `write`. The steps you may see:
+### Layer 1: Pure Draft Generation (`draft_v1.md`)
+Load **only** Layer 1 context — do **not** put gate prompts, gate diagnostics, or all 12 guidestones into the generation window:
+1. Run `python tools/dials.py brief.json` and take only the **top 3 strictest dials** (plus their examples from `prompts/guidestones.md`).
+2. Lay out the context as `prompts/context.md` §3 specifies: **top** the strictest dial lines and short guidestones reminder; **middle** `brief.json`, `contract.json` (+ `p6.json` beats if Track B/C), checkpoint facts and uploads; **bottom** `<hold>` with `angle.banned_moves`, `angle.rasa`, `brief.pov`, `brief.tense`, and the task.
+3. Generate `draft_v1.md` freely in one clean pass. In coach mode, the user's text is `draft_v1.md`; do not write one.
 
-| Gate | Prompt | You write |
-|---|---|---|
-| G1 host checks | `prompts/g1-slop.md` §B | `g1_host_flags.json` (`{"flags": []}` if none) |
-| G5 register | `prompts/g5-word-fit.md` | `g5_verdicts.json` |
-| G3 continuity | `prompts/g3-continuity.md` | `g3_claims.json` |
-| G2 symbols | `prompts/g2-symbolism.md` | `g2_readings.json` |
-| G4 explanation | `prompts/g4-explanation.md` | `g4_readings.json` |
-| G6 genre fit | `prompts/g6-genre-fit.md` | `g6_answers.json` |
+### Layer 2+: Sequential Single-Gate Rewrite Passes (`draft_v2.md` → `draft_v4.md`)
+Never dump all six gates' diagnostics into a single prompt. Run gates and rewrite **sequentially** across three focused passes (read `prompts/revision.md` before Pass A):
 
-   G2 and G4 ask you to read **blind**: do not look at the brief, angle or intent until the prompt says so. You probably wrote the draft, so you are not a fresh reader: if your host lets you start a sub-agent or a fresh context, give each G2 and G4 step to one, with only the files in `read`, and copy back its JSON. Quote the draft word for word; the scripts drop quotes they cannot find.
-4. `python tools/run.py finish <run> [--lang <the user's language>]` re-runs every gate with your answers and prints the grade card and the revision targets. A gate whose host step you skipped shows as plain-code only (G1, G5, G4) or "could not run" (G3, G2, G6). If the card says translate, translate it, keeping quoted spans and the ⚖️ line exact.
+1. **Pass A — Slop & Register (G1 + G5):**
+   - `python tools/run.py init --brief brief.json --draft draft_v1.md [--angle contract.json] [--checkpoint checkpoint.json] [--origin model|user|mixed]`
+   - `python tools/run.py gates <run_A>` → complete only the G1 (`prompts/g1-slop.md` §B → `g1_host_flags.json`) and G5 (`prompts/g5-word-fit.md` → `g5_verdicts.json`) steps in `todo.json`.
+   - Rewrite only the flagged G1/G5 spans → `draft_v2.md`.
+2. **Pass B — Continuity & Explanation (G3 + G4):**
+   - `python tools/run.py init --brief brief.json --draft draft_v2.md --prior <run_A> [--angle contract.json] [--checkpoint checkpoint.json] [--origin ...]`
+   - `python tools/run.py gates <run_B>` → complete only the G3 (`prompts/g3-continuity.md` → `g3_claims.json`) and G4 (`prompts/g4-explanation.md` → `g4_readings.json`) steps in `todo.json`.
+   - Rewrite only the flagged G3/G4 spans → `draft_v3.md`.
+3. **Pass C — Symbolism & Genre/Climax Fit (G2 + G6):**
+   - `python tools/run.py init --brief brief.json --draft draft_v3.md --prior <run_B> [--angle contract.json] [--checkpoint checkpoint.json] [--origin ...]`
+   - `python tools/run.py gates <run_C>` → complete only the G2 (`prompts/g2-symbolism.md` → `g2_readings.json`) and G6 (`prompts/g6-genre-fit.md` → `g6_answers.json`) steps in `todo.json`.
+   - Rewrite only the flagged G2/G6 spans → `draft_v4.md`.
+   - Run `python tools/run.py finish <run_C> [--lang <the user's language>]` to print the grade card and any remaining revision targets.
+
+| Pass | Gate | Prompt | You write |
+|---|---|---|---|
+| A | G1 host checks | `prompts/g1-slop.md` §B | `g1_host_flags.json` (`{"flags": []}` if none) |
+| A | G5 register | `prompts/g5-word-fit.md` | `g5_verdicts.json` |
+| B | G3 continuity | `prompts/g3-continuity.md` | `g3_claims.json` |
+| B | G4 explanation | `prompts/g4-explanation.md` | `g4_readings.json` |
+| C | G2 symbols | `prompts/g2-symbolism.md` | `g2_readings.json` |
+| C | G6 genre fit | `prompts/g6-genre-fit.md` | `g6_answers.json` |
+
+G2 and G4 ask you to read **blind**: do not look at the brief, angle or intent until the prompt says so. You probably wrote the draft, so you are not a fresh reader: if your host lets you start a sub-agent or a fresh context, give each G2 and G4 step to one, with only the files in `read`, and copy back its JSON. Quote the draft word for word; the scripts drop quotes they cannot find. A gate whose host step you skipped shows as plain-code only (G1, G5, G4) or "could not run" (G3, G2, G6). If the card says translate, translate it, keeping quoted spans and the ⚖️ line exact.
 
 ### Grade card and revision (at most 2 automatic loops)
 Read `prompts/revision.md` before the first loop.
 - Targets are flagged spans only (minor or major with an automatic fix). `info`, legal, `ask_user` and whole-piece flags go to the card, never the loop.
 - Rewrite one cluster at a time, changing only what fixes it. Keep facts, POV, tense, voice and length. Apply the memoir guard (§4) to every patch and log it to `revision_log.json`.
-- Each loop is a new run on the patched draft: `run.py init ... --draft draft_v2.md --prior <last run>` (carries G1's flagged families, version + 1), then `gates`, the listed host steps, `finish --loops <n>`. Stop after 2 loops, or sooner by the stop rules in §2.
+- Each loop is a new run on the patched draft: `run.py init ... --draft <next_draft.md> --prior <last run>` (carries G1's flagged families, version + 1), then `gates`, the listed host steps, `finish --loops <n>`. Stop after 2 loops, or sooner by the stop rules in §2.
 - To show what the loop changed, copy the old flags into the last run's `out_G*.json` with `status` `fixed`, `reverted` or `protected_by_user`, then `python tools/run.py finish <run> --loops <n> --card-only`.
 - Show the card. The user may keep any span, ask for a different angle, or edit by hand. Their notes start a new draft version with a fresh 2-loop budget; scene or piece rewrites happen only on their notes, after a change plan they confirm.
 

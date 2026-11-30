@@ -28,9 +28,17 @@ python tools/budget.py [--model-window N] [--source user|host|asked|learned]
 - `ok: false` means the piece is too long for one call: split at scene or chapter breaks and run per part.
 - Count tokens only with `estimate_tokens(text, language)` from `tools/budget.py`.
 
-## 3. Lay out every prompt
+## 3. Lay out every prompt (layer by layer)
 
-Top: guidestones in full, angle contract, brief card. Middle: continuity summary, graph slice, symbol slice, voice samples, genre rules. Bottom: the draft or span under work, then the guidestones' short restatement and the exact task. Keep each part within its budget.
+Never load all 12 guidestones and all 6 gate prompts at once. Keep each layer's window small and focused:
+
+- **Layer 0 (Intake & Contract):** Confirm `brief.json` + `contract.json` (+ `p6.json` beats for Tracks B/C), save them to `./.tanasub/<project_id>/`, and clear working clutter (quiz scratch, rejected fork options) before drafting.
+- **Layer 1 (Pure Draft Generation → `draft_v1.md`):** Load **only** Layer 1 context — `brief.json`, `contract.json`, the **top 3 strictest dials** from `tools/dials.py`, and the core voice/ending target (`angle.rasa`, `angle.banned_moves`, `brief.pov`, `brief.tense`).
+  - Top: strictest dial lines, their examples from `prompts/guidestones.md`, and the short guidestones reminder.
+  - Middle: brief card, angle contract (+ `p6.json` beats if Track B/C), checkpoint facts, voice samples, and uploads.
+  - Bottom: `<hold>` with `angle.banned_moves`, `angle.rasa`, and the drafting task.
+  - **No gate diagnostics or gate prompts** in the generation window.
+- **Layer 2+ (Sequential Single-Gate Passes → `draft_v2.md` → `draft_v4.md`):** Load only the current pass's `todo.json` entries (Pass A: G1+G5; Pass B: G3+G4; Pass C: G2+G6), the files listed in `read`, and the current draft or span under work. Keep each part within its budget.
 
 ## 4. When to write a checkpoint summary
 
@@ -45,3 +53,15 @@ Only when the story so far will not fit: the graph slice cannot hold the open qu
 
 - On "prompt is too long": rerun the tool with a window 25% lower, source `learned`; retry once, then ask the user for the model name.
 - If the checkpoint's model id differs from today's, rerun the tool and say: "Last session used X; this one uses Y."
+
+## 6. Optional RTK stdout compression
+
+If the host has **RTK** (`rtk-ai/rtk`) installed, you may prefix CLI calls with `rtk` for host-level stdout compression between layers:
+
+```
+rtk python tools/run.py gates <run>
+rtk python tools/run.py finish <run>
+rtk python -m unittest discover -s tests
+```
+
+Tanasub itself remains zero-dependency standard-library Python; `rtk` is purely an optional host-side proxy and is never required.
