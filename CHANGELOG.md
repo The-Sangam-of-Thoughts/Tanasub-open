@@ -2,6 +2,16 @@
 
 All notable changes to Tanasub are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions use [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- `README.md` restructured: benchmark charts, a gate overview table, a repository layout and a known-limits table.
+
+### Fixed
+
+- `README.md` per-case benchmark scores now match the benchmark results. The 0.2.0 README showed incorrect absolute scores for seven cases; the deltas, win count and headline figures were already correct.
+
 ## [0.2.0] - 2026-11-30
 
 Layered workflow, content-aware slop detection, and calibrated ending guidance.

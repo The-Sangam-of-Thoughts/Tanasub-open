@@ -1,120 +1,190 @@
-# Tanasub (`v0.2.0`)
+<div align="center">
 
-**A writing-craft skill for AI agents — built to turn flat, over-explained LLM prose into sharp, voice-true writing.**
+# Tanasub
 
-![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
-![Zero Dependencies](https://img.shields.io/badge/Dependencies-Stdlib%20Only-2ea44f?style=flat-square)
-![Tests](https://img.shields.io/badge/Tests-212%20Passing-2ea44f?style=flat-square)
-![Benchmark](https://img.shields.io/badge/Blind%20Benchmark-8%2F12%20Wins%20(66.7%25)-6f42c1?style=flat-square)
-![Length Control](https://img.shields.io/badge/Length%20Adherence-100%25%20(vs%2058.3%25)-0969da?style=flat-square)
+**A writing-craft skill for AI agents.**
+Turns flat, over-explained model prose into focused, voice-true writing.
 
-Tanasub does not check grammar. It helps a writer or AI agent find a **fresh, brief-fitting angle**, draft **one scene at a time toward one emotional effect** without gate clutter, and then refine the piece through **sequential, single-gate craft passes** (`G1`–`G6`) with an explainable grade card.
+![Version](https://img.shields.io/badge/version-0.2.0-1f2328?style=flat-square)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-2ea44f?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-212%20passing-2ea44f?style=flat-square)
+![Benchmark](https://img.shields.io/badge/blind%20benchmark-8%2F12%20wins-6f42c1?style=flat-square)
 
-It is built with Indian readers, Indian languages, and Hinglish in mind, and works across stories, chapters, poems and songs, scripts, ads, social posts, essays, and memoir.
+[Overview](#overview) · [Results](#benchmark-results) · [How it works](#how-it-works) · [Install](#installation) · [Quickstart](#quickstart) · [Limits](#known-limits)
 
----
-
-## Why Use Tanasub?
-
-Unguided LLMs—especially fast, low-reasoning models—typically fail in three predictable ways:
-1. **Runaway bloat:** Narrative fiction overshoots target word counts by 30%–60%, padding scenes with filler.
-2. **Generic framing:** Stories open with cliché orientation beats, op-eds collapse into balanced platitudes, and endings over-explain the moral.
-3. **AI-slop tells:** Repetitive tricolons ("the weight of X, the shadow of Y, the promise of Z"), negative-parallel crutches, and stock closing lines.
-
-**Tanasub fixes this at the workflow level** by separating **pure creative drafting (Layer 1)** from **targeted diagnostic & rewrite passes (Layer 2+)**—so the model writes freely first, then edits with surgical precision.
+</div>
 
 ---
 
-## Benchmark Proof: Where Tanasub Shines
+## Overview
 
-> **Setup:** 12-case paired blind benchmark (`b01`–`b12`) using **Gemini 3.8 Flash (Low, temp 0.7)** for both arms (unguided Baseline vs. Layered Tanasub), scored across **72 blind dual-order judgments** by 3 isolated judge personas with **zero length penalties** (Fleiss' $\kappa = 0.723$, 91.7% position consistency).
+Tanasub is not a grammar checker. It is a craft workflow that an AI agent follows to write or revise a piece the way an editor would:
 
-<table>
-  <tr>
-    <td width="25%" align="center">
-      <h3>🏆 66.7% Win Rate</h3>
-      <b>8 / 12</b> cases won<br/>
-      <sub>+2.33 mean · +2.83 median delta</sub>
-    </td>
-    <td width="25%" align="center">
-      <h3>📐 100% On-Target</h3>
-      <b>1.5%</b> mean length error<br/>
-      <sub>vs. 22.1% error (58.3% pass) baseline</sub>
-    </td>
-    <td width="25%" align="center">
-      <h3>💡 +0.73 Freshness</h3>
-      <b>+1.17</b> median angle gain<br/>
-      <sub>Largest single craft driver (31.5%)</sub>
-    </td>
-    <td width="25%" align="center">
-      <h3>🌊 +0.61 Flow</h3>
-      <b>+1.00</b> median flow gain<br/>
-      <sub>57.8% of total gain from angle + flow</sub>
-    </td>
-  </tr>
-</table>
+1. **Agree the brief** before writing a word.
+2. **Find a fresh angle** that fits the brief, then lock it as a contract.
+3. **Draft freely**, one scene at a time, toward a single intended effect.
+4. **Revise in focused passes**, one pair of checks at a time, with every flag explained.
 
-### Standout Wins by Genre
+It covers short stories, chapters, poems and songs, scripts, advertising copy, social posts, essays and memoir. It is built with Indian readers in mind and handles English, Hindi and Hinglish.
 
-| Domain / Case | Score (Tanasub vs. Baseline) | Delta | Length Control | Why Tanasub Shone |
-|---|---:|:---:|---|---|
-| **🎭 Hinglish Campus Comedy** (`b06`) | **46.67** vs. 40.67 | **+6.00** | `892w` vs. `886w` *(900w)* | Crisp comic timing and a punchy physical payoff without aftermath explanation. |
-| **💌 Second-Chance Romance** (`b02`) | **46.00** vs. 40.67 | **+5.33** | `1,499w` vs. `2,361w` *(1,500w)* | Cut 862 words of baseline padding; every beat served the emotional turn. |
-| **📰 Non-Fiction Op-Ed** (`b10`) | **44.33** vs. 39.00 | **+5.33** | `797w` vs. `819w` *(800w)* | Replaced generic "both sides" AI platitudes with a sharp thesis and clean flow. |
-| **🚀 Young Readers** (`b11`) | **45.67** vs. 40.33 | **+5.33** | `650w` vs. `642w` *(650w)* | Age-calibrated voice and an imaginative, non-preachy ending beat. |
-| **🔍 Cozy Mystery** (`b01`) | **44.00** vs. 39.33 | **+4.67** | `1,179w` vs. `1,911w` *(1,200w)* | Prevented a +59% baseline word-count runaway while tightening clue turns. |
-| **🚂 Literary Memoir** (`b07`) | **42.00** vs. 39.00 | **+3.00** | `1,209w` vs. `1,219w` *(1,200w)* | Quiet perceptual resonance without over-explaining grief. |
-| **📖 Chapter Continuation** (`b12`) | **41.33** vs. 38.67 | **+2.67** | `1,294w` vs. `1,996w` *(1,300w)* | Checkpoint memory kept plot threads tight across a +54% baseline bloat gap. |
-| **🏹 Myth Retelling** (`b04`) | **42.67** vs. 40.33 | **+2.33** | `996w` vs. `1,044w` *(1,000w)* | Fresh maternal POV angle instead of standard textbook retelling. |
+| Property | Detail |
+|---|---|
+| Runtime | Python 3.10+, standard library only |
+| Model calls | None. Every judgement step is performed by the host agent |
+| Network access | None |
+| Genres covered | 15 genre families with compiled norms, checklists and word lists |
+| State | Per-project checkpoints in `./.tanasub/<project_id>/` |
 
-<details>
-<summary><b>📊 Dimension Breakdown & Honest Limits (Where It's Still Improving)</b></summary>
+---
 
-| Craft Dimension | Mean Delta | Median Delta |
+## The Problem
+
+Unguided language models, especially fast low-reasoning ones, fail in three predictable ways.
+
+| Failure | What it looks like |
+|---|---|
+| **Length runaway** | Narrative drafts overshoot the target by 30 to 60 percent, padded with filler scenes |
+| **Generic framing** | Orientation openers, "both sides" op-eds, endings that spell out the moral |
+| **Stock patterns** | Rhetorical triplets, "not X, but Y" constructions, interchangeable closing lines |
+
+Tanasub addresses these at the workflow level. It separates **drafting** (Layer 1, minimal context) from **diagnosis and revision** (Layer 2, sequential gate passes), so the model writes naturally first and edits with precision afterwards.
+
+---
+
+## Benchmark Results
+
+A paired blind benchmark of 12 cases compared an unguided baseline against the same model using Tanasub.
+
+| Setting | Value |
+|---|---|
+| Model (both arms) | Gemini 3.8 Flash, low reasoning, temperature 0.7 |
+| Cases | 12 (`b01` to `b12`), one per genre or form |
+| Judging | 3 isolated judge personas, both presentation orders (AB and BA), 72 judgements |
+| Scoring | Five craft dimensions, 10 points each, total out of 50. Length is not scored |
+| Agreement | Fleiss' kappa 0.723, position consistency 91.7% |
+
+### Headline figures
+
+| Measure | Tanasub | Baseline |
 |---|---:|---:|
-| `angle_freshness` | **+0.73** | **+1.17** |
-| `flow` | **+0.61** | **+1.00** |
-| `voice_tone_hold` | **+0.35** | **+0.50** |
-| `slop_absence` | **+0.33** | **+0.50** |
-| `show_vs_tell` | **+0.30** | **+0.17** |
+| Cases won | **8** | 4 |
+| Mean total score (of 50) | **42.67** | 40.33 |
+| Median total score (of 50) | **44.0** | 39.0 |
+| Drafts within ±15% of target length | **100%** | 58.3% |
+| Mean length error | **1.5%** | 22.1% |
 
-**Where Baseline Still Edges Out (4/12 cases):**
-- **Texture-heavy suspense/speculative (`b03` Spy Thriller `-2.67`, `b09` Cli-Fi `-1.67`):** Tightening passes can over-trim slow-burn sensory atmosphere when lingering dread is part of the genre engine.
-- **Short festive ad copy (`b08` Onam Ad `-1.83`):** Pressing for a "punchy closing beat" in 200-word copy can trigger ad-slogan tropes.
-- **Strict metered verse (`b05` Ghazal `-0.50`):** Late couplets can drift into abstraction under tight *qafiya/radif* constraints.
+### Score difference by case
 
-</details>
+Tanasub score minus baseline score, mean of three judges.
+
+```mermaid
+xychart-beta
+  title "Score delta per case (Tanasub minus baseline, out of 50)"
+  x-axis ["Comedy", "Romance", "Op-ed", "Young readers", "Mystery", "Memoir", "Chapter", "Myth", "Ghazal", "Cli-fi", "Ad copy", "Thriller"]
+  y-axis "Delta" -3 --> 7
+  bar [6.00, 5.33, 5.33, 5.33, 4.67, 3.00, 2.67, 2.33, -0.50, -1.67, -1.83, -2.67]
+```
+
+| Case | Form | Tanasub | Baseline | Delta | Words (Tanasub / baseline / target) |
+|---|---|---:|---:|---:|---|
+| `b06` | Hinglish campus comedy | 45.00 | 39.00 | **+6.00** | 892 / 886 / 900 |
+| `b02` | Second-chance romance | 44.33 | 39.00 | **+5.33** | 1,499 / 2,361 / 1,500 |
+| `b10` | Non-fiction op-ed | 44.33 | 39.00 | **+5.33** | 797 / 819 / 800 |
+| `b11` | Young readers | 44.33 | 39.00 | **+5.33** | 650 / 642 / 650 |
+| `b01` | Cozy mystery | 43.67 | 39.00 | **+4.67** | 1,179 / 1,911 / 1,200 |
+| `b07` | Literary memoir | 41.67 | 38.67 | **+3.00** | 1,209 / 1,219 / 1,200 |
+| `b12` | Chapter continuation | 44.67 | 42.00 | **+2.67** | 1,294 / 1,996 / 1,300 |
+| `b04` | Myth retelling | 45.00 | 42.67 | **+2.33** | 996 / 1,044 / 1,000 |
+| `b05` | Ghazal | 36.50 | 37.00 | -0.50 | 15 / 15 / 14 lines |
+| `b09` | Climate fiction | 43.33 | 45.00 | -1.67 | 1,367 / 1,999 / 1,400 |
+| `b08` | Festive ad copy | 37.17 | 39.00 | -1.83 | 199 / 199 / 200 |
+| `b03` | Spy thriller | 42.00 | 44.67 | -2.67 | 1,237 / 1,602 / 1,200 |
+
+### Where the gain comes from
+
+```mermaid
+xychart-beta
+  title "Mean gain by craft dimension (out of 10)"
+  x-axis ["Angle freshness", "Flow", "Voice and tone", "Slop absence", "Show vs tell"]
+  y-axis "Mean delta" 0 --> 1
+  bar [0.73, 0.61, 0.35, 0.33, 0.30]
+```
+
+| Dimension | Mean delta | Median delta | Share of total gain |
+|---|---:|---:|---:|
+| Angle freshness | +0.73 | +1.17 | 31.5% |
+| Flow | +0.61 | +1.00 | 26.3% |
+| Voice and tone hold | +0.35 | +0.50 | 15.1% |
+| Slop absence | +0.33 | +0.50 | 14.2% |
+| Show vs tell | +0.30 | +0.17 | 12.9% |
+
+### Where the baseline still wins
+
+| Case | Delta | Likely cause |
+|---|---:|---|
+| Spy thriller (`b03`) | -2.67 | Tightening passes trim slow-burn atmosphere that the genre depends on |
+| Festive ad copy (`b08`) | -1.83 | Pushing for a strong closing beat in 200 words invites slogan clichés |
+| Climate fiction (`b09`) | -1.67 | Same as the thriller: lingering sensory dread gets cut |
+| Ghazal (`b05`) | -0.50 | Later couplets drift into abstraction under strict *qafiya* and *radif* |
+
+These results come from one model, one harness and one date. Tanasub's thresholds are not yet calibrated, so treat the figures as an early signal, not a guarantee.
 
 ---
 
-## How the Layered Workflow Works
+## How It Works
 
 ```mermaid
 flowchart LR
-  L0["<b>Layer 0: Contract</b><br/>Brief Quiz → Angle Ranking<br/>→ Contract & Beats"] --> L1["<b>Layer 1: Pure Draft</b><br/>Brief + Angle + Top 3 Dials<br/><i>No gate clutter</i>"]
-  L1 --> PA["<b>Pass A (G1 + G5)</b><br/>Content-aware slop &<br/>word-fit register"]
-  PA --> PB["<b>Pass B (G3 + G4)</b><br/>Continuity claims &<br/>blind explanation check"]
-  PB --> PC["<b>Pass C (G2 + G6)</b><br/>Blind symbolism, genre<br/>fit & ending beat"]
-  PC --> GC["<b>Grade Card & Checkpoint</b><br/>Explainable flags +<br/>.tanasub/ state"]
+  subgraph L0["Layer 0: Contract"]
+    direction TB
+    Q["Brief quiz"] --> A["Angle ranking"] --> C["Contract and beats"]
+  end
+  subgraph L1["Layer 1: Draft"]
+    D["Pure draft<br/>brief + angle + top 3 dials"]
+  end
+  subgraph L2["Layer 2: Revision passes"]
+    direction TB
+    PA["Pass A: G1 + G5<br/>slop and word fit"] --> PB["Pass B: G3 + G4<br/>continuity and explanation"] --> PC["Pass C: G2 + G6<br/>symbolism and genre fit"]
+  end
+  L0 --> L1 --> L2 --> GC["Grade card<br/>and checkpoint"]
 ```
 
-1. **Asks before writing (`brief.py`):** Builds a confirmed brief card (form, genre, audience, language, length, keeps, avoids).
-2. **Finds an angle (`angles.py`):** Generates and ranks candidate angles for freshness and fit, locking a controlling image, intended *rasa* (effect), POV, symbols, and banned moves.
-3. **Drafts pure (`dials.py`, `guidestones.md`):** Loads only Layer 1 context—guidestones at the top and bottom of the prompt, brief, contract, and top 3 strictest dials—so the model writes naturally.
-4. **Checks sequentially (`run.py gates`):** Runs deterministic Python detectors + blind host-agent readings across three focused passes (`G1+G5` $\to$ `G3+G4` $\to$ `G2+G6`) instead of dumping all diagnostics at once.
-5. **Shows a grade card (`grade_card.py`):** Explains every flag (what was seen, why it matters, what to try) and respects the writer's keep/undo choices.
-6. **Remembers the project (`checkpoint.py`):** Saves brief, contract, story graph, and user edits to `./.tanasub/<project_id>/` for seamless multi-session continuation.
+| Step | Tool | What happens |
+|---|---|---|
+| Brief | `tools/brief.py` | Builds and validates a brief card: form, genre, audience, language, length, what to keep and avoid |
+| Angle | `tools/angles.py` | Generates and ranks candidate angles, then locks the controlling image, intended effect (*rasa*), point of view, symbols and banned moves |
+| Draft | `tools/dials.py`, `prompts/guidestones.md` | Loads only the brief, the contract, the three strictest dials and the guidestones, so the model writes without diagnostic clutter |
+| Check | `tools/run.py gates` | Runs plain-code detectors plus blind host readings across three focused passes |
+| Report | `tools/grade_card.py` | Explains every flag: what was seen, why it matters, what to try. Respects the writer's keep and undo choices |
+| Remember | `tools/checkpoint.py` | Saves the brief, contract, story graph and edits so a piece can continue across sessions |
+
+### The six gates
+
+| Gate | Checks for |
+|---|---|
+| **G1** Slop | Stock closing lines, orientation openers, negative parallels, rhetorical triplets |
+| **G2** Symbolism | Whether symbols read as intended, judged by blind readings |
+| **G3** Continuity | Facts, names and threads that contradict earlier text |
+| **G4** Explanation | Lines that explain what the scene has already shown |
+| **G5** Word fit | Register, rare or dated words, Hindi and Hinglish usage |
+| **G6** Genre fit | Genre must-haves, clichés and the ending beat |
+
+The design principle is simple: **scripts do the counting, the host does the reading.** Where judgement is needed, a gate writes a `todo.json` naming the exact prompt, the files to read and the output path to fill.
 
 ---
 
-## Requirements & Install
+## Installation
 
-- **Python 3.10 or newer** (standard library only)
-- **Zero API keys, zero network calls** — every model step is executed by your host agent.
+Requirements: Python 3.10 or newer. No packages, API keys or network access.
 
-Copy this repository into your agent's skills directory:
-- **Claude Code:** `.claude/skills/tanasub/` (project) or `~/.claude/skills/tanasub/` (personal)
-- **Other harnesses:** any readable folder; point the agent to [`SKILL.md`](SKILL.md)
+Copy this repository into your agent's skills directory.
+
+| Host | Location |
+|---|---|
+| Claude Code (project) | `.claude/skills/tanasub/` |
+| Claude Code (personal) | `~/.claude/skills/tanasub/` |
+| Other agent harnesses | Any readable folder. Point the agent at [`SKILL.md`](SKILL.md) |
 
 Run every command from the skill folder.
 
@@ -126,7 +196,7 @@ Ask your agent to write or revise something:
 
 > Use Tanasub to write a 900-word literary short story about a bus conductor in Kochi who finds a letter that is not for him.
 
-The agent reads [`SKILL.md`](SKILL.md) and drives the CLI tools:
+The agent reads [`SKILL.md`](SKILL.md) and drives the command-line tools:
 
 ```bash
 python tools/run.py subgenres P02          # list subgenres for a genre
@@ -134,60 +204,60 @@ python tools/brief.py new                  # start a brief card
 python tools/brief.py validate brief.json  # validate before showing it
 python tools/angles.py rank --brief brief.json --p2 p2.json --track B p3.json p4.json
 python tools/run.py init --brief brief.json --draft draft_v1.md --angle contract.json
-python tools/run.py gates <run>            # plain-code passes + host todo list
+python tools/run.py gates <run>            # plain-code passes and the host to-do list
 python tools/run.py finish <run>           # grade card and revision targets
 python tools/checkpoint.py save <project_id> checkpoint.json
 ```
 
-Project state is stored in `./.tanasub/<project_id>/` in the writer's workspace (`python tools/checkpoint.py delete <project_id>` removes it).
+Project state lives in `./.tanasub/<project_id>/` in the writer's workspace. Remove it with `python tools/checkpoint.py delete <project_id>`.
 
 ---
 
-## Repository Architecture
+## Repository Layout
 
-| Path | What it holds |
-|---|---|
-| [`SKILL.md`](SKILL.md) | Entry point for host agents: layered workflow, rules, and CLI commands per step |
-| [`prompts/`](prompts/) | Focused host step prompts: context, quiz, angles, guidestones, G1–G6, revision |
-| [`gates/`](gates/) | Six plain-code gate passes (`G1`–`G6`), per-gate configs, and shared helpers in `common.py` |
-| [`tools/`](tools/) | `run.py` (driver), `brief.py`, `angles.py`, `dials.py`, `budget.py`, `grade_card.py`, `checkpoint.py` |
-| [`data/`](data/) | Compiled norms, checklists, patterns, dials, and English/Hindi/Hinglish word lists for 15 genres |
-| [`tests/`](tests/) | Standard-library `unittest` suite (212 tests) with fixtures |
-
-The design is deliberately split: **scripts do the counting, the host does the reading**. Where judgement is needed, a gate script emits a `todo.json` specifying the exact prompt, read list, and output JSON path.
+```text
+Tanasub-open/
+├── SKILL.md          Entry point for host agents: workflow, rules, commands per step
+├── prompts/          Host step prompts: context, quiz, angles, guidestones, G1–G6, revision
+├── gates/            Six plain-code gate passes, per-gate configs, shared helpers
+├── tools/            Driver (run.py), brief, angles, dials, budget, grade card, checkpoint
+├── data/             Genre norms, checklists, patterns, dials, English/Hindi/Hinglish word lists
+├── tests/            Standard-library unittest suite with fixtures
+└── CHANGELOG.md      Release history
+```
 
 ---
 
-## Tests & Optional RTK Integration
+## Testing
 
-Run the full test suite:
 ```bash
 python -m unittest discover -s tests
 ```
 
-If your host uses [RTK](https://github.com/rtk-ai/rtk) (`rtk-ai/rtk`) for compact CLI stdout between layers, prefix commands with `rtk`:
-```bash
-rtk python tools/run.py gates <run>
-rtk python tools/run.py finish <run>
-rtk python -m unittest discover -s tests
-```
+The suite has 212 tests and runs in about 20 seconds.
 
-Tanasub remains zero-dependency stdlib Python; `rtk` is purely an optional host-side proxy.
+**Optional:** if your host uses [RTK](https://github.com/rtk-ai/rtk) to compact command output, prefix any command with `rtk`, for example `rtk python tools/run.py gates <run>`. Tanasub itself stays dependency-free.
 
 ---
 
 ## Known Limits
 
-- **Thresholds are uncalibrated.** Numeric config values carry `"calibrate": "pending"`, and gates return `pass: null`—flags are diagnostic hints, not pass/fail grades.
-- **G1** ships four structural detectors (closing line, orientation opener, negative parallel, content-aware rule of three); mostly-Devanagari drafts are marked `unsupported_script`.
-- **G2** counts English candidate symbols and checks blind readings; public-reading research and removal tests are not yet built.
-- **G3** covers a subset of continuity checks; repeated quotes anchor to their first occurrence.
-- **G4** sentence splitting can break on abbreviations (e.g., `"Mr."`).
-- **G5** uses compact hand-built word lists for rare/dated word checks.
-- **G6** relies on host answers for most must-haves/clichés; stanza parsing uses a couplet shortcut.
-- **Segments.** British single quotes are not parsed as dialogue.
-- **Unified MVP gate profile.** G1–G6 use a unified profile across all forms for the MVP; genre-tiered profiles are planned for future releases.
+| Area | Limit |
+|---|---|
+| Thresholds | Not calibrated. Configs carry `"calibrate": "pending"` and gates return `pass: null`, so flags are hints, not grades |
+| Gate profile | One profile is used for every form. Genre-specific profiles are planned |
+| G1 | Four structural detectors. Drafts mostly in Devanagari are marked `unsupported_script` |
+| G2 | Counts English candidate symbols only. Removal tests are not built yet |
+| G3 | Covers a subset of continuity checks. Repeated quotes anchor to their first occurrence |
+| G4 | Sentence splitting can break on abbreviations such as "Mr." |
+| G5 | Rare and dated word checks use compact hand-built lists |
+| G6 | Relies on host answers for most must-haves and clichés. Stanza parsing assumes couplets |
+| Dialogue | British single quotes are not parsed as dialogue |
 
-## Licence
+---
+
+## Changelog and Licence
+
+See [`CHANGELOG.md`](CHANGELOG.md) for release history.
 
 No licence has been chosen yet. Until one is added, all rights are reserved.
