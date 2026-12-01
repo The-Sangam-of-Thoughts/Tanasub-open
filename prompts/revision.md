@@ -24,7 +24,7 @@ Never dump all six gates' diagnostics into one prompt. After Layer 1 produces `d
 
 - **Pass A (Slop & Register — G1 + G5):** `run.py init` on `draft_v1.md` → `run.py gates` → complete G1 + G5 host steps → target and rewrite only G1/G5 flagged spans → `draft_v2.md`.
 - **Pass B (Continuity & Explanation — G3 + G4):** `run.py init --prior <run_A>` on `draft_v2.md` → `run.py gates` → complete G3 + G4 host steps (G4 blind) → target and rewrite only G3/G4 flagged spans → `draft_v3.md`.
-- **Pass C (Symbolism & Genre/Climax Fit — G2 + G6):** `run.py init --prior <run_B>` on `draft_v3.md` → `run.py gates` → complete G2 + G6 host steps (G2 blind) → target and rewrite only G2/G6 flagged spans → `draft_v4.md` → `run.py finish <run_C> [--lang <lang>]` to print the grade card.
+- **Pass C (Symbolism & Genre/Climax Fit — G2 + G6):** `run.py init --prior <run_B>` on `draft_v3.md` → `run.py gates` → complete G2 + G6 host steps (G2 blind) → target and rewrite only G2/G6 flagged spans → `draft_v4.md` → `run.py finish <run_C> [--lang <lang>]` to save `card.json`, `card.md`, and `targets.json` internally.
 
 Within each pass (or any follow-up loop, capped at 2 loops total per user-approved draft version):
 
@@ -52,7 +52,7 @@ Within each pass (or any follow-up loop, capped at 2 loops total per user-approv
    Reverted flags are not returned as targets again. In loop 2 only, you may re-add one by hand if its patch failed because it caused a lower-severity flag from an earlier gate, with that flag as a constraint.
 8. **Stop** at the first of: no targets left; 2 loops used; no progress (nothing accepted, or fewer fixes than new flags; if this happens in loop 1, skip loop 2); the cost or time budget is reached; every remaining target sits in a cluster that was already reverted once. Never ask yourself "is this better now?". The gates decide.
 
-Then run `python tools/grade_card.py out_G1.json … --loops N --lang <language the user types in>` (or `python tools/run.py finish <run> --loops N --lang <lang> --card-only` after marking flags in `out_G*.json`) and show `markdown`. If `translate` is true, translate it, keeping quoted spans and the ⚖️ line exact. Every applied change is listed; the user can undo any one.
+Then run `python tools/grade_card.py out_G1.json … --loops N --lang <language the user types in>` (or `python tools/run.py finish <run> --loops N --lang <lang> --card-only` after marking flags in `out_G*.json`) to drive `targets.json` and save `card.md`/`card.json` internally. **Do not** display or print the grade card to the user at the end of generation. Instead, deliver the finished piece cleanly; only surface `ask_user` or `legal` notes briefly in plain text if needed, and show the grade card only if the user explicitly asks for it (if `translate` is true when showing it, translate it while keeping quoted spans and the ⚖️ line exact). Every applied change is recorded in the card; the user can undo any one if they ask.
 
 ## 3. After the user's notes
 

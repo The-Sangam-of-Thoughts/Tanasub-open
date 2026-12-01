@@ -5,7 +5,7 @@
 **A writing-craft skill for AI agents.**
 Turns flat, over-explained model prose into focused, voice-true writing.
 
-![Version](https://img.shields.io/badge/version-0.2.0-1f2328?style=flat-square)
+![Version](https://img.shields.io/badge/version-0.2.1-1f2328?style=flat-square)
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-2ea44f?style=flat-square)
 ![Tests](https://img.shields.io/badge/tests-212%20passing-2ea44f?style=flat-square)

@@ -2,10 +2,17 @@
 
 All notable changes to Tanasub are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions use [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.2.1] - 2026-12-01
+
+Quiz UX improvements and cleaner end-of-generation delivery.
 
 ### Changed
 
+- **Native pop-up quiz & plain-language options (`SKILL.md`, `prompts/quiz.md`):**
+  - Instructed host agents to use their harness's native interactive quiz/question pop-up UI first, falling back to plain-text numbered rounds only when no interactive pop-up tool is available.
+  - Added plain-English explanations for every quiz option so beginners and non-writers understand what each choice means.
+- **Clean draft delivery (`SKILL.md`, `prompts/revision.md`):**
+  - Hid the end-of-generation grade card from user output by default (delivering the finished piece cleanly, while keeping `tools/grade_card.py` and `targets.json` active internally for the revision loop and on explicit user request).
 - `README.md` restructured: benchmark charts, a gate overview table, a repository layout and a known-limits table.
 
 ### Fixed

@@ -30,6 +30,7 @@ Read `prompts/context.md`. Find your model id and window (never guess a window),
 
 ### P1. Intake quiz
 Read `prompts/quiz.md` and follow it round by round.
+- **Interactive pop-up first:** Always use your harness's native interactive quiz / multiple-choice pop-up tool (e.g., `ask_question`, `AskUserQuestion`, or equivalent) for every quiz round and the brief confirmation screen. Fall back to plain-text numbered questions **only** if no interactive pop-up tool exists.
 - **B1 subgenre:** list choices with `python tools/run.py subgenres <Pxx>`. It skips the `x.0` entries (notes such as "What the genre is"), which are not subgenres; never offer them.
 - **B2 keep / break:** `python tools/brief.py checklist <GenreRef>`.
 - Build the card from `python tools/brief.py new`, check it with `python tools/brief.py validate brief.json`, fix every error, show it on one screen and wait for **Looks right**. Then set `confirmed: true`.
@@ -68,7 +69,7 @@ Never dump all six gates' diagnostics into a single prompt. Run gates and rewrit
    - `python tools/run.py init --brief brief.json --draft draft_v3.md --prior <run_B> [--angle contract.json] [--checkpoint checkpoint.json] [--origin ...]`
    - `python tools/run.py gates <run_C>` → complete only the G2 (`prompts/g2-symbolism.md` → `g2_readings.json`) and G6 (`prompts/g6-genre-fit.md` → `g6_answers.json`) steps in `todo.json`.
    - Rewrite only the flagged G2/G6 spans → `draft_v4.md`.
-   - Run `python tools/run.py finish <run_C> [--lang <the user's language>]` to print the grade card and any remaining revision targets.
+   - Run `python tools/run.py finish <run_C> [--lang <the user's language>]` to save the internal grade card and any remaining revision targets.
 
 | Pass | Gate | Prompt | You write |
 |---|---|---|---|
@@ -87,7 +88,7 @@ Read `prompts/revision.md` before the first loop.
 - Rewrite one cluster at a time, changing only what fixes it. Keep facts, POV, tense, voice and length. Apply the memoir guard (§4) to every patch and log it to `revision_log.json`.
 - Each loop is a new run on the patched draft: `run.py init ... --draft <next_draft.md> --prior <last run>` (carries G1's flagged families, version + 1), then `gates`, the listed host steps, `finish --loops <n>`. Stop after 2 loops, or sooner by the stop rules in §2.
 - To show what the loop changed, copy the old flags into the last run's `out_G*.json` with `status` `fixed`, `reverted` or `protected_by_user`, then `python tools/run.py finish <run> --loops <n> --card-only`.
-- Show the card. The user may keep any span, ask for a different angle, or edit by hand. Their notes start a new draft version with a fresh 2-loop budget; scene or piece rewrites happen only on their notes, after a change plan they confirm.
+- **Deliver the finished piece cleanly:** Do **not** display or print the grade card to the user at the end of generation. Surface `ask_user` questions or `legal` notes briefly in plain text only when needed, and show the grade card only if the user explicitly asks for it. The user may keep any span, ask for a different angle, or edit by hand. Their notes start a new draft version with a fresh 2-loop budget; scene or piece rewrites happen only on their notes, after a change plan they confirm.
 
 ### Checkpoint (end of session)
 When the user accepts a draft:
@@ -97,7 +98,7 @@ When the user accepts a draft:
 
 ## Not calibrated yet
 
-Every threshold, weight and severity cut-off is a placeholder (`"calibrate": "pending"` in each config). No gate returns pass or fail (`pass: null`), so every row reads "NOT YET CALIBRATED". Say this when you show the card: flags are hints to look at, not grades. Rate flags compare against a placeholder baseline, and the G5 word lists are small and hand-built.
+Every threshold, weight and severity cut-off is a placeholder (`"calibrate": "pending"` in each config). No gate returns pass or fail (`pass: null`), so every row reads "NOT YET CALIBRATED". If the user asks to see the grade card, say this: flags are hints to look at, not grades. Rate flags compare against a placeholder baseline, and the G5 word lists are small and hand-built.
 
 ---
 
