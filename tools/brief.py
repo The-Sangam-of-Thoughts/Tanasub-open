@@ -1,8 +1,8 @@
-"""BriefCard validator.
+"""BriefCard helper and validator.
 
     python tools/brief.py validate brief.json   prints "ok" or one error per line (exit 1)
     python tools/brief.py new                   prints an empty BriefCard template
-    python tools/brief.py checklist P07/1.1     prints the keep / break_on_purpose picker keys
+    python tools/brief.py checklist P07/1.1     prints reader expectations & cliches to keep or break
 
 Standard library only. A field listed in answered_by_user ("you decide") may be
 null (scalar) or [] (list); form, permissions.*, confirmed, id, version and
@@ -72,6 +72,20 @@ FIELDS = [
 ]
 CHECK_KEY = re.compile(r"^P\d\d/[\d.]+#[MC]\d+$")
 _MISSING = object()
+_TYPE_LABELS = {
+    "str": "text (string)",
+    "strs": "a list of text items",
+    "int": "a whole number",
+    "bool": "true or false",
+    "dict": "a JSON object",
+    "list": "a list",
+}
+_CHECK_LABELS = {
+    ("must", "core"): "must-have (genre core)",
+    ("must", "mode"): "must-have (subgenre)",
+    ("cliche", "core"): "cliche to avoid/twist (genre core)",
+    ("cliche", "mode"): "cliche to avoid/twist (subgenre)",
+}
 
 
 def get(obj, path):
@@ -126,7 +140,7 @@ def validate(brief: dict, genre_refs: set[str] | None = None,
                 errs.append(f"{path}: null but not in answered_by_user")
             continue
         if not type_ok(v, typ):
-            errs.append(f"{path}: expected {typ}")
+            errs.append(f"{path}: expected {_TYPE_LABELS[typ]}")
         elif path in E and v not in E[path]:
             errs.append(f"{path}: {v!r} not one of {sorted(E[path])}")
 
@@ -139,7 +153,7 @@ def validate(brief: dict, genre_refs: set[str] | None = None,
     if unit in E["length.unit"]:
         tpath = f"length.target_{unit}"
         if get(brief, tpath) in (_MISSING, None) and tpath not in delegated:
-            errs.append(f"{tpath}: needed for unit {unit!r}")
+            errs.append(f"{tpath}: target number needed when length.unit is {unit!r}")
 
     # memoir permission: present, boolean, consistent (founder rule)
     perm = get(brief, "permissions.invent_personal_detail")
@@ -148,7 +162,7 @@ def validate(brief: dict, genre_refs: set[str] | None = None,
     if perm is False and parts:
         errs.append("permissions.parts_allowed: must be empty when invent_personal_detail is false")
     if perm is True and not parts:
-        errs.append("permissions.parts_allowed: list what the user allowed")
+        errs.append("permissions.parts_allowed: list which real-life details the user allowed")
 
     # GenreRefs must exist in the compiled data
     if genre_refs is None:
@@ -158,10 +172,10 @@ def validate(brief: dict, genre_refs: set[str] | None = None,
     refs += [("genre.blend", r) for r in (blend if isinstance(blend, list) else [])]
     for path, r in refs:
         if isinstance(r, str) and r.split("#")[0] not in genre_refs:
-            errs.append(f"{path}: unknown GenreRef {r!r}")
+            errs.append(f"{path}: unknown GenreRef {r!r} (run 'python tools/run.py subgenres <Pxx>' for valid codes)")
     # "you decide" on B1 is resolved before confirm: dials and G6 need a real ref (R4 M10)
     if brief.get("confirmed") is True and not isinstance(refs[0][1], str):
-        errs.append("genre.primary: a confirmed brief needs a GenreRef; propose one and confirm it")
+        errs.append("genre.primary: a confirmed brief needs a chosen subgenre (GenreRef); propose one and confirm it")
 
     # keep / break_on_purpose: check keys must exist; free text is allowed
     for path in ("genre.keep", "genre.break_on_purpose"):
@@ -178,13 +192,13 @@ def validate(brief: dict, genre_refs: set[str] | None = None,
                        ("claims_allowed", ("claim", "proof"))):
         v = get(brief, path)
         if isinstance(v, list) and not objects_ok(v, keys):
-            errs.append(f"{path}: each item needs string fields {list(keys)}")
+            errs.append(f"{path}: each item needs text fields {list(keys)}")
     ups = get(brief, "context.uploads")
     if isinstance(ups, list) and not all(source_ok(s) for s in ups):
-        errs.append("context.uploads: each item must be a Source {kind, ref, date}")
+        errs.append("context.uploads: each item must be a JSON object with text fields {kind, ref, date} (date as YYYY-MM-DD)")
     tn = get(brief, "context.telling_note")
     if isinstance(tn, dict) and not source_ok(tn):
-        errs.append("context.telling_note: must be a Source {kind, ref, date}")
+        errs.append("context.telling_note: must be a JSON object with text fields {kind, ref, date} (date as YYYY-MM-DD)")
     fs = get(brief, "field_source")
     if isinstance(fs, dict):
         errs += [f"field_source.{k}: {v!r} not one of {sorted(FIELD_SOURCES)}"
@@ -245,10 +259,11 @@ def main(argv: list[str]) -> int:
     if cmd == "checklist" and len(argv) == 3:
         items = checklist(argv[2])
         if not items:
-            print(f"error: no checklist items for {argv[2]!r}")
+            print(f"error: no checklist items for {argv[2]!r} (run 'python tools/run.py subgenres <Pxx>' for valid codes)")
             return 1
         for it in items:
-            print(f"{it['key']}\t{it['kind']}/{it['tier']}\t{it['text']}")
+            label = _CHECK_LABELS.get((it["kind"], it["tier"]), f"{it['kind']}/{it['tier']}")
+            print(f"{it['key']}\t{label}\t{it['text']}")
         return 0
     print(__doc__)
     return 2

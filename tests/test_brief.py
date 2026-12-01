@@ -114,11 +114,40 @@ class BriefValidatorTest(unittest.TestCase):
             return out
         self.assertEqual(keys(tpl), keys(brief.new()))
 
+    def test_quiz_prompt_avoids_jargon_and_keeps_mappings(self):
+        md = (ROOT / "prompts" / "quiz.md").read_text(encoding="utf-8")
+        # Strip the JSON template block and backticked internal schema keys/paths before jargon checks
+        no_tpl = re.sub(r"```json\n.*?```", "", md, flags=re.S)
+        # Banned craft jargon must not appear anywhere in prompts/quiz.md (outside JSON template)
+        for term in ("novum", "register", "glosses", "proposition", "stylised",
+                     "śṛṅgāra", "hāsya", "karuṇa", "raudra", "vīra", "bhayānaka",
+                     "bībhatsa", "adbhuta", "śānta", "code-mix"):
+            self.assertNotRegex(no_tpl, rf"(?i)\b{re.escape(term)}\b")
+        # User-facing lines (outside host instructions / backticked keys) must not show raw "POV"
+        for line in no_tpl.splitlines():
+            if "never show" in line.lower() or "never use" in line.lower():
+                continue
+            self.assertNotRegex(line, r"\bPOV\b")
+        # Required schema paths & enum mappings must still be documented for the host
+        for required in ("effect.rasa", "explain_level", '"lean"', "audience.code_mix",
+                         '"low"', '"mid"', '"high"', '"call_to_action"'):
+            self.assertIn(required, no_tpl)
+
     def test_cli(self):
         r = subprocess.run([sys.executable, str(ROOT / "tools" / "brief.py"), "new"],
                            capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(r.returncode, 0)
         self.assertIn('"invent_personal_detail": false', r.stdout)
+
+    def test_cli_checklist_plain_labels(self):
+        r = subprocess.run([sys.executable, str(ROOT / "tools" / "brief.py"), "checklist", "P07/1.1"],
+                           capture_output=True, text=True, encoding="utf-8")
+        self.assertEqual(r.returncode, 0)
+        self.assertIn("must-have (genre core)", r.stdout)
+        self.assertIn("cliche to avoid/twist", r.stdout)
+        bad = subprocess.run([sys.executable, str(ROOT / "tools" / "brief.py"), "checklist", "P99/9.9"],
+                             capture_output=True, text=True, encoding="utf-8")
+        self.assertEqual(bad.returncode, 1)
 
 
 if __name__ == "__main__":

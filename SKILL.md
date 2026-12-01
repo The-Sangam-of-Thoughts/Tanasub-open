@@ -5,7 +5,7 @@ description: Use when writing or revising a creative, marketing or non-fiction p
 
 # Tanasub
 
-Tanasub is a writing-craft skill. It does not fix grammar. It helps the user find an angle that is fresh and fits, drafts toward one effect, then checks the draft with six gates (G1 to G6) and shows a grade card that teaches as it flags. The skill is a set of Python scripts plus prompt files. **The scripts make no model or network calls; you, the host, do every judgement step yourself by following a file in `prompts/`.** Run every command from this folder. Python 3.10+, standard library only.
+Tanasub is a writing-craft skill. It does not fix grammar. It helps the user find an angle that is fresh and fits, drafts toward one effect, then checks the draft with six gates (G1 to G6) and builds an internal grade card that teaches as it flags (shown only if the user asks). The skill is a set of Python scripts plus prompt files. **The scripts make no model or network calls; you, the host, do every judgement step yourself by following a file in `prompts/`.** Run every command from this folder. Python 3.10+, standard library only.
 
 **The 12 guidestones (beliefs, not rules).** 1 The reader is a co-author. 2 One effect rules the piece. 3 Fresh first, then fitting. 4 Every explanation is earned. 5 Specific beats general. 6 Every promise is kept. 7 A symbol means one thing until the story changes it on purpose. 8 Trouble makes the story. 9 Sound like a person from this place and time. 10 The writer's voice, not the model's. 11 Ask before assuming. 12 Less, but truer. The full block with reasons and examples is in `prompts/guidestones.md`; read it before you draft.
 
@@ -31,6 +31,7 @@ Read `prompts/context.md`. Find your model id and window (never guess a window),
 ### P1. Intake quiz
 Read `prompts/quiz.md` and follow it round by round.
 - **Interactive pop-up first:** Always use your harness's native interactive quiz / multiple-choice pop-up tool (e.g., `ask_question`, `AskUserQuestion`, or equivalent) for every quiz round and the brief confirmation screen. Fall back to plain-text numbered questions **only** if no interactive pop-up tool exists.
+- **Plain language only:** Keep internal codes (`B1`, `B2`, `GenreRef`, `x.0`, JSON keys, and craft jargon) hidden from the user. Always use the plain-language wording in `prompts/quiz.md` and silently map the user's picks to the schema.
 - **B1 subgenre:** list choices with `python tools/run.py subgenres <Pxx>`. It skips the `x.0` entries (notes such as "What the genre is"), which are not subgenres; never offer them.
 - **B2 keep / break:** `python tools/brief.py checklist <GenreRef>`.
 - Build the card from `python tools/brief.py new`, check it with `python tools/brief.py validate brief.json`, fix every error, show it on one screen and wait for **Looks right**. Then set `confirmed: true`.

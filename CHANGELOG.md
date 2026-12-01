@@ -2,9 +2,34 @@
 
 All notable changes to Tanasub are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions use [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] - 2026-12-01
+
+Plain-language intake quiz rewrite, clearer brief helper messages, and MIT licensing.
+
+### Changed
+
+- **Plain-language intake quiz (`prompts/quiz.md`):**
+  - Rewrote all quiz rounds, genre core questions (`P01`–`P15`), intensity prompts, and brief-card guidance in everyday English with concrete examples, removing craft jargon (such as *rasa*, *POV*, *lean*, *code-mix*, and internal field/key names) from user-facing text while preserving exact mapping to the `brief.json` schema.
+  - Instructed hosts to keep craft jargon and internal codes hidden from the user across questions, options, and the summary card.
+- **Clearer brief helper labels & validation messages (`tools/brief.py`):**
+  - Replaced raw type/checklist tags with plain labels (`must-have (genre core)`, `cliche to avoid/twist (genre core)`, etc.) and clearer validation hints.
+- **Host workflow alignment (`SKILL.md`):**
+  - Clarified that the grade card is built internally and shown only if the user asks, matching §Grade card and revision.
+  - Added a §P1 reminder to keep internal codes (`B1`, `B2`, `GenreRef`, `x.0`) hidden from the user and follow the plain-language wording in `prompts/quiz.md`.
+- **Documentation & licensing (`README.md`):**
+  - Updated version (`0.3.0`) and test (`214 passing`) badges, added the MIT License badge and `LICENSE` / `README.md` entries in the repository layout, documented the plain-language interactive quiz and clean draft delivery, and updated the licence section to link `LICENSE`.
+
+### Tests
+
+- Test suite expanded to **214** passing standard-library `unittest` tests.
+
 ## [0.2.1] - 2026-12-01
 
 Quiz UX improvements and cleaner end-of-generation delivery.
+
+### Added
+
+- Added MIT `LICENSE` file.
 
 ### Changed
 

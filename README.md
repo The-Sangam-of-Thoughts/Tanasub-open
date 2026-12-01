@@ -5,11 +5,12 @@
 **A writing-craft skill for AI agents.**
 Turns flat, over-explained model prose into focused, voice-true writing.
 
-![Version](https://img.shields.io/badge/version-0.2.1-1f2328?style=flat-square)
+![Version](https://img.shields.io/badge/version-0.3.0-1f2328?style=flat-square)
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-2ea44f?style=flat-square)
-![Tests](https://img.shields.io/badge/tests-212%20passing-2ea44f?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-214%20passing-2ea44f?style=flat-square)
 ![Benchmark](https://img.shields.io/badge/blind%20benchmark-8%2F12%20wins-6f42c1?style=flat-square)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
 [Overview](#overview) · [Results](#benchmark-results) · [How it works](#how-it-works) · [Install](#installation) · [Quickstart](#quickstart) · [Limits](#known-limits)
 
@@ -21,10 +22,10 @@ Turns flat, over-explained model prose into focused, voice-true writing.
 
 Tanasub is not a grammar checker. It is a craft workflow that an AI agent follows to write or revise a piece the way an editor would:
 
-1. **Agree the brief** before writing a word.
+1. **Agree the brief** through a plain-language intake quiz (using your host's native interactive pop-up UI when available) before writing a word.
 2. **Find a fresh angle** that fits the brief, then lock it as a contract.
 3. **Draft freely**, one scene at a time, toward a single intended effect.
-4. **Revise in focused passes**, one pair of checks at a time, with every flag explained.
+4. **Revise in focused passes**, one pair of checks at a time, delivering a clean draft by default (with the internal grade card shown on request).
 
 It covers short stories, chapters, poems and songs, scripts, advertising copy, social posts, essays and memoir. It is built with Indian readers in mind and handles English, Hindi and Hinglish.
 
@@ -152,11 +153,11 @@ flowchart LR
 
 | Step | Tool | What happens |
 |---|---|---|
-| Brief | `tools/brief.py` | Builds and validates a brief card: form, genre, audience, language, length, what to keep and avoid |
+| Brief | `tools/brief.py` | Runs a plain-language intake quiz (interactive pop-up first) and builds/validates a brief card: form, genre, audience, language, length, what to keep and avoid |
 | Angle | `tools/angles.py` | Generates and ranks candidate angles, then locks the controlling image, intended effect (*rasa*), point of view, symbols and banned moves |
 | Draft | `tools/dials.py`, `prompts/guidestones.md` | Loads only the brief, the contract, the three strictest dials and the guidestones, so the model writes without diagnostic clutter |
 | Check | `tools/run.py gates` | Runs plain-code detectors plus blind host readings across three focused passes |
-| Report | `tools/grade_card.py` | Explains every flag: what was seen, why it matters, what to try. Respects the writer's keep and undo choices |
+| Report | `tools/grade_card.py` | Builds an internal grade card explaining every flag (what was seen, why it matters, what to try); kept hidden by default for clean draft delivery, and shown on request |
 | Remember | `tools/checkpoint.py` | Saves the brief, contract, story graph and edits so a piece can continue across sessions |
 
 ### The six gates
@@ -218,12 +219,14 @@ Project state lives in `./.tanasub/<project_id>/` in the writer's workspace. Rem
 ```text
 Tanasub-open/
 ├── SKILL.md          Entry point for host agents: workflow, rules, commands per step
+├── README.md         Overview, benchmark results, installation and usage guide
 ├── prompts/          Host step prompts: context, quiz, angles, guidestones, G1–G6, revision
 ├── gates/            Six plain-code gate passes, per-gate configs, shared helpers
 ├── tools/            Driver (run.py), brief, angles, dials, budget, grade card, checkpoint
 ├── data/             Genre norms, checklists, patterns, dials, English/Hindi/Hinglish word lists
 ├── tests/            Standard-library unittest suite with fixtures
-└── CHANGELOG.md      Release history
+├── CHANGELOG.md      Release history
+└── LICENSE           MIT License
 ```
 
 ---
@@ -234,7 +237,7 @@ Tanasub-open/
 python -m unittest discover -s tests
 ```
 
-The suite has 212 tests and runs in about 20 seconds.
+The suite has 214 tests and runs in about 20 seconds.
 
 **Optional:** if your host uses [RTK](https://github.com/rtk-ai/rtk) to compact command output, prefix any command with `rtk`, for example `rtk python tools/run.py gates <run>`. Tanasub itself stays dependency-free.
 
@@ -260,4 +263,4 @@ The suite has 212 tests and runs in about 20 seconds.
 
 See [`CHANGELOG.md`](CHANGELOG.md) for release history.
 
-No licence has been chosen yet. Until one is added, all rights are reserved.
+Licensed under the [MIT License](LICENSE).
